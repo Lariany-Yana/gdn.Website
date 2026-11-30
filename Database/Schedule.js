@@ -3563,37 +3563,37 @@ const scheduleDatabase = [
   // Понедельник
   {
     Status: "Стрим невозможен",
-    Current: true,
+    Current: false,
     Date: "23.11.26",
   },
   // Вторник
   {
     Status: "Стрим не состоялся",
-    Current: true,
+    Current: false,
     Date: "24.11.26",
   },
   // Среда
   {
     Status: "Стрим не состоялся",
-    Current: true,
+    Current: false,
     Date: "25.11.26",
   },
   // Четверг
   {
     Status: "Стрим не состоялся",
-    Current: true,
+    Current: false,
     Date: "26.11.26",
   },
   // Пятница
   {
     Status: "Стрим не состоялся",
-    Current: true,
+    Current: false,
     Date: "27.11.26",
   },
   // Суббота
   {
     Status: "Стрим невозможен",
-    Current: true,
+    Current: false,
     Date: "28.11.26",
   },
   // Воскресенье
