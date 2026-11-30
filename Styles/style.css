@@ -1094,9 +1094,11 @@ body[data-theme="dark"] {
 
           &.sub::after {
             content: "Субтитры";
+						color: var(--tracking-color) !important;
           }
           &.dub::after {
             content: "Озвучка";
+						color: var(--tracking-color) !important;
           }
         }
       }
@@ -1800,9 +1802,11 @@ body[data-theme="dark"] {
 
           &.sub::after {
             content: "Субтитры";
+						color: var(--tracking-color) !important;
           }
           &.dub::after {
             content: "Озвучка";
+						color: var(--tracking-color) !important;
           }
         }
         .group {

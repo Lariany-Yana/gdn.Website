@@ -12,43 +12,43 @@ const scheduleDatabase = [
   {
     Status: "Стрим невозможен",
     Current: true,
-    Date: "00.11.26",
+    Date: "00.12.26",
   },
   // Вторник
   {
     Status: "Стрим возможен",
     Current: true,
-    Date: "00.11.26",
+    Date: "00.12.26",
   },
   // Среда
   {
     Status: "Стрим возможен",
     Current: true,
-    Date: "00.11.26",
+    Date: "00.12.26",
   },
   // Четверг
   {
     Status: "Стрим возможен",
     Current: true,
-    Date: "00.11.26",
+    Date: "00.12.26",
   },
   // Пятница
   {
     Status: "Стрим возможен",
     Current: true,
-    Date: "00.11.26",
+    Date: "00.12.26",
   },
   // Суббота
   {
     Status: "Стрим невозможен",
     Current: true,
-    Date: "00.11.26",
+    Date: "00.12.26",
   },
   // Воскресенье
   {
     Status: "Стрим возможен",
     Current: true,
-    Date: "00.11.26",
+    Date: "00.12.26",
   },
   */
 
@@ -56,43 +56,43 @@ const scheduleDatabase = [
   {
     Status: "Стрим невозможен",
     Current: true,
-    Date: "23.11.26",
+    Date: "30.11.26",
   },
   // Вторник
   {
-    Status: "Стрим не состоялся",
+    Status: "Стрим возможен",
     Current: true,
-    Date: "24.11.26",
+    Date: "01.12.26",
   },
   // Среда
   {
-    Status: "Стрим не состоялся",
+    Status: "Стрим возможен",
     Current: true,
-    Date: "25.11.26",
+    Date: "02.12.26",
   },
   // Четверг
   {
-    Status: "Стрим не состоялся",
+    Status: "Стрим возможен",
     Current: true,
-    Date: "26.11.26",
+    Date: "03.12.26",
   },
   // Пятница
   {
-    Status: "Стрим не состоялся",
+    Status: "Стрим возможен",
     Current: true,
-    Date: "27.11.26",
+    Date: "04.12.26",
   },
   // Суббота
   {
     Status: "Стрим невозможен",
     Current: true,
-    Date: "28.11.26",
+    Date: "05.12.26",
   },
   // Воскресенье
   {
     Status: "Стрим возможен",
     Current: true,
-    Date: "29.11.26",
+    Date: "06.12.26",
   },
 
   //#region Старое: Январь 26
@@ -3559,6 +3559,55 @@ const scheduleDatabase = [
     NameRU: "Покер",
     Current: false,
     Date: "22.11.26",
+  },
+  // Понедельник
+  {
+    Status: "Стрим невозможен",
+    Current: true,
+    Date: "23.11.26",
+  },
+  // Вторник
+  {
+    Status: "Стрим не состоялся",
+    Current: true,
+    Date: "24.11.26",
+  },
+  // Среда
+  {
+    Status: "Стрим не состоялся",
+    Current: true,
+    Date: "25.11.26",
+  },
+  // Четверг
+  {
+    Status: "Стрим не состоялся",
+    Current: true,
+    Date: "26.11.26",
+  },
+  // Пятница
+  {
+    Status: "Стрим не состоялся",
+    Current: true,
+    Date: "27.11.26",
+  },
+  // Суббота
+  {
+    Status: "Стрим невозможен",
+    Current: true,
+    Date: "28.11.26",
+  },
+  // Воскресенье
+  {
+    NameRU: "Пантеон",
+    NameEN: "Pantheon",
+    Status: "Мультсериал × 1 Сезон 5-8 Эпизод",
+    Current: false,
+    Date: "29.11.26",
+  },
+  {
+    NameRU: "Покер",
+    Current: false,
+    Date: "29.11.26",
   },
   //#endregion
 ];

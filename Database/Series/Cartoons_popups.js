@@ -1441,6 +1441,13 @@ const seriesCartoonsPopups = {
           Link: ["vk", "456241939?t=13m"],
           Player: ["vk", "456241939", "ffc81dfb748fbd21", "0h13m0s"],
         },
+        {
+          Name: "5-8 Эпизод",
+          Date: "29.11.2026",
+          Donut: "donut-3",
+          Link: ["vk", "456241941?t=15m"],
+          Player: ["vk", "456241939", "abf2d37bf7d97baa", "0h15m0s"],
+        },
       ],
     },
   ],

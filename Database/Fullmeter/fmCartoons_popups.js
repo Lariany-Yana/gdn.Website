@@ -363,7 +363,7 @@ const fullmeterCartoonPopups = {
           ID: "Fullmeter-Cartoon_Madagascar-3",
           NameRU: "Мадагаскар 3",
           NameEN: "Europe’s Most Wanted || Madagascar",
-          titleStatus: "Первая половина утеряна",
+          Status: "Первая половина утеряна",
           Link: ["boosty", "godenname/posts/bf244c1f-ea45-439c-992d-ed3fcfa09ca7?t=116&tmid=3d8beaa2-4fd9-45d3-b68d-3aa724ef7922"],
           Image: "tild3635-3933-4861-b930-396563613233/img.webp",
           Type: "fullmeter-Cartoon",
