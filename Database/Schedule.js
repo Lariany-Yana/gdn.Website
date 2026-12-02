@@ -60,7 +60,16 @@ const scheduleDatabase = [
   },
   // Вторник
   {
-    Status: "Стрим возможен",
+    NameRU: "Готэм",
+    NameEN: "Gotham",
+    Status: "Сериал × 2 Сезон 5-8 Эпизод",
+    Current: true,
+    Date: "01.12.26",
+  },
+  {
+    NameRU: "Игра в кальмара",
+    NameEN: "Ojingeo geim",
+    Status: "Сериал × 3 Сезон 1-2 Эпизод",
     Current: true,
     Date: "01.12.26",
   },

@@ -1338,6 +1338,13 @@ const seriesSerialsPopups = {
           Link: ["vk", "456241935?t=17m28s"],
           Player: ["vk", "456241935", "2bd3bc96f399de6f", "0h17m28s"],
         },
+        {
+          Name: "5-8 Эпизод",
+          Date: "01.12.2026",
+          Donut: "donut-3",
+          Link: ["vk", "456241944?t=16m41s"],
+          Player: ["vk", "456241944", "f80b2b6121b72b73", "0h16m41s"],
+        },
       ],
     },
   ],
@@ -2450,6 +2457,18 @@ const seriesSerialsPopups = {
           Donut: "donut-3",
           Link: ["vk", "456241938?t=2h6m17s"],
           Player: ["vk", "456241938", "17f373bcf7393b9e", "2h6m17s"],
+        },
+      ],
+    },
+    {
+      Title: "3 Сезон",
+      Episodes: [
+        {
+          Name: "1-2 Эпизод",
+          Date: "01.12.2026",
+          Donut: "donut-3",
+          Link: ["vk", "456241943?t=12m33s"],
+          Player: ["vk", "456241943", "4d037ad3de5bc38b", "0h12m33s"],
         },
       ],
     },

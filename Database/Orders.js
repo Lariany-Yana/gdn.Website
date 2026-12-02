@@ -887,10 +887,66 @@ const ordersDatabase = [
   //#endregion
   //#region ~В уточнении~
   {
+    ID: "order_Ojingeo-geim-3",
+    NameRU: "Игра в кальмара",
+    NameEN: "Ojingeo geim",
+    Status: "Сериал ⨯ Просмотрено: 3 Сезон 1-2/6 Эпизод",
+    Type: "order-determinate",
+    Slots: [
+      {
+        Name: "Без имени",
+        Slot: "1", // 2 Сезон 3-4 Эпизод
+        Date: "Без даты",
+        Listed: false,
+      },
+    ],
+  },
+  {
+    NameRU: "Игра в кальмара",
+    NameEN: "Ojingeo geim",
+    Status: "Сериал ⨯ Просмотрено: 2 Сезон 1-7/7 Эпизод",
+    Type: "order-determinate",
+    Slots: [
+      {
+        Name: "plague_9bit",
+        Slot: "1", // 2 Сезон 1-2 Эпизод
+        Date: "09.01.25",
+        Listed: true,
+      },
+      {
+        Name: "Без имени",
+        Slot: "2.5", // 2 Сезон 3-4 Эпизод
+        Date: "Без даты",
+        Listed: false,
+      },
+    ],
+  },
+  {
+    ID: "order_Gotham-2",
+    NameRU: "Готэм",
+    NameEN: "Gotham",
+    Status: "Сериал × Просмотрено: 2 Сезон 1-8/22 Эпизод",
+    Type: "order-determinate",
+    Slots: [
+      {
+        Name: "ТВОЮ МАТЬ",
+        Slot: "1", // 2 Сезон 1-2 Эпизод
+        Date: "18.10.26",
+        Listed: true,
+      },
+      {
+        Name: "Без имени",
+        Slot: "3", // 2 Сезон 3-4 Эпизод
+        Date: "Без даты",
+        Listed: false,
+      },
+    ],
+  },
+  {
     NameRU: "Ван Пис",
     NameEN: "One Piece",
     Status: "Аниме × Прочитано: 1179-1199 Главы",
-    Type: "order-incomplete",
+    Type: "order-determinate",
     Slots: [
       {
         Name: "Без имени",
@@ -908,48 +964,6 @@ const ordersDatabase = [
       {
         Name: "Без имени",
         Slot: "1",
-        Date: "Без даты",
-        Listed: false,
-      },
-    ],
-  },
-  {
-    ID: "order_Gotham-2",
-    NameRU: "Готэм",
-    NameEN: "Gotham",
-    Status: "Сериал × Просмотрено: 2 Сезон 1-4/22 Эпизод",
-    Type: "order-determinate",
-    Slots: [
-      {
-        Name: "ТВОЮ МАТЬ",
-        Slot: "1", // 2 Сезон 1-2 Эпизод
-        Date: "18.10.26",
-        Listed: true,
-      },
-      {
-        Name: "Без имени",
-        Slot: "1", // 2 Сезон 3-4 Эпизод
-        Date: "Без даты",
-        Listed: false,
-      },
-    ],
-  },
-  {
-    ID: "order_Ojingeo-geim",
-    NameRU: "Игра в кальмара",
-    NameEN: "Ojingeo geim",
-    Status: "Сериал ⨯ Просмотрено: 2 Сезон 1-7/7 Эпизод",
-    Type: "order-determinate",
-    Slots: [
-      {
-        Name: "plague_9bit",
-        Slot: "1", // 2 Сезон 1-2 Эпизод
-        Date: "09.01.25",
-        Listed: true,
-      },
-      {
-        Name: "Без имени",
-        Slot: "2.5", // 2 Сезон 3-4 Эпизод
         Date: "Без даты",
         Listed: false,
       },
