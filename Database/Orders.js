@@ -19,6 +19,26 @@ const ordersDatabase = [
 
   //#region ~В процессе~
   {
+    ID: "order_Misfits-4",
+    NameRU: "Отбросы",
+    NameEN: "Misfits",
+    Status: "Сериал × В заказе: 4 Сезон 3-8/8 Эпизод",
+    Type: "order-during",
+    Slots: [
+      {
+        Name: "Madaofist",
+        Slot: "1", // 4 Сезон 1-2 Эпизод
+        Date: "08.08.25",
+        Listed: true,
+      },
+      {
+        Name: "Madaofist",
+        Slot: "3", // 4 Сезон 3-8 Эпизод
+        Date: "08.08.25",
+      },
+    ],
+  },
+  {
     ID: "order_New-Avengers",
     NameRU: "Новые Мстители",
     NameEN: "New Avengers",
@@ -261,20 +281,6 @@ const ordersDatabase = [
         Name: "Madaofist",
         Slot: "1.75",
         Date: "27.07.25",
-      },
-    ],
-  },
-  {
-    ID: "order_Misfits-4",
-    NameRU: "Отбросы",
-    NameEN: "Misfits",
-    Status: "Сериал × В заказе: 4 Сезон 1-8/8 Эпизод",
-    Type: "order-waiting",
-    Slots: [
-      {
-        Name: "Madaofist",
-        Slot: "4", // 4 Сезон 1-8 Эпизод
-        Date: "08.08.25",
       },
     ],
   },
@@ -890,12 +896,12 @@ const ordersDatabase = [
     ID: "order_Ojingeo-geim-3",
     NameRU: "Игра в кальмара",
     NameEN: "Ojingeo geim",
-    Status: "Сериал ⨯ Просмотрено: 3 Сезон 1-2/6 Эпизод",
+    Status: "Сериал ⨯ Просмотрено: 3 Сезон 1-4/6 Эпизод",
     Type: "order-determinate",
     Slots: [
       {
         Name: "Без имени",
-        Slot: "1", // 2 Сезон 3-4 Эпизод
+        Slot: "2", // 3 Сезон 1-4 Эпизод
         Date: "Без даты",
         Listed: false,
       },
@@ -925,7 +931,7 @@ const ordersDatabase = [
     ID: "order_Gotham-2",
     NameRU: "Готэм",
     NameEN: "Gotham",
-    Status: "Сериал × Просмотрено: 2 Сезон 1-8/22 Эпизод",
+    Status: "Сериал × Просмотрено: 2 Сезон 1-10/22 Эпизод",
     Type: "order-determinate",
     Slots: [
       {
@@ -936,7 +942,7 @@ const ordersDatabase = [
       },
       {
         Name: "Без имени",
-        Slot: "3", // 2 Сезон 3-4 Эпизод
+        Slot: "4", // 2 Сезон 3-10 Эпизод
         Date: "Без даты",
         Listed: false,
       },

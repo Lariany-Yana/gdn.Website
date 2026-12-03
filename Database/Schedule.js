@@ -1,13 +1,6 @@
 const scheduleDatabase = [
   //#region Текущая неделя
   /* ШАБЛОН
-  {
-    NameRU: "Name",
-    NameEN: "Name",
-    Status: "Status",
-    Current: true,
-    Date: "00.00.26",
-  },
   // Понедельник
   {
     Status: "Стрим невозможен",
@@ -49,6 +42,13 @@ const scheduleDatabase = [
     Status: "Стрим возможен",
     Current: true,
     Date: "00.12.26",
+  },
+  {
+    NameRU: "Name",
+    NameEN: "Name",
+    Status: "Status",
+    Current: true,
+    Date: "00.00.26",
   },
   */
 
@@ -81,13 +81,29 @@ const scheduleDatabase = [
   },
   // Четверг
   {
-    Status: "Стрим возможен",
+    NameRU: "Готэм",
+    NameEN: "Gotham",
+    Status: "Сериал × 2 Сезон 9-10 Эпизод",
+    Current: true,
+    Date: "03.12.26",
+  },
+  {
+    NameRU: "Отбросы",
+    NameEN: "Misfits",
+    Status: "Сериал × 4 Сезон 1-2 Эпизод",
+    Current: true,
+    Date: "03.12.26",
+  },
+  {
+    NameRU: "Игра в кальмара",
+    NameEN: "Ojingeo geim",
+    Status: "Сериал × 3 Сезон 3-4 Эпизод",
     Current: true,
     Date: "03.12.26",
   },
   // Пятница
   {
-    Status: "Стрим возможен",
+    Status: "Стрим запланирован",
     Current: true,
     Date: "04.12.26",
   },
@@ -99,7 +115,7 @@ const scheduleDatabase = [
   },
   // Воскресенье
   {
-    Status: "Стрим возможен",
+    Status: "Стрим запланирован",
     Current: true,
     Date: "06.12.26",
   },
