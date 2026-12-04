@@ -3865,7 +3865,7 @@ const fullmeterMovie = [
     NameRU: "Целитель Адамс",
     NameEN: "Patch Adams",
     Subtitles: true,
-    Status: "Стрим был: 10.11.2026",
+    Date: "10.11.2026",
     Donut: "donut-3",
     Link: ["vk", "456241934?t=11m56s"],
     Player: ["vk", "456241934", "cdeff783c8d4c51a", "0h11m56s"],
@@ -4097,7 +4097,7 @@ const fullmeterMovie = [
   {
     ID: "Fullmeter-Movie_Sheker-Last-chance",
     NameRU: "Sheker. Последний шанс",
-    Status: "Стрим был: 06.11.2026",
+    Date: "06.11.2026",
     Subtitles: false,
     Link: ["boosty", "hiddenarchive/posts/cc9d59d1-85b8-47bf-ac91-d7d6d37012c2?t=8449&tmid=644d5a6c-9360-4757-ab71-88c2f00792d4"],
     Image: ["tila6232-3035-4131-a231-323537316266/Max.webp", "tila6163-3136-4739-b037-653364663230/Min.webp"],

@@ -644,6 +644,24 @@ body[data-theme="dark"] {
           display: none;
         }
 
+        &.to-top::before {
+          display: block;
+          content: "На верх";
+          text-transform: none;
+        }
+        &.to-bottom::before {
+          display: block;
+          content: "На дно";
+          text-transform: none;
+        }
+
+        &.to-top + &.to-bottom::after {
+          display: block;
+          content: "×";
+          margin-left: var(--padding-S);
+          color: var(--text-color-main);
+        }
+
         &:is(.year, .en, .ru)::before {
           text-transform: uppercase;
           color: var(--text-color-main);
@@ -656,11 +674,11 @@ body[data-theme="dark"] {
         }
         &.en::before {
           content: "Англ";
-          font-size: 0.75em;
+          font-size: 0.8em;
         }
         &.ru::before {
           content: "Рус";
-          font-size: 0.75em;
+          font-size: 0.8em;
         }
       }
     }
@@ -1094,11 +1112,11 @@ body[data-theme="dark"] {
 
           &.sub::after {
             content: "Субтитры";
-						color: var(--tracking-color) !important;
+            color: var(--tracking-color) !important;
           }
           &.dub::after {
             content: "Озвучка";
-						color: var(--tracking-color) !important;
+            color: var(--tracking-color) !important;
           }
         }
       }
@@ -1747,6 +1765,43 @@ body[data-theme="dark"] {
         }
       }
 
+      .extra {
+        display: flex;
+        flex-direction: row;
+        gap: calc(var(--padding-S) / 2);
+        position: absolute;
+        top: 0;
+        transform: translateY(-100%);
+        align-self: center;
+        background-color: var(--card-color);
+        padding: var(--padding-btn);
+        border-radius: var(--radius-S) var(--radius-S) 0 0;
+        box-sizing: border-box;
+
+        .simple {
+          color: var(--tracking-color);
+          font-size: 12px;
+
+          .version:is(.sub, .dub) + &.date::before {
+            content: "|";
+            margin-right: calc(var(--padding-S) / 2);
+          }
+
+          &.version {
+            &:not(.sub, .dub) {
+              display: none;
+            }
+
+            &.sub::after {
+              content: "Субтитры";
+            }
+            &.dub::after {
+              content: "Озвучка";
+            }
+          }
+        }
+      }
+
       .info {
         position: relative;
         box-sizing: border-box;
@@ -1783,32 +1838,6 @@ body[data-theme="dark"] {
           }
         }
 
-        .simple.version {
-          display: block;
-          position: absolute;
-          top: 0;
-          transform: translateY(-100%);
-          align-self: center;
-          background-color: var(--card-color);
-          color: var(--text-color-main);
-          font-size: 12px;
-          padding: var(--padding-btn);
-          border-radius: var(--radius-S) var(--radius-S) 0 0;
-          box-sizing: border-box;
-
-          &:not(.sub, .dub) {
-            display: none;
-          }
-
-          &.sub::after {
-            content: "Субтитры";
-						color: var(--tracking-color) !important;
-          }
-          &.dub::after {
-            content: "Озвучка";
-						color: var(--tracking-color) !important;
-          }
-        }
         .group {
           & > button:enabled,
           & > a:not([disabled]) {

@@ -741,7 +741,6 @@ class SiteEngine {
   initAlphabetNavigation(items) {
     const navContainer = this.windowEl.querySelector(".management.navigate");
     if (!navContainer) return;
-
     navContainer.innerHTML = "";
 
     const availableGroups = new Set();
@@ -756,11 +755,34 @@ class SiteEngine {
       return a.localeCompare(b, "ru");
     });
 
+    // Кнопки прокрутки добавляются только вместе с кнопками навигации
     if (sortedGroups.length === 0) return;
 
     const fragment = document.createDocumentFragment();
-    const groupElementsMap = new Map();
 
+    const addScrollButton = (className, toBottom) => {
+      const btn = document.createElement("button");
+      btn.className = className;
+      btn.addEventListener("click", () => {
+        const contentEl = this.windowEl.querySelector(".content");
+        if (contentEl) {
+          contentEl.scrollTo({
+            top: toBottom ? contentEl.scrollHeight : 0,
+            behavior: "smooth",
+          });
+        }
+        window.scrollTo({
+          top: toBottom ? document.documentElement.scrollHeight : 0,
+          behavior: "smooth",
+        });
+      });
+      fragment.appendChild(btn);
+    };
+
+    addScrollButton("to-top", false);
+    addScrollButton("to-bottom", true);
+
+    const groupElementsMap = new Map();
     let hasFirstRu = false;
     let hasFirstEn = false;
 
@@ -768,7 +790,6 @@ class SiteEngine {
       const btn = document.createElement("button");
       btn.textContent = groupKey;
       btn.dataset.group = groupKey;
-
       if (groupKey && groupKey.length === 1) {
         if (/^[А-ЯЁ]$/i.test(groupKey)) {
           if (!hasFirstRu) {
@@ -782,7 +803,6 @@ class SiteEngine {
           }
         }
       }
-
       btn.addEventListener("click", () => {
         const sections = this.windowEl.querySelectorAll(".content section.cards");
         for (const sec of sections) {
@@ -792,13 +812,11 @@ class SiteEngine {
           }
         }
       });
-
       fragment.appendChild(btn);
       groupElementsMap.set(groupKey, btn);
     });
 
     navContainer.appendChild(fragment);
-
     this.attachAlphabetObserver(navContainer, groupElementsMap);
   }
 

@@ -77,7 +77,6 @@ function createProjectCard(item, cardTypeClass = "project") {
 
   if (itemId) card.id = itemId;
   if (cardTypeClass) card.classList.add(cardTypeClass);
-
   if (item.Lost === true || item.lost === true) {
     card.classList.add("lost");
   }
@@ -106,7 +105,40 @@ function createProjectCard(item, cardTypeClass = "project") {
     donutEl.classList.add(Array.isArray(donutVal) ? donutVal[0] : donutVal);
   }
 
-  updateSubtitlesVersion(card.querySelector(".info"), item);
+  // --- Блок .extra: версия (.simple.version) и дата (.simple.date) ---
+  let extraEl = card.querySelector(".extra");
+  if (!extraEl) {
+    extraEl = document.createElement("div");
+    extraEl.className = "extra";
+    const infoEl = card.querySelector(".info");
+    if (infoEl && infoEl.parentNode) {
+      infoEl.parentNode.insertBefore(extraEl, infoEl.nextSibling);
+    } else {
+      card.appendChild(extraEl);
+    }
+  }
+
+  // .simple.version гарантированно оказывается внутри .extra,
+  // даже если в шаблоне он всё ещё размещён в .info
+  const versionEl = card.querySelector(".simple.version");
+  if (versionEl && !extraEl.contains(versionEl)) {
+    extraEl.appendChild(versionEl);
+  }
+  updateSubtitlesVersion(extraEl, item);
+
+  // Значение Date из базы данных -> .simple.date внутри .extra
+  const dateValue = item.Date || item.date || "";
+  let dateEl = extraEl.querySelector(".simple.date");
+  if (dateValue) {
+    if (!dateEl) {
+      dateEl = document.createElement("span");
+      dateEl.className = "simple date";
+      extraEl.appendChild(dateEl);
+    }
+    dateEl.textContent = dateValue;
+  } else if (dateEl) {
+    dateEl.remove();
+  }
 
   const favBtn = clone.querySelector(".favorite");
   if (favBtn && itemId) {
