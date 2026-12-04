@@ -1450,6 +1450,18 @@ const seriesCartoonsPopups = {
         },
       ],
     },
+    {
+      Title: "2 Сезон",
+      Episodes: [
+        {
+          Name: "1-4 Эпизод",
+          Date: "04.12.2026",
+          Donut: "donut-3",
+          Link: ["vk", "456241946?t=12m44s"],
+          Player: ["vk", "456241946", "9cb14d2c880d8917", "0h12m44s"],
+        },
+      ],
+    },
   ],
   "Series-Cartoon_Lastman": [
     {
@@ -1676,9 +1688,7 @@ const seriesCartoonsPopups = {
         {
           Name: "181-190 Эпизод",
           Date: "",
-          Donut: "donut-1",
-          Link: ["vk", "456240000?t=12m15s"],
-          Player: ["vk", "456240000", "d3d05ae83dcac428", "0h12m15s"],
+          Lost: true,
         },
         {
           Name: "191-213 Эпизод",

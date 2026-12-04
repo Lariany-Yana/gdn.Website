@@ -1106,9 +1106,7 @@ const literatureMangaPopups = {
         {
           Name: "30-41 Главы",
           Date: "",
-          Donut: "donut-1",
-          Link: ["vk", "456240000?t=1h25m15s"],
-          Player: ["vk", "456240000", "d3d05ae83dcac428", "1h25m15s"],
+          Lost: true,
         },
         {
           Name: "42-49 Главы",

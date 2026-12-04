@@ -103,7 +103,9 @@ const scheduleDatabase = [
   },
   // Пятница
   {
-    Status: "Стрим запланирован",
+    NameRU: "Пантеон",
+    NameEN: "Pantheon",
+    Status: "Мультсериал × 2 Сезон 1-4 Эпизод",
     Current: true,
     Date: "04.12.26",
   },

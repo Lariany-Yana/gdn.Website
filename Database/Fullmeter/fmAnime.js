@@ -419,6 +419,17 @@ const fullmeterAnime = [
     Type: "fullmeter-Anime",
   },
   {
+    ID: "Fullmeter-Anime_Flanders-no-Inu",
+    NameRU: "Фландрийский пёс",
+    NameEN: "Flanders no Inu",
+    Subtitles: true,
+    Donut: "donut-1",
+    Link: ["vk", "456239941?t=4h1m47s"],
+    Player: ["vk", "456239941", "9e93af22621e1653", "4h1m47s"],
+    Image: "tild3766-6133-4132-a664-333836363664/img.webp",
+    Type: "fullmeter-Anime",
+  },
+  {
     ID: "Fullmeter-Anime_Koe-no-Katachi",
     NameRU: "Форма голоса",
     NameEN: "Koe no Katachi",

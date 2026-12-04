@@ -3109,9 +3109,7 @@ const seriesSerialsPopups = {
         {
           Name: "3-6 Эпизод",
           Date: "",
-          Donut: "donut-1",
-          Link: ["vk", "456240000?t=3h47m11s"],
-          Player: ["vk", "456240000", "d3d05ae83dcac428", "3h47m11s"],
+          Lost: true,
         },
         {
           Name: "7-10 Эпизод",

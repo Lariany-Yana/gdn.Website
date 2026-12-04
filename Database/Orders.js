@@ -288,13 +288,19 @@ const ordersDatabase = [
     ID: "order_Pantheon-2",
     NameRU: "Пантеон",
     NameEN: "Pantheon",
-    Status: "Мультсериал × В заказе: 2 Сезон 1-8/8 Эпизод",
+    Status: "Мультсериал × В заказе: 2 Сезон 5-8/8 Эпизод",
     Style: "user_Izida",
     Type: "order-waiting",
     Slots: [
       {
         Name: "Izida-Sama",
-        Slot: "4", // 2 Сезон 1-8 Эпизод
+        Slot: "2", // 2 Сезон 1-4 Эпизод
+        Date: "21.10.25",
+        Listed: true,
+      },
+      {
+        Name: "Izida-Sama",
+        Slot: "4", // 2 Сезон 5-8 Эпизод
         Date: "21.10.25",
       },
     ],

@@ -1768,24 +1768,19 @@ body[data-theme="dark"] {
       .extra {
         display: flex;
         flex-direction: row;
-        gap: calc(var(--padding-S) / 2);
         position: absolute;
         top: 0;
         transform: translateY(-100%);
         align-self: center;
         background-color: var(--card-color);
-        padding: var(--padding-btn);
         border-radius: var(--radius-S) var(--radius-S) 0 0;
-        box-sizing: border-box;
 
         .simple {
           color: var(--tracking-color);
           font-size: 12px;
-
-          .version:is(.sub, .dub) + &.date::before {
-            content: "|";
-            margin-right: calc(var(--padding-S) / 2);
-          }
+          font-weight: bold;
+          box-sizing: border-box;
+          padding: var(--padding-btn);
 
           &.version {
             &:not(.sub, .dub) {
