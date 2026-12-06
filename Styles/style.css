@@ -273,6 +273,17 @@ body[data-theme="dark"] {
   }
 }
 
+.popup[id="player-popup"] > .close::after {
+  content: "Закрыть плеер" !important;
+}
+.popup[id="favorite-popup"] > .close::after {
+  content: "Закрыть избранное" !important;
+}
+
+.popup[id="popup-Amusement-Poker"] > .project[id="Amusement-Poker"] {
+  background-image: url("https://static.tildacdn.com/tila6536-6232-4462-b162-393964373365/Max.webp") !important;
+}
+
 /*.switch[data-type="order-determinate"] {display: none !important;}*/
 
 /* MARK: window

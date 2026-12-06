@@ -84,19 +84,19 @@ const ordersDatabase = [
     ID: "order_Black-Clover-2",
     NameRU: "Чёрный клевер",
     NameEN: "Black Clover",
-    Status: "Игра × В заказе: 2 Сезон 2-24/↻ Эпизод",
+    Status: "Игра × В заказе: 2 Сезон 8-24/↻ Эпизод",
     Style: "user_Edwin",
     Type: "order-during",
     Slots: [
       {
         Name: "Статист",
-        Slot: "0.25",
+        Slot: "1.75",
         Date: "29.05.24",
         Listed: true,
       },
       {
         Name: "Статист",
-        Slot: "4.75",
+        Slot: "3.25",
         Date: "29.05.24",
       },
       {
@@ -302,21 +302,6 @@ const ordersDatabase = [
         Name: "Izida-Sama",
         Slot: "4", // 2 Сезон 5-8 Эпизод
         Date: "21.10.25",
-      },
-    ],
-  },
-  {
-    ID: "order_Quantum-of-Solace",
-    NameRU: "Квант милосердия",
-    NameEN: "Quantum of Solace",
-    Status: "Фильм",
-    Style: "user_Katya",
-    Type: "order-waiting",
-    Slots: [
-      {
-        Name: "ТВОЮ МАТЬ",
-        Slot: "1",
-        Date: "05.11.25",
       },
     ],
   },
@@ -1793,6 +1778,20 @@ const ordersDatabase = [
   },
   //#endregion
   //#region ~Просмотренное~
+  {
+    NameRU: "Квант милосердия",
+    NameEN: "Quantum of Solace",
+    Status: "Фильм",
+    Type: "order-finished",
+    Slots: [
+      {
+        Name: "ТВОЮ МАТЬ",
+        Slot: "1",
+        Date: "05.11.25",
+        Listed: true,
+      },
+    ],
+  },
   {
     NameRU: "Пантеон",
     NameEN: "Pantheon",

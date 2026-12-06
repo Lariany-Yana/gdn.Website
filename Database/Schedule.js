@@ -56,70 +56,43 @@ const scheduleDatabase = [
   {
     Status: "Стрим невозможен",
     Current: true,
-    Date: "30.11.26",
+    Date: "07.12.26",
   },
   // Вторник
   {
-    NameRU: "Готэм",
-    NameEN: "Gotham",
-    Status: "Сериал × 2 Сезон 5-8 Эпизод",
+    Status: "Стрим запланирован",
     Current: true,
-    Date: "01.12.26",
-  },
-  {
-    NameRU: "Игра в кальмара",
-    NameEN: "Ojingeo geim",
-    Status: "Сериал × 3 Сезон 1-2 Эпизод",
-    Current: true,
-    Date: "01.12.26",
+    Date: "08.12.26",
   },
   // Среда
   {
-    Status: "Стрим не состоялся",
+    Status: "Стрим возможен",
     Current: true,
-    Date: "02.12.26",
+    Date: "09.12.26",
   },
   // Четверг
   {
-    NameRU: "Готэм",
-    NameEN: "Gotham",
-    Status: "Сериал × 2 Сезон 9-10 Эпизод",
+    Status: "Стрим возможен",
     Current: true,
-    Date: "03.12.26",
-  },
-  {
-    NameRU: "Отбросы",
-    NameEN: "Misfits",
-    Status: "Сериал × 4 Сезон 1-2 Эпизод",
-    Current: true,
-    Date: "03.12.26",
-  },
-  {
-    NameRU: "Игра в кальмара",
-    NameEN: "Ojingeo geim",
-    Status: "Сериал × 3 Сезон 3-4 Эпизод",
-    Current: true,
-    Date: "03.12.26",
+    Date: "10.12.26",
   },
   // Пятница
   {
-    NameRU: "Пантеон",
-    NameEN: "Pantheon",
-    Status: "Мультсериал × 2 Сезон 1-4 Эпизод",
+    Status: "Стрим возможен",
     Current: true,
-    Date: "04.12.26",
+    Date: "11.12.26",
   },
   // Суббота
   {
     Status: "Стрим невозможен",
     Current: true,
-    Date: "05.12.26",
+    Date: "12.12.26",
   },
   // Воскресенье
   {
-    Status: "Стрим запланирован",
+    Status: "Стрим возможен",
     Current: true,
-    Date: "06.12.26",
+    Date: "13.12.26",
   },
 
   //#region Старое: Январь 26
@@ -3635,6 +3608,86 @@ const scheduleDatabase = [
     NameRU: "Покер",
     Current: false,
     Date: "29.11.26",
+  },
+  // Понедельник
+  {
+    Status: "Стрим невозможен",
+    Current: true,
+    Date: "30.11.26",
+  },
+  //#endregion
+  //#region Старое: Декабрь 26
+  // Вторник
+  {
+    NameRU: "Готэм",
+    NameEN: "Gotham",
+    Status: "Сериал × 2 Сезон 5-8 Эпизод",
+    Current: true,
+    Date: "01.12.26",
+  },
+  {
+    NameRU: "Игра в кальмара",
+    NameEN: "Ojingeo geim",
+    Status: "Сериал × 3 Сезон 1-2 Эпизод",
+    Current: true,
+    Date: "01.12.26",
+  },
+  // Среда
+  {
+    Status: "Стрим не состоялся",
+    Current: true,
+    Date: "02.12.26",
+  },
+  // Четверг
+  {
+    NameRU: "Готэм",
+    NameEN: "Gotham",
+    Status: "Сериал × 2 Сезон 9-10 Эпизод",
+    Current: true,
+    Date: "03.12.26",
+  },
+  {
+    NameRU: "Отбросы",
+    NameEN: "Misfits",
+    Status: "Сериал × 4 Сезон 1-2 Эпизод",
+    Current: true,
+    Date: "03.12.26",
+  },
+  {
+    NameRU: "Игра в кальмара",
+    NameEN: "Ojingeo geim",
+    Status: "Сериал × 3 Сезон 3-4 Эпизод",
+    Current: true,
+    Date: "03.12.26",
+  },
+  // Пятница
+  {
+    NameRU: "Пантеон",
+    NameEN: "Pantheon",
+    Status: "Мультсериал × 2 Сезон 1-4 Эпизод",
+    Current: true,
+    Date: "04.12.26",
+  },
+  // Суббота
+  {
+    Status: "Стрим невозможен",
+    Current: true,
+    Date: "05.12.26",
+  },
+  // Воскресенье
+  {
+    NameRU: "Чёрный клевер",
+    NameEN: "Black Clover",
+    Status: "Аниме × 2 Сезон 2-7 Эпизод",
+    Current: true,
+    Date: "06.12.26",
+  },
+  {
+    NameRU: "Квант милосердия",
+    NameEN: "Quantum of Solace",
+    Status: "Фильм",
+    Current: true,
+    Date: "06.12.26",
   },
   //#endregion
 ];

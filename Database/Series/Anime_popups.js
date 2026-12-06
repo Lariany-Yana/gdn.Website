@@ -11768,10 +11768,17 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1 Эпизод",
-          Date: "09.10.26",
+          Date: "09.10.2026",
           Donut: "donut-3",
           Link: ["vk", "456241918?t=2h20m36s"],
           Player: ["vk", "456241918", "a24f4f7d398e4476", "2h20m36s"],
+        },
+        {
+          Name: "2-7 Эпизод",
+          Date: "06.12.2026",
+          Donut: "donut-3",
+          Link: ["vk", "456241947?t=13m42s"],
+          Player: ["vk", "456241947", "00732faa302d556c", "0h13m42s"],
         },
       ],
     },

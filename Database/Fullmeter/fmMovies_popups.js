@@ -28,6 +28,35 @@ const fullmeterMoviePopups = {
       ],
     },
   ],
+  "Fullmeter-Movie_007": [
+    {
+      Title: "",
+      Cards: [
+        {
+          ID: "Fullmeter-Movie_Casino-Royale",
+          NameRU: "Казино Рояль",
+          NameEN: "Casino Royale",
+          Subtitles: false,
+          Donut: "donut-2",
+          Link: ["vk", "456241696?t=3h50m24s"],
+          Player: ["vk", "456241696", "eaf061493a9124ec", "3h50m24s"],
+          Image: ["tila3130-6232-4463-a430-633136313961/Max.webp", "tila3265-3733-4266-a431-316661656338/Min.webp"],
+          Type: "fullmeter-Movie",
+        },
+        {
+          ID: "Fullmeter-Movie_Quantum-of-Solace",
+          NameRU: "Квант милосердия",
+          NameEN: "Quantum of Solace",
+          Subtitles: false,
+          Donut: "donut-3",
+          Link: ["vk", "456241948?t=11m53s"],
+          Player: ["vk", "456241948", "1c6b39563ea8e861", "0h11m53s"],
+          Image: ["tila3464-6239-4665-a163-636438626337/Max.webp", "tila3534-3831-4530-b337-353563326637/Min.webp"],
+          Type: "fullmeter-Movie",
+        },
+      ],
+    },
+  ],
   "Fullmeter-Movie_Johnny-English": [
     {
       Title: "",

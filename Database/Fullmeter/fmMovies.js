@@ -148,6 +148,14 @@ const fullmeterMovie = [
     Type: "fullmeter-Movie",
   },
   {
+    ID: "Fullmeter-Movie_007",
+    NameRU: "Агент 007 || Джеймс Бонд",
+    NameEN: "James Bond 007",
+    Status: "Сборник",
+    Image: ["tila3163-6233-4237-b935-386537373737/Max.webp", "tila3930-6530-4430-b038-336666623831/Min.webp"],
+    Type: "fullmeter-Movie",
+  },
+  {
     ID: "Fullmeter-Movie_Johnny-English",
     NameRU: "Агент Джонни Инглиш",
     NameEN: "Johnny English",
@@ -1543,17 +1551,6 @@ const fullmeterMovie = [
     Link: ["vk", "456241318?t=12m15s"],
     Player: ["vk", "456241318", "c5263dab4e45e61f", "0h12m15s"],
     Image: "tild6262-6537-4666-b566-346634633761/photo.webp",
-    Type: "fullmeter-Movie",
-  },
-  {
-    ID: "Fullmeter-Movie_Casino-Royale",
-    NameRU: "Казино Рояль",
-    NameEN: "Casino Royale",
-    Subtitles: false,
-    Donut: "donut-2",
-    Link: ["vk", "456241696?t=3h50m24s"],
-    Player: ["vk", "456241696", "eaf061493a9124ec", "3h50m24s"],
-    Image: "tild3734-6532-4963-b638-366239366135/_.webp",
     Type: "fullmeter-Movie",
   },
   {
@@ -3735,7 +3732,7 @@ const fullmeterMovie = [
   },
   {
     ID: "Fullmeter-Movie_DC-Comics",
-    NameRU: "Фильмы DC Comics || ДиСи",
+    NameRU: "Фильмы DC Comics",
     Status: "Сборник",
     Image: "tild6564-3831-4431-b034-616433626331/_DC_Comics.webp",
     Type: "fullmeter-Movie",

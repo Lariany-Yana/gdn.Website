@@ -2786,14 +2786,14 @@ const amusementGamesPopups = {
       Episodes: [
         {
           Name: "1 Эпизод",
-          Date: "04.10.26",
+          Date: "04.10.2026",
           Donut: "donut-3",
           Link: ["vk", "456241915?t=13m42s"],
           Player: ["vk", "456241915", "c6621c2791dbc5d2", "0h13m42s"],
         },
         {
           Name: "2 Эпизод",
-          Date: "09.10.26",
+          Date: "09.10.2026",
           Donut: "donut-3",
           Link: ["vk", "456241918?t=2h59m42s"],
           Player: ["vk", "456241918", "a24f4f7d398e4476", "2h59m42s"],
@@ -3036,14 +3036,14 @@ const amusementGamesPopups = {
         },
         {
           Name: "7 Эпизод",
-          Date: "09.10.26",
+          Date: "09.10.2026",
           Donut: "donut-3",
           Link: ["vk", "456241918?t=12m20s"],
           Player: ["vk", "456241918", "a24f4f7d398e4476", "0h12m20s"],
         },
         {
           Name: "8 Эпизод",
-          Date: "09.10.26",
+          Date: "09.10.2026",
           Donut: "donut-3",
           Link: ["vk", "456241933?t=12m50s"],
           Player: ["vk", "456241933", "cdeff783c8d4c51a", "0h12m50s"],

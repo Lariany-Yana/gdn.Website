@@ -4559,7 +4559,7 @@ const seriesSerialsPopups = {
       Episodes: [
         {
           Name: "1-8 Эпизод",
-          Date: "21.10.26",
+          Date: "21.10.2026",
           Donut: "donut-3",
           Link: ["vk", "456241924?t=12m35s"],
           Player: ["vk", "456241924", "f2839104a235c2dd", "0h12m35s"],
@@ -4571,14 +4571,14 @@ const seriesSerialsPopups = {
       Episodes: [
         {
           Name: "1-6 Эпизод",
-          Date: "23.10.26",
+          Date: "23.10.2026",
           Donut: "donut-3",
           Link: ["vk", "456241923?t=1m36s"],
           Player: ["vk", "456241923", "2a1504a081e8a4ce", "0h1m36s"],
         },
         {
           Name: "7-12 Эпизод",
-          Date: "25.10.26",
+          Date: "25.10.2026",
           Donut: "donut-3",
           Link: ["vk", "456241925?t=12m19s"],
           Player: ["vk", "456241925", "15cba5375f26c65e", "0h12m19s"],

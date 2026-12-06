@@ -2,6 +2,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Alyosha-Popovich",
     NameRU: "Алёша Попович и Тугарин Змей",
+    Subtitles: false,
     Status: "До финала",
     Donut: "donut-3",
     Link: ["vk", "456241737?t=31m51s"],
@@ -12,6 +13,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Armored-Core-6",
     NameRU: "Armored Core VI: Fires of Rubicon",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-2",
     Image: "tild6666-3966-4561-a631-343866303831/ARMORED_CORE_VI_FIRE.webp",
@@ -20,6 +22,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_A-Way-Out",
     NameRU: "A Way Out",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-2",
     Image: "tild3664-3661-4161-b331-353362343666/A_Way_Out.webp",
@@ -28,6 +31,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Baldurs-Gate-3",
     NameRU: "Baldur's Gate 3",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-1",
     Image: "tild6365-6466-4134-b537-346333366131/Baldurs_Gate_3.webp",
@@ -36,6 +40,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_BioShock-Infinite",
     NameRU: "BioShock Infinite",
+    Subtitles: true,
     Status: "До финала + DLC",
     Donut: "donut-1",
     Image: "tild3430-3931-4862-a464-633365303938/BioShock_Infinite.webp",
@@ -44,6 +49,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Buckshot-Roulette",
     NameRU: "Buckshot Roulette",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-2",
     Image: "tild6566-6434-4338-b335-303930323732/Buckshot_Roulette.webp",
@@ -52,6 +58,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Celeste",
     NameRU: "Celeste",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-1",
     Link: ["vk", "456240639?t=8h23m33s"],
@@ -62,6 +69,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Choo-Choo-Charles",
     NameRU: "Choo-Choo Charles",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-1",
     Link: ["vk", "456239971?t=5h20m11s"],
@@ -72,6 +80,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Clair-Obscur-Expedition-33",
     NameRU: "Clair Obscur: Expedition 33",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-2",
     Image: "tild3637-6362-4631-a161-323461313262/Clair_Obscur_Expedit.webp",
@@ -80,6 +89,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Crusader-Kings-3",
     NameRU: "Crusader Kings III",
+    Subtitles: true,
     Status: "18 Часов",
     Donut: "donut-3",
     Image: "tild3934-3562-4234-b865-343930316639/img.webp",
@@ -88,6 +98,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Cuphead",
     NameRU: "Cuphead",
+    Subtitles: true,
     Status: "До финала + DLC",
     Donut: "donut-1",
     Image: "tild6165-3835-4535-a564-343031636530/Cuphead.webp",
@@ -96,6 +107,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Dark-Souls",
     NameRU: "Dark Souls",
+    Subtitles: true,
     Status: "До финала",
     Image: "tild3161-3032-4766-b233-643263656563/Dark_Souls.webp",
     Type: "amusement-Game",
@@ -111,6 +123,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Dead-Cells",
     NameRU: "Dead Cells",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-1",
     Image: "tild3865-3439-4562-b162-306337353066/Dead_Cells.webp",
@@ -119,6 +132,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Death-Stranding",
     NameRU: "Death Stranding",
+    Subtitles: true,
     Status: "9.5 Часов",
     Donut: "donut-2",
     Image: "tild3130-6262-4138-b262-373562613961/Death_Stranding.webp",
@@ -127,6 +141,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Detroit-Become-Human",
     NameRU: "Detroit: Become Human",
+    Subtitles: false,
     Status: "До финала",
     Image: "tild3836-3130-4461-a464-306131333236/Detroit_Become_Human.webp",
     Type: "amusement-Game",
@@ -134,6 +149,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Devil-May-Cry-5",
     NameRU: "Devil May Cry 5",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-2",
     Image: "tild3935-3032-4539-b732-323334303931/Devil_May_Cry_5.webp",
@@ -142,6 +158,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Disco-Elysium",
     NameRU: "Disco Elysium",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-1",
     Image: "tild6532-3834-4137-a235-656165613534/Disco_Elysium.webp",
@@ -150,6 +167,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Divinity-Original-Sin-2",
     NameRU: "Divinity: Original Sin 2",
+    Subtitles: true,
     Status: "До финала",
     Image: "tild6630-3733-4162-b962-323335336463/Divinity_Original_Si.webp",
     Type: "amusement-Game",
@@ -157,6 +175,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Dragon-Age-Origins",
     NameRU: "Dragon Age: Origins",
+    Subtitles: true,
     Status: "До финала",
     Image: "tild3566-3365-4261-b131-663433383966/Dragon_Age_Origins.webp",
     Type: "amusement-Game",
@@ -164,6 +183,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Elden-Ring",
     NameRU: "Elden Ring",
+    Subtitles: true,
     Status: "50 Часов",
     Donut: "donut-1",
     Image: "tild3664-6466-4863-b165-653863656563/Elden_Ring.webp",
@@ -172,6 +192,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_FEAR",
     NameRU: "F.E.A.R.",
+    Subtitles: false,
     Status: "До финала",
     Donut: "donut-2",
     Image: "tild3034-6164-4134-a165-393231626431/FEAR.webp",
@@ -180,6 +201,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Finding-Paradise",
     NameRU: "Finding Paradise",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-1",
     Image: "tild6261-3331-4765-b235-383739313263/Finding_Paradise.webp",
@@ -188,6 +210,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Five-Nights-at-Freddy",
     NameRU: "Five Nights at Freddy’s",
+    Subtitles: false,
     Status: "До финала",
     Donut: "donut-2",
     Link: ["vk", "456240804?t=5m47s"],
@@ -206,6 +229,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_God-of-War-2018",
     NameRU: "God of War",
+    Subtitles: false,
     Status: "До финала",
     Donut: "donut-2",
     Image: "tild3437-3233-4236-a230-626364323131/God_of_War_2018.webp",
@@ -214,6 +238,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_GTA-Vice-City-NGE",
     NameRU: "GTA Vice City: The Next-Gen Edition",
+    Subtitles: true,
     Status: "2 Часа",
     Donut: "donut-3",
     Link: ["vk", "456241859"],
@@ -224,6 +249,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Half-Life-2",
     NameRU: "Half-Life 2",
+    Subtitles: false,
     Status: "До финала",
     Donut: "donut-2",
     Image: "tild6437-6336-4362-b364-656334373965/Half-Life_2.webp",
@@ -232,6 +258,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Half-Life-Alyx",
     NameRU: "Half-Life&#2: Alyx",
+    Subtitles: true,
     Status: "1 Час",
     Donut: "donut-3",
     Link: ["vk", "456241759?t=13m45s"],
@@ -242,6 +269,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Helltaker",
     NameRU: "Helltaker",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-2",
     Link: ["vk", "456241117?t=15m33s"],
@@ -252,6 +280,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Hollow-Knight",
     NameRU: "Hollow Knight",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-2",
     Image: "tild6462-3666-4664-a466-343033643164/Hollow_Knight.webp",
@@ -260,6 +289,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Honkai-Star-Rail",
     NameRU: "Honkai: Star Rail",
+    Subtitles: true,
     Status: "2 Часа",
     Donut: "donut-1",
     Link: ["vk", "456239961?t=7h55m38s"],
@@ -270,6 +300,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Impostor-Factory",
     NameRU: "Impostor Factory",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-2",
     Image: "tild3366-3363-4264-a462-333766616663/Impostor_Factory.webp",
@@ -278,6 +309,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_INDIKA",
     NameRU: "INDIKA",
+    Subtitles: false,
     Status: "До финала",
     Donut: "donut-2",
     Image: "tild3230-6165-4432-a166-323832353861/INDIKA.webp",
@@ -286,6 +318,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Inscryption",
     NameRU: "Inscryption",
+    Subtitles: true,
     Status: "До финала",
     Link: ["boosty", "hiddenarchive/posts/0982e2bf-5fca-4824-8521-441758908c18"],
     Image: "tild6639-6666-4765-a331-646237353735/Inscryption.webp",
@@ -294,6 +327,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_It-Takes-Two",
     NameRU: "It Takes Two",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-1",
     Image: "tild6462-3364-4634-b564-366235303738/It_Takes_Two.webp",
@@ -310,6 +344,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Katawa-Shoujo",
     NameRU: "Katawa Shoujo",
+    Subtitles: true,
     Status: "11 Часов",
     Donut: "donut-1",
     Image: "tild3233-6432-4165-a666-336662383063/Katawa_Shoujo.webp",
@@ -326,6 +361,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Life-Is-Strange",
     NameRU: "Life Is Strange",
+    Subtitles: true,
     Status: "До финала + DLC",
     Donut: "donut-2",
     Image: "tild6465-3636-4262-a136-336662353264/Life_Is_Strange.webp",
@@ -334,6 +370,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_LISA-The-Painful",
     NameRU: "LISA: The Painful",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-1",
     Image: "tild3033-3463-4737-b938-303639306565/LISA_The_Painful.webp",
@@ -342,6 +379,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Little-Misfortune",
     NameRU: "Little Misfortune",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-1",
     Image: "tild3739-6232-4833-a339-366236656436/Little_Misfortune.webp",
@@ -350,6 +388,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Machinarium",
     NameRU: "Machinarium",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-3",
     Image: "tild3938-3564-4661-b131-373439656237/Machinarium.webp",
@@ -374,6 +413,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Metal-Gear-Rising-Revengeance",
     NameRU: "Metal Gear Rising: Revengeance",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-1",
     Image: "tild3731-3433-4238-b730-396234363237/Metal_Gear_Rising_Re.webp",
@@ -389,6 +429,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_MiSide",
     NameRU: "MiSide",
+    Subtitles: false,
     Status: "До финала",
     Donut: "donut-2",
     Link: ["vk", "456241409?t=1m30s"],
@@ -407,6 +448,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Need-for-Speed-Most-Wanted",
     NameRU: "Need for Speed: Most Wanted",
+    Subtitles: false,
     Status: "5.5 Часов",
     Donut: "donut-2",
     Image: "tild3233-6132-4138-b532-333735346565/Need_for_Speed_Most_.webp",
@@ -431,6 +473,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_One-Night-at-Flumptys",
     NameRU: "One Night at Flumpty's",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-2",
     Link: ["vk", "456240804?t=2h8m"],
@@ -441,6 +484,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Pathfinder-Wrath-of-the-Righteous",
     NameRU: "Pathfinder: Wrath of the Righteous",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-2",
     Image: "tild3538-6361-4032-b639-376338636539/Pathfinder_Wrath_of_.webp",
@@ -449,6 +493,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Pathologic-2",
     NameRU: "Pathologic 2 || Мор",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-1",
     Image: "tild6239-6163-4938-b834-306238643130/Pathologic_2.webp",
@@ -465,6 +510,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Poppy-Playtime",
     NameRU: "Poppy Playtime",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-1",
     Link: ["vk", "456240600?t=3h36m50s"],
@@ -475,6 +521,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Quantum-Break",
     NameRU: "Quantum Break",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-2",
     Image: "tild3030-6238-4039-b861-616431313035/Quantum_Break.webp",
@@ -491,6 +538,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Red-Dead-Redemption-2",
     NameRU: "Red Dead Redemption 2",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-2",
     Image: "tild6632-3133-4862-b735-356466613937/Red_Dead_Redemption_.webp",
@@ -499,6 +547,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Return-of-the-Obra-Dinn",
     NameRU: "Return of the Obra Dinn",
+    Subtitles: true,
     Status: "1 Час",
     Donut: "donut-1",
     Link: ["vk", "456240407?t=4h42m25s"],
@@ -509,6 +558,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Rhythm-Heaven",
     NameRU: "Rhythm Heaven",
+    Subtitles: true,
     Status: "2 Часа",
     Donut: "donut-2",
     Link: ["vk", "456241620?t=13m23s"],
@@ -519,6 +569,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Rusty-Lake",
     NameRU: "Rusty Lake",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-1",
     Image: "tild6131-3965-4134-b737-386233393836/Rusty_Lake.webp",
@@ -535,6 +586,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Sifu",
     NameRU: "Sifu",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-2",
     Image: "tild3736-3739-4137-a262-363166623430/Sifu.webp",
@@ -543,6 +595,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_SIGNALIS",
     NameRU: "SIGNALIS",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-2",
     Image: "tild6365-3335-4436-b932-646231303336/SIGNALIS.webp",
@@ -551,6 +604,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Silent-Hill-2-Remake",
     NameRU: "Silent Hill 2 Remake",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-2",
     Image: "tild3461-3866-4237-a665-336466653239/Silent_Hill_2_Remake.webp",
@@ -559,6 +613,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Slay-the-Princess",
     NameRU: "Slay the Princess",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-3",
     Image: "tild6366-3433-4434-b765-386638396662/Slay_the_Princess.webp",
@@ -567,6 +622,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Split-Fiction",
     NameRU: "Split Fiction",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-2",
     Image: "tild6135-3563-4634-a561-313331393638/Split_Fiction.webp",
@@ -593,6 +649,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_The-Alters",
     NameRU: "The Alters",
+    Subtitles: true,
     Status: "6 Часов",
     Donut: "donut-3",
     Image: ["tild6335-3435-4639-b030-393333336536/Max.webp", "tild3637-3833-4330-a433-366330326535/Min.webp"],
@@ -603,8 +660,8 @@ const amusementGames = [
     NameRU: "The Cabin Factory",
     Status: "До финала",
     Donut: "donut-2",
-    Link: ["vk", "456241439?t=13m12s"],
-    Player: ["vk", "456241439", "bb8e891e4662b26d", "0h13m12s"],
+    Link: ["vk", "456241537?t=11m32s"],
+    Player: ["vk", "456241537", "446b50bb5dcfef67", "0h11m32s"],
     Image: "tild3665-6239-4633-b636-613162333037/The_Cabin_Factory.webp",
     Type: "amusement-Game",
   },
@@ -621,6 +678,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_The-Invincible",
     NameRU: "The Invincible",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-2",
     Image: "tild3530-3834-4566-a561-313238303834/The_Invincible.webp",
@@ -629,6 +687,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_The-Life-and-Suffering-of-Sir-Brante",
     NameRU: "The Life and Suffering of Sir Brante",
+    Subtitles: false,
     Status: "До финала",
     Donut: "donut-2",
     Image: "tild3436-6662-4533-b162-343330626635/The_Life_and_Sufferi.webp",
@@ -637,6 +696,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_The-Mortuary-Assistant",
     NameRU: "The Mortuary Assistant",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-1",
     Image: "tild3665-3331-4161-b838-383639366163/The_Mortuary_Assista.webp",
@@ -645,6 +705,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_The-Stanley-Parable",
     NameRU: "The Stanley Parable",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-1",
     Image: "tild6430-3938-4566-b766-643664313139/The_Stanley_Parable.webp",
@@ -653,6 +714,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_This-Is-the-Police",
     NameRU: "This Is the Police",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-1",
     Image: "tild6133-3538-4930-b036-666166643830/This_Is_the_Police.webp",
@@ -661,6 +723,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Undertale",
     NameRU: "Undertale",
+    Subtitles: true,
     Status: "До финала",
     Donut: "donut-1",
     Image: "tild3166-3065-4361-a164-333963646633/Undertale.webp",
@@ -669,6 +732,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_Warhammer-40K-Rogue-Trader",
     NameRU: "Warhammer 40 000: Rogue Trader",
+    Subtitles: true,
     Status: "20 Часов",
     Donut: "donut-3",
     Image: "tild3263-3431-4363-a433-363131613736/img.webp",

@@ -1632,7 +1632,7 @@ const seriesAnime = [
     ID: "Series-Anime_Black-Clover",
     NameRU: "Чёрный клевер",
     NameEN: "Black Clover",
-    Status: "1 Сезон, 2 Сезон 1/↻ Эпизод + Фильм",
+    Status: "1 Сезон, 2 Сезон 1-7/↻ Эпизод + Фильм",
     Subtitles: true,
     Donut: "donut-1",
     Image: ["tila3039-3533-4066-b739-353135343937/Max.webp", "tila3032-6430-4763-a436-313261326333/Min.webp"],
