@@ -3612,7 +3612,7 @@ const scheduleDatabase = [
   // Понедельник
   {
     Status: "Стрим невозможен",
-    Current: true,
+    Current: false,
     Date: "30.11.26",
   },
   //#endregion
@@ -3622,20 +3622,20 @@ const scheduleDatabase = [
     NameRU: "Готэм",
     NameEN: "Gotham",
     Status: "Сериал × 2 Сезон 5-8 Эпизод",
-    Current: true,
+    Current: false,
     Date: "01.12.26",
   },
   {
     NameRU: "Игра в кальмара",
     NameEN: "Ojingeo geim",
     Status: "Сериал × 3 Сезон 1-2 Эпизод",
-    Current: true,
+    Current: false,
     Date: "01.12.26",
   },
   // Среда
   {
     Status: "Стрим не состоялся",
-    Current: true,
+    Current: false,
     Date: "02.12.26",
   },
   // Четверг
@@ -3643,21 +3643,21 @@ const scheduleDatabase = [
     NameRU: "Готэм",
     NameEN: "Gotham",
     Status: "Сериал × 2 Сезон 9-10 Эпизод",
-    Current: true,
+    Current: false,
     Date: "03.12.26",
   },
   {
     NameRU: "Отбросы",
     NameEN: "Misfits",
     Status: "Сериал × 4 Сезон 1-2 Эпизод",
-    Current: true,
+    Current: false,
     Date: "03.12.26",
   },
   {
     NameRU: "Игра в кальмара",
     NameEN: "Ojingeo geim",
     Status: "Сериал × 3 Сезон 3-4 Эпизод",
-    Current: true,
+    Current: false,
     Date: "03.12.26",
   },
   // Пятница
@@ -3665,13 +3665,13 @@ const scheduleDatabase = [
     NameRU: "Пантеон",
     NameEN: "Pantheon",
     Status: "Мультсериал × 2 Сезон 1-4 Эпизод",
-    Current: true,
+    Current: false,
     Date: "04.12.26",
   },
   // Суббота
   {
     Status: "Стрим невозможен",
-    Current: true,
+    Current: false,
     Date: "05.12.26",
   },
   // Воскресенье
@@ -3679,14 +3679,14 @@ const scheduleDatabase = [
     NameRU: "Чёрный клевер",
     NameEN: "Black Clover",
     Status: "Аниме × 2 Сезон 2-7 Эпизод",
-    Current: true,
+    Current: false,
     Date: "06.12.26",
   },
   {
     NameRU: "Квант милосердия",
     NameEN: "Quantum of Solace",
     Status: "Фильм",
-    Current: true,
+    Current: false,
     Date: "06.12.26",
   },
   //#endregion
