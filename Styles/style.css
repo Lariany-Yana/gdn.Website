@@ -273,6 +273,9 @@ body[data-theme="dark"] {
   }
 }
 
+.popup[id="search-popup"] > .close::after {
+  content: "Закрыть поиск" !important;
+}
 .popup[id="player-popup"] > .close::after {
   content: "Закрыть плеер" !important;
 }
@@ -764,6 +767,9 @@ body[data-theme="dark"] {
     gap: var(--padding-S);
 
     & > .sorting {
+      z-index: 5;
+      position: sticky;
+      top: 0;
       display: flex;
       flex-direction: row;
       gap: var(--padding-S);
@@ -773,6 +779,7 @@ body[data-theme="dark"] {
       border-radius: var(--radius-L);
       padding: var(--padding-btn);
       box-sizing: border-box;
+      border: 2px var(--border-color) solid;
       .sort {
         all: unset;
         cursor: pointer;
@@ -2098,6 +2105,7 @@ body[data-theme="dark"] {
     }
 
     .content .sorting {
+      position: relative;
       display: flex;
       flex-direction: column;
       width: 100%;

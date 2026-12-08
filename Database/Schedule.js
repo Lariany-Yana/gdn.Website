@@ -60,7 +60,15 @@ const scheduleDatabase = [
   },
   // Вторник
   {
-    Status: "Стрим запланирован",
+    NameRU: "Warhammer 40 000: Rogue Trader",
+    Status: "Игра",
+    Current: true,
+    Date: "08.12.26",
+  },
+  {
+    NameRU: "Готэм",
+    NameEN: "Gotham",
+    Status: "Сериал × 2 Сезон 11-12 Эпизод",
     Current: true,
     Date: "08.12.26",
   },

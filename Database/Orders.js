@@ -884,95 +884,10 @@ const ordersDatabase = [
   //#endregion
   //#region ~В уточнении~
   {
-    ID: "order_Ojingeo-geim-3",
-    NameRU: "Игра в кальмара",
-    NameEN: "Ojingeo geim",
-    Status: "Сериал ⨯ Просмотрено: 3 Сезон 1-4/6 Эпизод",
-    Type: "order-determinate",
-    Slots: [
-      {
-        Name: "Без имени",
-        Slot: "2", // 3 Сезон 1-4 Эпизод
-        Date: "Без даты",
-        Listed: false,
-      },
-    ],
-  },
-  {
-    NameRU: "Игра в кальмара",
-    NameEN: "Ojingeo geim",
-    Status: "Сериал ⨯ Просмотрено: 2 Сезон 1-7/7 Эпизод",
-    Type: "order-determinate",
-    Slots: [
-      {
-        Name: "plague_9bit",
-        Slot: "1", // 2 Сезон 1-2 Эпизод
-        Date: "09.01.25",
-        Listed: true,
-      },
-      {
-        Name: "Без имени",
-        Slot: "2.5", // 2 Сезон 3-4 Эпизод
-        Date: "Без даты",
-        Listed: false,
-      },
-    ],
-  },
-  {
-    ID: "order_Gotham-2",
-    NameRU: "Готэм",
-    NameEN: "Gotham",
-    Status: "Сериал × Просмотрено: 2 Сезон 1-10/22 Эпизод",
-    Type: "order-determinate",
-    Slots: [
-      {
-        Name: "ТВОЮ МАТЬ",
-        Slot: "1", // 2 Сезон 1-2 Эпизод
-        Date: "18.10.26",
-        Listed: true,
-      },
-      {
-        Name: "Без имени",
-        Slot: "4", // 2 Сезон 3-10 Эпизод
-        Date: "Без даты",
-        Listed: false,
-      },
-    ],
-  },
-  {
-    NameRU: "Ван Пис",
-    NameEN: "One Piece",
-    Status: "Аниме × Прочитано: 1179-1199 Главы",
-    Type: "order-determinate",
-    Slots: [
-      {
-        Name: "Без имени",
-        Slot: "2",
-        Date: "Без даты",
-        Listed: false,
-      },
-    ],
-  },
-  {
-    NameRU: "Sheker. Последний шанс",
-    Status: "Фильм",
-    Type: "order-determinate",
-    Slots: [
-      {
-        Name: "Без имени",
-        Slot: "1",
-        Date: "Без даты",
-        Listed: false,
-      },
-    ],
-  },
-  //#endregion
-  //#region ~Нужен дозаказ~
-  {
     ID: "order_Rogue-Trader",
     NameRU: "Warhammer 40 000: Rogue Trader",
-    Status: "Игра × Наиграно: 20 Часов",
-    Type: "order-incomplete",
+    Status: "Игра × Наиграно: 22 Часа",
+    Type: "order-determinate",
     Slots: [
       {
         Name: "Ekemlyr",
@@ -1034,8 +949,99 @@ const ordersDatabase = [
         Date: "09.10.26",
         Listed: true,
       },
+      {
+        Name: "Без имени",
+        Slot: "1",
+        Date: "Без даты",
+        Listed: false,
+      },
     ],
   },
+  {
+    ID: "order_Ojingeo-geim-3",
+    NameRU: "Игра в кальмара",
+    NameEN: "Ojingeo geim",
+    Status: "Сериал ⨯ Просмотрено: 3 Сезон 1-4/6 Эпизод",
+    Type: "order-determinate",
+    Slots: [
+      {
+        Name: "Без имени",
+        Slot: "2", // 3 Сезон 1-4 Эпизод
+        Date: "Без даты",
+        Listed: false,
+      },
+    ],
+  },
+  {
+    NameRU: "Игра в кальмара",
+    NameEN: "Ojingeo geim",
+    Status: "Сериал ⨯ Просмотрено: 2 Сезон 1-7/7 Эпизод",
+    Type: "order-determinate",
+    Slots: [
+      {
+        Name: "plague_9bit",
+        Slot: "1", // 2 Сезон 1-2 Эпизод
+        Date: "09.01.25",
+        Listed: true,
+      },
+      {
+        Name: "Без имени",
+        Slot: "2.5", // 2 Сезон 3-4 Эпизод
+        Date: "Без даты",
+        Listed: false,
+      },
+    ],
+  },
+  {
+    ID: "order_Gotham-2",
+    NameRU: "Готэм",
+    NameEN: "Gotham",
+    Status: "Сериал × Просмотрено: 2 Сезон 1-12/22 Эпизод",
+    Type: "order-determinate",
+    Slots: [
+      {
+        Name: "ТВОЮ МАТЬ",
+        Slot: "1", // 2 Сезон 1-2 Эпизод
+        Date: "18.10.26",
+        Listed: true,
+      },
+      {
+        Name: "Без имени",
+        Slot: "5", // 2 Сезон 3-12 Эпизод
+        Date: "Без даты",
+        Listed: false,
+      },
+    ],
+  },
+  {
+    NameRU: "Ван Пис",
+    NameEN: "One Piece",
+    Status: "Аниме × Прочитано: 1179-1199 Главы",
+    Type: "order-determinate",
+    Slots: [
+      {
+        Name: "Без имени",
+        Slot: "2",
+        Date: "Без даты",
+        Listed: false,
+      },
+    ],
+  },
+  {
+    NameRU: "Sheker. Последний шанс",
+    Status: "Фильм",
+    Type: "order-determinate",
+    Slots: [
+      {
+        Name: "Без имени",
+        Slot: "1",
+        Date: "Без даты",
+        Listed: false,
+      },
+    ],
+  },
+  //#endregion
+  //#region ~Нужен дозаказ~
   {
     ID: "order_Muri-ja-Nakatta",
     NameRU: "У меня нет любовницы! (А может и есть?!)",

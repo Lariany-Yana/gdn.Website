@@ -3055,6 +3055,13 @@ const amusementGamesPopups = {
           Link: ["vk", "456241937?t=2h23m16s"],
           Player: ["vk", "456241937", "3ca351838e08e91c", "2h23m16s"],
         },
+        {
+          Name: "10 Эпизод",
+          Date: "08.12.2026",
+          Donut: "donut-3",
+          Link: ["vk", "456241949?t=13m32s"],
+          Player: ["vk", "456241949", "809fff84a6b6b64f", "2h41m17s"],
+        },
       ],
     },
   ],
