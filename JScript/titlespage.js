@@ -297,7 +297,15 @@ function createProjectPopupContent(projectId, projectsDb, popupsDb) {
 
     if (hasTitle) {
       const titleEl = seasonEl.querySelector(".title");
-      if (titleEl) titleEl.textContent = seasonData.Title;
+      if (titleEl) {
+        titleEl.textContent = seasonData.Title;
+
+        if (typeof seasonData.Subtitles === "boolean") {
+          const versionSpan = document.createElement("div");
+          versionSpan.classList.add(seasonData.Subtitles ? "sub" : "dub");
+          titleEl.insertAdjacentElement("afterend", versionSpan);
+        }
+      }
     }
 
     const episodesContainer = seasonEl.querySelector(".episodes");
@@ -451,15 +459,13 @@ function updateSubtitlesVersion(container, item) {
   const versionEl = container.querySelector(".simple.version");
   if (!versionEl) return;
 
-  let subtitles = item.Subtitles;
-  if (typeof subtitles === "string") {
-    const value = subtitles.trim().toLowerCase();
-    if (value === "true") subtitles = true;
-    else if (value === "false") subtitles = false;
-    else return;
-  }
+  const subtitles = item.Subtitles;
 
-  if (subtitles === true) {
+  if (Array.isArray(subtitles)) {
+    if (subtitles.includes(true) && subtitles.includes(false)) {
+      versionEl.classList.add("sub", "dub");
+    }
+  } else if (subtitles === true) {
     versionEl.classList.add("sub");
   } else if (subtitles === false) {
     versionEl.classList.add("dub");

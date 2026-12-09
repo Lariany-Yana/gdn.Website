@@ -148,7 +148,7 @@ const amusementGames = [
   },
   {
     ID: "Amusement-Games_Devil-May-Cry-5",
-    NameRU: "Devil May Cry 5",
+    NameRU: "Devil May Cry 5 || DMC",
     Subtitles: true,
     Status: "До финала",
     Donut: "donut-2",
