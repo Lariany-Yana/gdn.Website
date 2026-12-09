@@ -486,7 +486,7 @@ class SiteEngine {
     });
   }
 
-  // --- ФИЛЬТР КАРТОЧЕК ПО УРОВНЮ ПОДПИСКИ (DONUT) ---
+  // --- ФИЛЬТР КАРТОЧЕК: УРОВЕНЬ ПОДПИСКИ (DONUT) И ВЕРСИЯ (SUB / DUB) ---
 
   initSorting() {
     const template = document.getElementById("sorting-template");
@@ -519,14 +519,21 @@ class SiteEngine {
       btn.classList.toggle("active", isActive);
     });
 
-    // Гарантия: хотя бы один переключатель всегда включён
-    if (!Object.values(this.sortingState).some(Boolean)) {
-      const firstBtn = sortButtons[0];
-      if (firstBtn && firstBtn.dataset.type) {
+    // Гарантия: в КАЖДОЙ группе (donut / sub+dub) хотя бы один переключатель включён
+    const groupFirstBtn = {};
+    sortButtons.forEach((btn) => {
+      const type = btn.dataset.type;
+      if (!type) return;
+      const group = this.getSortGroup(type);
+      if (!groupFirstBtn[group]) groupFirstBtn[group] = btn;
+    });
+
+    Object.entries(groupFirstBtn).forEach(([group, firstBtn]) => {
+      if (!this.isAnyActiveInGroup(group)) {
         this.sortingState[firstBtn.dataset.type] = true;
         firstBtn.classList.add("active");
       }
-    }
+    });
 
     this.sortingEl.addEventListener("click", (e) => {
       const btn = e.target.closest("button.sort");
@@ -536,8 +543,9 @@ class SiteEngine {
       if (!type) return;
 
       const isActive = btn.classList.contains("active");
-      // Запрещаем выключение последнего активного переключателя
-      if (isActive && Object.values(this.sortingState).filter(Boolean).length <= 1) return;
+      // Запрещаем выключение последнего активного переключателя ВНУТРИ его группы
+      const group = this.getSortGroup(type);
+      if (isActive && this.countActiveInGroup(group) <= 1) return;
 
       this.sortingState[type] = !isActive;
       btn.classList.toggle("active", !isActive);
@@ -554,6 +562,34 @@ class SiteEngine {
     } catch (e) {
       console.error(`Ошибка при сохранении ${this.sortingKey}:`, e);
     }
+  }
+
+  // Группы фильтров изолированы друг от друга:
+  // "subs" — кнопки data-type="sub" / "dub", "donut" — все остальные (donut-0..donut-3)
+  getSortGroup(type) {
+    return type === "sub" || type === "dub" ? "subs" : "donut";
+  }
+
+  countActiveInGroup(group) {
+    return Object.entries(this.sortingState).filter(([type, active]) => active && this.getSortGroup(type) === group).length;
+  }
+
+  isAnyActiveInGroup(group) {
+    return this.countActiveInGroup(group) > 0;
+  }
+
+  // Возвращает "sub" / "dub" или null, если карточка не участвует в фильтре по версии
+  // (есть и sub, и dub — Subtitles: [true, false]; либо свойство Subtitles не задано)
+  getCardSubtitleType(card) {
+    const versionEl = card.querySelector(".simple.version");
+    if (!versionEl) return null;
+
+    const isSub = versionEl.classList.contains("sub");
+    const isDub = versionEl.classList.contains("dub");
+
+    if (isSub && !isDub) return "sub";
+    if (isDub && !isSub) return "dub";
+    return null;
   }
 
   getCardDonutType(card) {
@@ -583,8 +619,14 @@ class SiteEngine {
       let visibleCount = 0;
 
       section.querySelectorAll(".card").forEach((card) => {
-        const type = this.getCardDonutType(card);
-        const isVisible = this.sortingState[type] !== false;
+        const donutType = this.getCardDonutType(card);
+        const subType = this.getCardSubtitleType(card);
+
+        const donutOk = this.sortingState[donutType] !== false;
+        // Карточки без однозначной версии (обе или не заданы) всегда проходят фильтр sub/dub
+        const subOk = subType === null || this.sortingState[subType] !== false;
+
+        const isVisible = donutOk && subOk;
         card.style.display = isVisible ? "" : "none";
         if (isVisible) visibleCount++;
       });

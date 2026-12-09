@@ -803,15 +803,15 @@ body[data-theme="dark"] {
         }
 
         &.sub {
-          display: none;
-          color: var(--text-color-main);
+          color: var(--tracking-color);
+          font-weight: bold;
           &::after {
             content: "Субтитры";
           }
         }
         &.dub {
-          display: none;
-          color: var(--text-color-main);
+          color: var(--tracking-color);
+          font-weight: bold;
           &::after {
             content: "Озвучка";
           }
