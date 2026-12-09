@@ -448,6 +448,48 @@ const seriesAnimePopups = {
       ],
     },
   ],
+
+  "Series-Anime_Bakuman": [
+    {
+      Title: "1 Сезон",
+      Episodes: [
+        {
+          Name: "1-4 Эпизод",
+          Date: "12.02.2021",
+          Link: ["vk", "456240870"],
+          Player: ["vk", "456240870", "bc6311d3a7e111ef", "0h0m0s"],
+        },
+        {
+          Name: "5-8 Эпизод",
+          Date: "19.02.2021",
+          Lost: true,
+        },
+        {
+          Name: "9-12 Эпизод",
+          Date: "26.02.2021",
+          Link: ["vk", "456240871"],
+          Player: ["vk", "456240871", "19ed36c2646dad7c", "0h0m0s"],
+        },
+        {
+          Name: "13-16 Эпизод",
+          Date: "07.03.2021",
+          Link: ["vk", "456240872"],
+          Player: ["vk", "456240872", "4dd986fb1111aad1", "0h0m0s"],
+        },
+        {
+          Name: "17-20 Эпизод",
+          Date: "14.03.2021",
+          Link: ["vk", "456240873"],
+          Player: ["vk", "456240873", "013d53fe79e4500d", "0h0m0s"],
+        },
+        {
+          Name: "21-25 Эпизод",
+          Date: "17.03.2021",
+          Lost: true,
+        },
+      ],
+    },
+  ],
   "Series-Anime_Kuroko-no-Basket": [
     {
       Title: "1 Сезон",
