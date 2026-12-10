@@ -245,7 +245,7 @@ const seriesSerials = [
     NameRU: "Игра в Кальмара",
     NameEN: "Ojingeo geim",
     Subtitles: true,
-    Status: "2 Сезона, 3 Сезон 1-4/6 Эпизод",
+    Status: "3 Сезона",
     Donut: "donut-1",
     Image: "tild6230-3565-4261-b466-373932613331/__.webp",
     Type: "series-Serial",

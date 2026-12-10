@@ -961,12 +961,12 @@ const ordersDatabase = [
     ID: "order_Ojingeo-geim-3",
     NameRU: "Игра в кальмара",
     NameEN: "Ojingeo geim",
-    Status: "Сериал ⨯ Просмотрено: 3 Сезон 1-4/6 Эпизод",
+    Status: "Сериал ⨯ Просмотрено: 3 Сезон 1-6/6 Эпизод",
     Type: "order-determinate",
     Slots: [
       {
         Name: "Без имени",
-        Slot: "2", // 3 Сезон 1-4 Эпизод
+        Slot: "3", // 3 Сезон 1-6 Эпизод
         Date: "Без даты",
         Listed: false,
       },

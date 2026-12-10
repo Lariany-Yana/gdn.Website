@@ -80,7 +80,14 @@ const scheduleDatabase = [
   },
   // Четверг
   {
-    Status: "Стрим возможен",
+    NameRU: "Игра в кальмара",
+    NameEN: "Ojingeo geim",
+    Status: "Сериал × 3 Сезон 5-6 Эпизод",
+    Current: true,
+    Date: "10.12.26",
+  },
+  {
+    NameRU: "Покер",
     Current: true,
     Date: "10.12.26",
   },
