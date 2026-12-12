@@ -3812,6 +3812,18 @@ const fullmeterMovie = [
     Type: "fullmeter-Movie",
   },
   {
+    ID: "Fullmeter-Movie_Frankenstein",
+    NameRU: "Франкенштейн",
+    NameEN: "Frankenstein",
+    Subtitles: true,
+    Date: "11.12.2026",
+    Donut: "donut-3",
+    Link: ["vk", "456241953?t=13m5s"],
+    Player: ["vk", "456241953", "4db81b41a835c9a2", "0h13m5s"],
+    Image: ["tila3136-6561-4931-b066-656536363731/Max.webp", "tila3537-6234-4663-b836-373136623765/Min.webp"],
+    Type: "fullmeter-Movie",
+  },
+  {
     ID: "Fullmeter-Movie_Fast-and-Furious",
     NameRU: "Форсаж: Семья – это главное",
     NameEN: "The Fast and the Furious",

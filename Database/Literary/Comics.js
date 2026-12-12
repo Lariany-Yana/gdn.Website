@@ -1,13 +1,12 @@
 const literatureComics = [
   {
+    ID: "Literary-Comics_Batman-Who-Laughs",
     NameRU: "Бэтмен, который смеётся (2017)",
     NameEN: "The Batman Who Laughs",
     Status: "До финала",
     Donut: "donut-1",
     Link: ["vk", "456240162?t=12m57s"],
     Player: ["vk", "456240162", "930a61fdc40bc795", "0h12m57s"],
-
-    ID: "Literary-Comics_Batman-Who-Laughs",
     Image: "tild6334-3632-4439-b866-386133646365/_The_Batman_Who_Laug.webp",
     Type: "literature-Comics",
   },
@@ -21,21 +20,12 @@ const literatureComics = [
     Type: "literature-Comics",
   },
   {
-    NameRU: "Мстители Хикмана",
-    NameEN: "Avengers by Jonathan Hickman",
-    Status: "1-13/44 Главы",
+    ID: "Literary-Comics_Marvel-Avengers",
+    NameRU: "Мстители Квордика",
+    NameEN: "Marvel Avengers",
+    Status: "Хронология",
     Donut: "donut-3",
-    ID: "Literary-Comics_Avengers-Jonathan-Hickman",
     Image: "tild6263-3665-4032-b736-663939656337/img.webp",
-    Type: "literature-Comics",
-  },
-  {
-    NameRU: "Новые Мстители",
-    NameEN: "New Avengers",
-    Status: "1-6/64 Главы",
-    Donut: "donut-3",
-    ID: "Literary-Comics_New-Avengers",
-    Image: "tild6130-3134-4135-a161-333164313462/img.webp",
     Type: "literature-Comics",
   },
   {

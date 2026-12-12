@@ -27,9 +27,21 @@ const literatureComicsPopups = {
       ],
     },
   ],
-  "Literary-Comics_Avengers-Jonathan-Hickman": [
+  "Literary-Comics_Marvel-Avengers": [
     {
-      Title: "",
+      Title: "Новые мстители",
+      Episodes: [
+        {
+          Name: "1-3 Главы",
+          Date: "01.09.2026",
+          Donut: "donut-3",
+          Link: ["vk", "456241894?t=2h36m46s"],
+          Player: ["vk", "456241894", "2ffed7658943a3df", "2h36m46s"],
+        },
+      ],
+    },
+    {
+      Title: "Мстители Хикмана",
       Episodes: [
         {
           Name: "1-3 Главы",
@@ -45,6 +57,23 @@ const literatureComicsPopups = {
           Link: ["vk", "456241909?t=4h26m55s"],
           Player: ["vk", "456241909", "28f0e47ffe3e61a9", "4h26m55s"],
         },
+      ],
+    },
+    {
+      Title: "Новые мстители",
+      Episodes: [
+        {
+          Name: "4-6 Главы",
+          Date: "24.09.2026",
+          Donut: "donut-3",
+          Link: ["vk", "456241909?t=4h55m28s"],
+          Player: ["vk", "456241909", "28f0e47ffe3e61a9", "4h55m28s"],
+        },
+      ],
+    },
+    {
+      Title: "Мстители Хикмана",
+      Episodes: [
         {
           Name: "6-13 Главы",
           Date: "08.11.2026",
@@ -54,24 +83,51 @@ const literatureComicsPopups = {
         },
       ],
     },
-  ],
-  "Literary-Comics_New-Avengers": [
     {
-      Title: "",
+      Title: "Новые мстители",
       Episodes: [
         {
-          Name: "1-3 Главы",
-          Date: "01.09.2026",
+          Name: "7 Глава",
+          Date: "11.12.2026",
           Donut: "donut-3",
-          Link: ["vk", "456241894?t=2h36m46s"],
-          Player: ["vk", "456241894", "2ffed7658943a3df", "2h36m46s"],
+          Link: ["vk", "456241952?t=13m"],
+          Player: ["vk", "456241952", "a55783ea80665fc6", "0h13m0s"],
         },
+      ],
+    },
+    {
+      Title: "Мстители Хикмана",
+      Episodes: [
         {
-          Name: "4-6 Главы",
-          Date: "24.09.2026",
+          Name: "14-17 Глава",
+          Date: "11.12.2026",
           Donut: "donut-3",
-          Link: ["vk", "456241909?t=4h55m28s"],
-          Player: ["vk", "456241909", "28f0e47ffe3e61a9", "4h55m28s"],
+          Link: ["vk", "456241952?t=29m10s"],
+          Player: ["vk", "456241952", "a55783ea80665fc6", "0h29m10s"],
+        },
+      ],
+    },
+    {
+      Title: "Новые мстители",
+      Episodes: [
+        {
+          Name: "8 Глава",
+          Date: "11.12.2026",
+          Donut: "donut-3",
+          Link: ["vk", "456241952?t=1h18m20s"],
+          Player: ["vk", "456241952", "a55783ea80665fc6", "1h18m20s"],
+        },
+      ],
+    },
+    {
+      Title: "Бесконечность",
+      Episodes: [
+        {
+          Name: "1 Глава",
+          Date: "11.12.2026",
+          Donut: "donut-3",
+          Link: ["vk", "456241952?t=1h30m10s"],
+          Player: ["vk", "456241952", "a55783ea80665fc6", "1h30m10s"],
         },
       ],
     },

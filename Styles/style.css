@@ -998,6 +998,9 @@ body[data-theme="dark"] {
       &:is([id$="Anime_Mobile-Suit-Gundam"], [id$="Anime_Gundam-UNIVERSAL-CENTURY"], [id$="Anime_Gundam-COSMIC-ERA"], [id$="Anime_Gundam-ANNO-DOMINI"], [id$="Anime_Gundam-FUTURE-CENTURY"], [id$="Anime_Gundam-AFTER-COLONY"], [id$="Anime_Gundam-AD-STELLA"], [id$="Anime_Gundam-POST-DISASTER"]) .about .simple.status::before {
         content: unset !important;
       }
+      &:is([id$="Literary-Comics_Marvel-Avengers"]) .about .simple.status::before {
+        content: unset !important;
+      }
 
       &[id^="Fullmeter-"] .about .simple.status::before {
         content: unset;
@@ -1655,6 +1658,19 @@ body[data-theme="dark"] {
 
     &:is([id$="Anime_Mobile-Suit-Gundam"], [id$="Anime_Gundam-UNIVERSAL-CENTURY"], [id$="Anime_Gundam-COSMIC-ERA"], [id$="Anime_Gundam-ANNO-DOMINI"], [id$="Anime_Gundam-FUTURE-CENTURY"], [id$="Anime_Gundam-AFTER-COLONY"], [id$="Anime_Gundam-AD-STELLA"], [id$="Anime_Gundam-POST-DISASTER"]) .info .group .watch::after {
       content: "\20сборник";
+    }
+
+    &:is([id$="Comics_Marvel-Avengers"]) .info {
+      .simple.status::before {
+        content: unset;
+      }
+      .group .watch::after {
+        content: "\20хронологию";
+      }
+    }
+
+    .group .watch::after {
+      content: "\20хронологию";
     }
 
     .info {

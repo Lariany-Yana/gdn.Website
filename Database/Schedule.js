@@ -93,7 +93,37 @@ const scheduleDatabase = [
   },
   // Пятница
   {
-    Status: "Стрим возможен",
+    NameRU: "Франкенштейн",
+    NameEN: "Frankenstein",
+    Status: "Фильм",
+    Current: true,
+    Date: "11.12.26",
+  },
+  {
+    NameRU: "Новые Мстители",
+    NameEN: "New Avengers",
+    Status: "Комикс × 7 Глава",
+    Current: true,
+    Date: "11.12.26",
+  },
+  {
+    NameRU: "Мстители Хикмана",
+    NameEN: "Avengers by Jonathan Hickman",
+    Status: "Комикс × 14-17 Главы",
+    Current: true,
+    Date: "11.12.26",
+  },
+  {
+    NameRU: "Новые Мстители",
+    NameEN: "New Avengers",
+    Status: "Комикс × 8 Глава",
+    Current: true,
+    Date: "11.12.26",
+  },
+  {
+    NameRU: "Бесконечность",
+    NameEN: "Infinity",
+    Status: "Комикс × 1 Глава",
     Current: true,
     Date: "11.12.26",
   },
@@ -210,7 +240,7 @@ const scheduleDatabase = [
   },
   // Пятница
   {
-    NameRU: "Восхождение в тени! / Кардинал теней",
+    NameRU: "Восхождение в тени!",
     NameEN: "Kage no Jitsuryokusha ni Naritakute!",
     Status: "Аниме × 1 Сезон 14-17 Эпизод",
     Current: false,
@@ -225,7 +255,7 @@ const scheduleDatabase = [
   },
   {
     NameRU: "Моя геройская академия",
-    NameEN: "Boku no Hero Academia / My Hero Academia",
+    NameEN: "Boku no Hero Academia",
     Status: "Аниме × 4 Сезон 5-7 Эпизод",
     Current: false,
     Date: "09.01.26",
@@ -246,7 +276,7 @@ const scheduleDatabase = [
   },
   {
     NameRU: "Моя геройская академия",
-    NameEN: "Boku no Hero Academia / My Hero Academia",
+    NameEN: "Boku no Hero Academia",
     Status: "Аниме × 4 Сезон 8-14 Эпизод",
     Current: false,
     Date: "11.01.26",
@@ -346,7 +376,7 @@ const scheduleDatabase = [
   },
   // Четверг
   {
-    NameRU: "Восхождение в тени! / Кардинал теней",
+    NameRU: "Восхождение в тени!",
     NameEN: "Kage no Jitsuryokusha ni Naritakute!",
     Status: "Аниме × 1 Сезон 18-20 Эпизод",
     Current: false,
@@ -2211,7 +2241,7 @@ const scheduleDatabase = [
   // Вторник
   {
     NameRU: "Семь смертных грехов",
-    NameEN: "Nanatsu no Taizai / The Seven Deadly Sins",
+    NameEN: "Nanatsu no Taizai",
     Status: "Аниме × 1 Сезон 13-16 Эпизод",
     Current: false,
     Date: "07.07.26",
@@ -2342,7 +2372,7 @@ const scheduleDatabase = [
   },
   {
     NameRU: "Бездарная Нана",
-    NameEN: "Munou na Nana / Talentless Nana",
+    NameEN: "Munou na Nana",
     Status: "Манга × 1-8 Главы",
     Current: false,
     Date: "19.07.26",
@@ -2578,7 +2608,7 @@ const scheduleDatabase = [
   // Среда
   {
     NameRU: "Семь смертных грехов",
-    NameEN: "Nanatsu no Taizai / The Seven Deadly Sins",
+    NameEN: "Nanatsu no Taizai",
     Status: "Аниме × 1 Сезон 17-20 Эпизод",
     Current: false,
     Date: "12.08.26",
@@ -2690,7 +2720,7 @@ const scheduleDatabase = [
   },
   {
     NameRU: "Семь смертных грехов",
-    NameEN: "Nanatsu no Taizai / The Seven Deadly Sins",
+    NameEN: "Nanatsu no Taizai",
     Status: "Аниме × 1 Сезон 21-24 Эпизод",
     Current: false,
     Date: "20.08.26",
@@ -2757,7 +2787,7 @@ const scheduleDatabase = [
   // Четверг
   {
     NameRU: "Повелитель тайн: Спецвыпуск",
-    NameEN: "Guimi Zhi Zhu Specials / Lord of Mysteries Specials",
+    NameEN: "Guimi Zhi Zhu Specials",
     Status: "Аниме × 1-3 Эпизод",
     Current: false,
     Date: "27.08.26",
@@ -2778,7 +2808,7 @@ const scheduleDatabase = [
   // Пятница
   {
     NameRU: "Семь смертных грехов",
-    NameEN: "Nanatsu no Taizai / The Seven Deadly Sins",
+    NameEN: "Nanatsu no Taizai",
     Status: "Аниме × 2 Сезон 1-8 Эпизод",
     Current: false,
     Date: "28.08.26",
@@ -2997,7 +3027,7 @@ const scheduleDatabase = [
   },
   {
     NameRU: "Семь смертных грехов",
-    NameEN: "Nanatsu no Taizai / The Seven Deadly Sins",
+    NameEN: "Nanatsu no Taizai",
     Status: "Аниме × 2 Сезон 9-12 Эпизод",
     Current: false,
     Date: "18.09.26",
@@ -3102,7 +3132,7 @@ const scheduleDatabase = [
   // Воскресенье
   {
     NameRU: "Семь смертных грехов",
-    NameEN: "Nanatsu no Taizai / The Seven Deadly Sins",
+    NameEN: "Nanatsu no Taizai",
     Status: "Аниме × 2 Сезон 13-20 Эпизод",
     Current: false,
     Date: "27.09.26",
@@ -3427,7 +3457,7 @@ const scheduleDatabase = [
   },
   {
     NameRU: "Семь смертных грехов",
-    NameEN: "Nanatsu no Taizai / The Seven Deadly Sins",
+    NameEN: "Nanatsu no Taizai",
     Status: "Аниме × 2 Сезон 21-24 Эпизод",
     Current: false,
     Date: "08.11.26",
