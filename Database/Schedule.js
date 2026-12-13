@@ -56,88 +56,43 @@ const scheduleDatabase = [
   {
     Status: "Стрим невозможен",
     Current: true,
-    Date: "07.12.26",
+    Date: "14.12.26",
   },
   // Вторник
   {
-    NameRU: "Warhammer 40 000: Rogue Trader",
-    Status: "Игра",
+    Status: "Стрим возможен",
     Current: true,
-    Date: "08.12.26",
-  },
-  {
-    NameRU: "Готэм",
-    NameEN: "Gotham",
-    Status: "Сериал × 2 Сезон 11-12 Эпизод",
-    Current: true,
-    Date: "08.12.26",
+    Date: "15.12.26",
   },
   // Среда
   {
-    Status: "Стрим не состоялся",
+    Status: "Стрим возможен",
     Current: true,
-    Date: "09.12.26",
+    Date: "16.12.26",
   },
   // Четверг
   {
-    NameRU: "Игра в кальмара",
-    NameEN: "Ojingeo geim",
-    Status: "Сериал × 3 Сезон 5-6 Эпизод",
+    Status: "Стрим возможен",
     Current: true,
-    Date: "10.12.26",
-  },
-  {
-    NameRU: "Покер",
-    Current: true,
-    Date: "10.12.26",
+    Date: "17.12.26",
   },
   // Пятница
   {
-    NameRU: "Франкенштейн",
-    NameEN: "Frankenstein",
-    Status: "Фильм",
+    Status: "Стрим возможен",
     Current: true,
-    Date: "11.12.26",
-  },
-  {
-    NameRU: "Новые Мстители",
-    NameEN: "New Avengers",
-    Status: "Комикс × 7 Глава",
-    Current: true,
-    Date: "11.12.26",
-  },
-  {
-    NameRU: "Мстители Хикмана",
-    NameEN: "Avengers by Jonathan Hickman",
-    Status: "Комикс × 14-17 Главы",
-    Current: true,
-    Date: "11.12.26",
-  },
-  {
-    NameRU: "Новые Мстители",
-    NameEN: "New Avengers",
-    Status: "Комикс × 8 Глава",
-    Current: true,
-    Date: "11.12.26",
-  },
-  {
-    NameRU: "Бесконечность",
-    NameEN: "Infinity",
-    Status: "Комикс × 1 Глава",
-    Current: true,
-    Date: "11.12.26",
+    Date: "18.12.26",
   },
   // Суббота
   {
     Status: "Стрим невозможен",
     Current: true,
-    Date: "12.12.26",
+    Date: "19.12.26",
   },
   // Воскресенье
   {
     Status: "Стрим возможен",
     Current: true,
-    Date: "13.12.26",
+    Date: "20.12.26",
   },
 
   //#region Старое: Январь 26
@@ -3709,7 +3664,7 @@ const scheduleDatabase = [
   {
     NameRU: "Пантеон",
     NameEN: "Pantheon",
-    Status: "Мультсериал × 2 Сезон 1-4 Эпизод",
+    Status: "Мультсериал × 2 Сезон 1-3 Эпизод",
     Current: false,
     Date: "04.12.26",
   },
@@ -3733,6 +3688,95 @@ const scheduleDatabase = [
     Status: "Фильм",
     Current: false,
     Date: "06.12.26",
+  },
+  // Понедельник
+  {
+    Status: "Стрим невозможен",
+    Current: false,
+    Date: "07.12.26",
+  },
+  // Вторник
+  {
+    NameRU: "Warhammer 40 000: Rogue Trader",
+    Status: "Игра",
+    Current: false,
+    Date: "08.12.26",
+  },
+  {
+    NameRU: "Готэм",
+    NameEN: "Gotham",
+    Status: "Сериал × 2 Сезон 11-12 Эпизод",
+    Current: false,
+    Date: "08.12.26",
+  },
+  // Среда
+  {
+    Status: "Стрим не состоялся",
+    Current: false,
+    Date: "09.12.26",
+  },
+  // Четверг
+  {
+    NameRU: "Игра в кальмара",
+    NameEN: "Ojingeo geim",
+    Status: "Сериал × 3 Сезон 5-6 Эпизод",
+    Current: false,
+    Date: "10.12.26",
+  },
+  {
+    NameRU: "Покер",
+    Current: false,
+    Date: "10.12.26",
+  },
+  // Пятница
+  {
+    NameRU: "Франкенштейн",
+    NameEN: "Frankenstein",
+    Status: "Фильм",
+    Current: false,
+    Date: "11.12.26",
+  },
+  {
+    NameRU: "Новые Мстители",
+    NameEN: "New Avengers",
+    Status: "Комикс × 7 Глава",
+    Current: false,
+    Date: "11.12.26",
+  },
+  {
+    NameRU: "Мстители Хикмана",
+    NameEN: "Avengers by Jonathan Hickman",
+    Status: "Комикс × 14-17 Главы",
+    Current: false,
+    Date: "11.12.26",
+  },
+  {
+    NameRU: "Новые Мстители",
+    NameEN: "New Avengers",
+    Status: "Комикс × 8 Глава",
+    Current: false,
+    Date: "11.12.26",
+  },
+  {
+    NameRU: "Бесконечность",
+    NameEN: "Infinity",
+    Status: "Комикс × 1 Глава",
+    Current: false,
+    Date: "11.12.26",
+  },
+  // Суббота
+  {
+    Status: "Стрим невозможен",
+    Current: false,
+    Date: "12.12.26",
+  },
+  // Воскресенье
+  {
+    NameRU: "Пантеон",
+    NameEN: "Pantheon",
+    Status: "Мультсериал × 2 Сезон 3-8 Эпизод",
+    Current: false,
+    Date: "13.12.26",
   },
   //#endregion
 ];

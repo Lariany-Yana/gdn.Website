@@ -270,27 +270,6 @@ const ordersDatabase = [
     ],
   },
   {
-    ID: "order_Pantheon-2",
-    NameRU: "Пантеон",
-    NameEN: "Pantheon",
-    Status: "Мультсериал × В заказе: 2 Сезон 5-8/8 Эпизод",
-    Style: "user_Izida",
-    Type: "order-waiting",
-    Slots: [
-      {
-        Name: "Izida-Sama",
-        Slot: "2", // 2 Сезон 1-4 Эпизод
-        Date: "21.10.25",
-        Listed: true,
-      },
-      {
-        Name: "Izida-Sama",
-        Slot: "4", // 2 Сезон 5-8 Эпизод
-        Date: "21.10.25",
-      },
-    ],
-  },
-  {
     ID: "order_Skyfall",
     NameRU: "Координаты «Скайфолл»",
     NameEN: "Skyfall",
@@ -1779,6 +1758,20 @@ const ordersDatabase = [
         Name: "ТВОЮ МАТЬ",
         Slot: "1",
         Date: "05.11.25",
+        Listed: true,
+      },
+    ],
+  },
+  {
+    NameRU: "Пантеон",
+    NameEN: "Pantheon",
+    Status: "Мультсериал × Просмотрено: 2 Сезон 1-8/8 Эпизод",
+    Type: "order-finished",
+    Slots: [
+      {
+        Name: "Izida-Sama",
+        Slot: "4", // 2 Сезон 1-8 Эпизод
+        Date: "21.10.25",
         Listed: true,
       },
     ],

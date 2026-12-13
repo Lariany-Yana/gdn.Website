@@ -1454,11 +1454,18 @@ const seriesCartoonsPopups = {
       Title: "2 Сезон",
       Episodes: [
         {
-          Name: "1-4 Эпизод",
+          Name: "1-3 Эпизод",
           Date: "04.12.2026",
           Donut: "donut-3",
           Link: ["vk", "456241946?t=12m44s"],
           Player: ["vk", "456241946", "9cb14d2c880d8917", "0h12m44s"],
+        },
+        {
+          Name: "3-8 Эпизод",
+          Date: "13.12.2026",
+          Donut: "donut-3",
+          Link: ["vk", "456241954?t=13m31s"],
+          Player: ["vk", "456241954", "3b9a49cacad24134", "0h13m31s"],
         },
       ],
     },
