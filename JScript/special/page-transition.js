@@ -42,7 +42,7 @@
       if (win) win.classList.add("window_visible");
     }
   });
-
+ 
   // 3. Плавный уход (Fade-out)
   document.addEventListener("click", function (event) {
     var link = event.target.closest("a");

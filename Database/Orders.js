@@ -1398,7 +1398,7 @@ const ordersDatabase = [
   },
   {
     ID: "order_Dragon-Ball-1",
-    NameRU: "Драгон Болл / Драконий жемчуг",
+    NameRU: "Драгон Болл || Драконий жемчуг",
     NameEN: "Dragon Ball",
     Status: "Аниме ⨯ Просмотрено: 1 Сезон 1-4/153 Эпизод",
     Type: "order-incomplete",
@@ -1600,7 +1600,7 @@ const ordersDatabase = [
       },
       {
         NameRU: "Повелитель тайн: Спецвыпуск",
-        NameEN: "Guimi Zhi Zhu Specials / Lord of Mysteries Specials",
+        NameEN: "Guimi Zhi Zhu Specials || Lord of Mysteries Specials",
         Status: "Аниме × 1-3 Эпизод",
       },
     ],
@@ -2110,7 +2110,7 @@ const ordersDatabase = [
   },
   {
     NameRU: "Повелитель тайн: Спецвыпуск",
-    NameEN: "Guimi Zhi Zhu Specials / Lord of Mysteries Specials",
+    NameEN: "Guimi Zhi Zhu Specials || Lord of Mysteries Specials",
     Status: "Аниме × 1-3/3 Эпизод",
     Type: "order-finished",
     Slots: [
@@ -2119,7 +2119,7 @@ const ordersDatabase = [
         Slot: "1", // 1-3 Эпизод
         Date: "24.08.24",
         Listed: true,
-      },
+      }, 
     ],
   },
   {

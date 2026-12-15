@@ -135,7 +135,7 @@ function createOrderCard(item, cardTypeClass = "order") {
   if (itemId) card.id = itemId;
   if (cardTypeClass) card.classList.add(cardTypeClass);
   if (customStyleClass && item.Type !== "order-finished") card.classList.add(customStyleClass);
-
+ 
   const nameRuEl = clone.querySelector(".name-ru");
   if (nameRuEl) {
     const nameRuInfo = SiteEngine.processNameForSorting(item.NameRU || item.nameRu || "");

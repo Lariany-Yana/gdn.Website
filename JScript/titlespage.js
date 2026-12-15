@@ -130,7 +130,7 @@ function createProjectCard(item, cardTypeClass = "project") {
   const dateValue = item.Date || item.date || "";
   let dateEl = extraEl.querySelector(".simple.date");
   if (dateValue) {
-    if (!dateEl) {
+    if (!dateEl) { 
       dateEl = document.createElement("span");
       dateEl.className = "simple date";
       extraEl.appendChild(dateEl);

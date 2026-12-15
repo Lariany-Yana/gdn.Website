@@ -6,8 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Тайтлы</title>
 
-    <link rel="stylesheet" href="../Styles/style.minified.css" />
-    <script src="../JScript/special/page-transition.minified.js"></script>
+    <link rel="stylesheet" href="../Styles/style.min.css" />
+    <script src="../JScript/special/page-transition.min.js"></script>
   </head>
 
   <body>
@@ -103,15 +103,27 @@
       </aside>
     </template>
 
-    <!-- Сортировка по подписке -->
+    <!-- Сортировка -->
     <template id="sorting-template">
       <div class="sorting">
-        <button class="sort sub active" data-type="sub"></button>
-        <button class="sort dub active" data-type="dub"></button>
-        <button class="sort active" data-type="donut-0"></button>
-        <button class="sort donut-1 active" data-type="donut-1"></button>
-        <button class="sort donut-2 active" data-type="donut-2"></button>
-        <button class="sort donut-3 active" data-type="donut-3"></button>
+        <div class="group">
+          <button class="sort donut-0 active" data-type="donut-0"></button>
+          <button class="sort donut-1 active" data-type="donut-1"></button>
+          <button class="sort donut-2 active" data-type="donut-2"></button>
+          <button class="sort donut-3 active" data-type="donut-3"></button>
+        </div>
+        <div class="group">
+          <button class="sort sub active" data-type="sub"></button>
+          <button class="sort dub active" data-type="dub"></button>
+          <button class="sort date active" data-type="none"></button>
+          <button class="sort date active" data-type="2020"></button>
+          <button class="sort date active" data-type="2021"></button>
+          <button class="sort date active" data-type="2022"></button>
+          <button class="sort date active" data-type="2023"></button>
+          <button class="sort date active" data-type="2024"></button>
+          <button class="sort date active" data-type="2025"></button>
+          <button class="sort date active" data-type="2026"></button>
+        </div>
       </div>
     </template>
 
@@ -188,51 +200,46 @@
     </template>
 
     <!-- Базы данных: Карточки -->
-    <script src="../Database/Series/Anime.minified.js"></script>
-    <script src="../Database/Series/Serials.minified.js"></script>
-    <script src="../Database/Series/Cartoons.minified.js"></script>
+    <script src="../Database/1.Series/1.Anime-A.min.js"></script>
+    <script src="../Database/1.Series/1.Anime-B.min.js"></script>
+    <script src="../Database/1.Series/2.Serials-A.min.js"></script>
+    <script src="../Database/1.Series/2.Serials-.min.js"></script>
+    <script src="../Database/1.Series/3.Cartoons-A.min.js"></script>
+    <script src="../Database/1.Series/3.Cartoons-.min.js"></script>
 
-    <script src="../Database/Fullmeter/fmAnime.minified.js"></script>
-    <script src="../Database/Fullmeter/fmMovies.minified.js"></script>
-    <script src="../Database/Fullmeter/fmCartoons.minified.js"></script>
+    <script src="../Database/2.Fullmeter/1.Anime-A.min.js"></script>
+    <script src="../Database/2.Fullmeter/1.Anime-B.min.js"></script>
+    <script src="../Database/2.Fullmeter/2.Movies-A.min.js"></script>
+    <script src="../Database/2.Fullmeter/2.Movies-B.min.js"></script>
+    <script src="../Database/2.Fullmeter/3.Cartoons-A.min.js"></script>
+    <script src="../Database/2.Fullmeter/3.Cartoons-B.min.js"></script>
 
-    <script src="../Database/Amusement/Games.minified.js"></script>
-    <script src="../Database/Amusement/YT.minified.js"></script>
-    <script src="../Database/Amusement/Events.minified.js"></script>
-    <script src="../Database/Amusement/TV-Show.minified.js"></script>
+    <script src="../Database/3.Amusement/1.Games-A.min.js"></script>
+    <script src="../Database/3.Amusement/1.Games-B.min.js"></script>
+    <script src="../Database/3.Amusement/2.YouTube-A.min.js"></script>
+    <script src="../Database/3.Amusement/2.YouTube-B.min.js"></script>
+    <script src="../Database/3.Amusement/3.Events-A.min.js"></script>
+    <script src="../Database/3.Amusement/4.Poker-B.min.js"></script>
+    <script src="../Database/3.Amusement/5.TV-Show-A.min.js"></script>
+    <script src="../Database/3.Amusement/5.TV-Show-B.min.js"></script>
 
-    <script src="../Database/Literary/Manga.minified.js"></script>
-    <script src="../Database/Literary/Manhwa.minified.js"></script>
-    <script src="../Database/Literary/Comics.minified.js"></script>
-    <script src="../Database/Literary/Ranobe.minified.js"></script>
-    <script src="../Database/Literary/Books.minified.js"></script>
-
-    <!-- Базы данных: Попапы -->
-    <script src="../Database/Series/Anime_popups.minified.js"></script>
-    <script src="../Database/Series/Serials_popups.minified.js"></script>
-    <script src="../Database/Series/Cartoons_popups.minified.js"></script>
-
-    <script src="../Database/Fullmeter/fmAnime_popups.minified.js"></script>
-    <script src="../Database/Fullmeter/fmMovies_popups.minified.js"></script>
-    <script src="../Database/Fullmeter/fmCartoons_popups.minified.js"></script>
-
-    <script src="../Database/Amusement/Games_popups.minified.js"></script>
-    <script src="../Database/Amusement/YT_popups.minified.js"></script>
-    <script src="../Database/Amusement/Poker_popups.minified.js"></script>
-    <script src="../Database/Amusement/TV-Show_popups.minified.js"></script>
-
-    <script src="../Database/Literary/Manga_popups.minified.js"></script>
-    <script src="../Database/Literary/Manhwa_popups.minified.js"></script>
-    <script src="../Database/Literary/Comics_popups.minified.js"></script>
-    <script src="../Database/Literary/Ranobe_popups.minified.js"></script>
-    <script src="../Database/Literary/Books_popups.minified.js"></script>
+    <script src="../Database/4.Literary/1.Manga-A.min.js"></script>
+    <script src="../Database/4.Literary/1.Manga-B.min.js"></script>
+    <script src="../Database/4.Literary/2.Manhwa-A.min.js"></script>
+    <script src="../Database/4.Literary/2.Manhwa-B.min.js"></script>
+    <script src="../Database/4.Literary/3.Comics-A.min.js"></script>
+    <script src="../Database/4.Literary/3.Comics-B.min.js"></script>
+    <script src="../Database/4.Literary/4.Ranobe-A.min.js"></script>
+    <script src="../Database/4.Literary/4.Ranobe-B.min.js"></script>
+    <script src="../Database/4.Literary/5.Books-A.min.js"></script>
+    <script src="../Database/4.Literary/5.Books-B.min.js"></script>
 
     <!-- Основные скрипты -->
-    <script src="../JScript/main.minified.js"></script>
-    <script src="../JScript/titlespage.minified.js"></script>
+    <script src="../JScript/main.min.js"></script>
+    <script src="../JScript/titlespage.min.js"></script>
     <!-- Дополнительные скрипты -->
-    <script src="../JScript/special/aspect-ratio.minified.js"></script>
-    <script src="../JScript/special/color-scheme.minified.js"></script>
-    <script src="../JScript/special/stream-detect.minified.js"></script>
+    <script src="../JScript/special/aspect-ratio.min.js"></script>
+    <script src="../JScript/special/color-scheme.min.js"></script>
+    <script src="../JScript/special/stream-detect.min.js"></script>
   </body>
 </html>

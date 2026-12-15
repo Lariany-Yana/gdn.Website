@@ -109,7 +109,7 @@ function createScheduleCard(item, cardTypeClass = "schedule") {
     const rawNameEN = item.NameEN || item.nameEn || "";
     const nameEnInfo = typeof SiteEngine !== "undefined" && SiteEngine.processNameForSorting && rawNameEN ? SiteEngine.processNameForSorting(rawNameEN) : { cleanName: rawNameEN };
     nameEnEl.textContent = nameEnInfo.cleanName;
-  }
+  } 
 
   // Статус / Информационная пометка
   const statusEl = clone.querySelector(".status") || clone.querySelector(".schedule-info");

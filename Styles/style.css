@@ -204,6 +204,13 @@ a {
 
   & > a {
     color: #0077ff;
+    opacity: 1;
+    transition: opacity var(--anim-duration-S) var(--anim-type-main);
+    @media (hover: hover) {
+      &:hover {
+        opacity: 0.75;
+      }
+    }
   }
 }
 
@@ -613,6 +620,9 @@ body[data-theme="dark"] {
     opacity: var(--unhover-opacity);
     transition: opacity var(--anim-duration-S) var(--anim-type-main);
 
+    -webkit-mask-image: linear-gradient(to right, transparent 0, black calc(var(--padding-M) + var(--padding-S)), black calc(100% - (var(--padding-M) + var(--padding-S))), transparent 100%);
+    mask-image: linear-gradient(to right, transparent 0, black calc(var(--padding-M) + var(--padding-S)), black calc(100% - (var(--padding-M) + var(--padding-S))), transparent 100%);
+
     @media (hover: hover) {
       &:hover {
         opacity: 1;
@@ -775,72 +785,114 @@ body[data-theme="dark"] {
       position: sticky;
       top: 0;
       display: flex;
-      flex-direction: row;
-      gap: var(--padding-S);
-      max-width: 100%;
+      flex-direction: column;
       justify-self: center;
+      align-items: center;
       background-color: var(--card-color);
-      border-radius: var(--radius-L);
-      padding: var(--padding-btn);
+      border-radius: var(--radius-S);
+      border: var(--border) var(--border-color) solid;
       box-sizing: border-box;
-      border: 2px var(--border-color) solid;
-      .sort {
-        all: unset;
-        cursor: pointer;
-        font-size: 12px;
-        text-transform: uppercase;
-        opacity: 0.5;
-        transition: var(--anim-type-main) var(--anim-duration-S);
+      box-shadow: var(--shadow-header_footer);
+ 
+      & > .group {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        gap: var(--padding-S);
+        padding: var(--padding-btn);
+        box-sizing: border-box;
 
-        &.active {
-          opacity: 1;
-        }
+        .sort {
+          all: unset;
+          cursor: pointer;
+          font-size: 12px;
+          text-transform: uppercase;
+          opacity: 0.5;
+          transition: var(--anim-type-main) var(--anim-duration-S);
+          text-wrap: nowrap;
 
-        @media (hover: hover) {
-          &:hover {
-            opacity: 0.75;
+          &.active {
+            opacity: 1;
           }
-        }
 
-        &.sub {
-          color: var(--tracking-color);
-          font-weight: bold;
-          &::after {
-            content: "Субтитры";
+          @media (hover: hover) {
+            &:hover {
+              opacity: 0.75;
+            }
           }
-        }
-        &.dub {
-          color: var(--tracking-color);
-          font-weight: bold;
-          &::after {
-            content: "Озвучка";
-          }
-        }
 
-        &:not(.donut-1, .donut-2, .donut-3, .sub, .dub) {
-          color: var(--text-color-main);
-          &::after {
-            content: "Без подписки";
+          &.sub {
+            color: var(--tracking-color);
+            font-weight: bold;
+            &::after {
+              content: "Субтитры";
+            }
           }
-        }
+          &.dub {
+            color: var(--tracking-color);
+            font-weight: bold;
+            &::after {
+              content: "Озвучка";
+            }
+          }
 
-        &.donut-1 {
-          color: var(--donut-1);
-          &::after {
-            content: var(--donut-1-note);
+          &.date {
+            color: var(--watch-color);
+            font-weight: bold;
+            &[data-type="none"]::after {
+              content: "Без даты";
+            }
+            &[data-type="2020"]::after {
+              content: "2020";
+            }
+            &[data-type="2021"]::after {
+              content: "2021";
+            }
+            &[data-type="2022"]::after {
+              content: "2022";
+            }
+            &[data-type="2023"]::after {
+              content: "2023";
+            }
+            &[data-type="2024"]::after {
+              content: "2024";
+            }
+            &[data-type="2025"]::after {
+              content: "2025";
+            }
+            &[data-type="2026"]::after {
+              content: "2026";
+            }
+            &[data-type="2027"]::after {
+              content: "2027";
+            }
           }
-        }
 
-        &.donut-2 {
-          color: var(--donut-2);
-          &::after {
-            content: var(--donut-2-note);
+          &.donut-0 {
+            color: var(--text-color-main);
+            &::after {
+              content: "Без подписки";
+            }
           }
-        }
-        &.donut-3 {
-          color: var(--donut-3);
-          &::after {
-            content: var(--donut-3-note);
+
+          &.donut-1 {
+            color: var(--donut-1);
+            &::after {
+              content: var(--donut-1-note);
+            }
+          }
+
+          &.donut-2 {
+            color: var(--donut-2);
+            &::after {
+              content: var(--donut-2-note);
+            }
+          }
+          &.donut-3 {
+            color: var(--donut-3);
+            &::after {
+              content: var(--donut-3-note);
+            }
           }
         }
       }
@@ -1058,10 +1110,11 @@ body[data-theme="dark"] {
         .name-en {
           font-size: 16px;
           color: var(--text-color-main);
+          opacity: 0.5;
         }
 
         &:has(.name-ru + .name-en) .name-ru {
-          margin-bottom: calc(2.5px - var(--padding-S));
+          margin-bottom: calc((var(--padding-S) / 4) - var(--padding-S));
         }
         &:has(.name-ru + .name-en:empty) .name-ru {
           margin-bottom: 0;
@@ -1323,12 +1376,12 @@ body[data-theme="dark"] {
                     text-align: center;
                     color: var(--text-color-extra);
 
-                    transition: color var(--anim-duration-S) var(--anim-type-main);
                     cursor: pointer;
-
+                    opacity: 1;
+                    transition: opacity var(--anim-duration-S) var(--anim-type-main);
                     @media (hover: hover) {
                       &:hover {
-                        color: var(--text-color-main);
+                        opacity: 0.75;
                       }
                     }
                     &:active {
@@ -1409,6 +1462,13 @@ body[data-theme="dark"] {
                     &.active {
                       display: block;
                       cursor: pointer;
+                      opacity: 1;
+                      transition: opacity var(--anim-duration-S) var(--anim-type-main);
+                      @media (hover: hover) {
+                        &:hover {
+                          opacity: 0.75;
+                        }
+                      }
                     }
                   }
 
@@ -1570,7 +1630,7 @@ body[data-theme="dark"] {
 
   & > .title {
     width: 100%;
-    padding: 5px;
+    padding: calc(var(--padding-S) / 2);
     box-sizing: border-box;
 
     text-transform: uppercase;
@@ -1655,7 +1715,9 @@ body[data-theme="dark"] {
         display: none !important;
       }
     }
-
+    &:is([id$="Amusement-Games_Mass-Effect-1"], [id$="Amusement-Games_Mass-Effect-2"], [id$="Amusement-Games_Nier-Automata"], [id$="Amusement-Games_NieR-Replicant"], [id$="Amusement-Games_Sekiro-Shadows-Die-Twice"]) .info::after {
+      content: "Не было архивировано" !important;
+    }
     &:is([id$="Anime_Mobile-Suit-Gundam"], [id$="Anime_Gundam-UNIVERSAL-CENTURY"], [id$="Anime_Gundam-COSMIC-ERA"], [id$="Anime_Gundam-ANNO-DOMINI"], [id$="Anime_Gundam-FUTURE-CENTURY"], [id$="Anime_Gundam-AFTER-COLONY"], [id$="Anime_Gundam-AD-STELLA"], [id$="Anime_Gundam-POST-DISASTER"]) .info .group .watch::after {
       content: "\20сборник";
     }
@@ -1701,7 +1763,7 @@ body[data-theme="dark"] {
       }
 
       &:has(.name-ru + .name-en) .name-ru {
-        margin-bottom: 2.5px;
+        margin-bottom: calc(var(--padding-S) / 4);
       }
       &:has(.name-ru + .name-en:empty) .name-ru {
         margin-bottom: var(--padding-S);
@@ -1736,17 +1798,17 @@ body[data-theme="dark"] {
 
         display: flex;
         flex-direction: column;
-        gap: 5px;
+        gap: calc(var(--padding-S) / 2);
 
         a,
         button {
           all: unset;
           width: 100%;
-          padding: 5px;
+          padding: calc(var(--padding-S) / 2);
           box-sizing: border-box;
           border-radius: var(--radius-S);
 
-          transition: color var(--anim-duration-S) var(--anim-type-main);
+          transition: opacity var(--anim-duration-S) var(--anim-type-main);
 
           text-transform: uppercase;
           font-size: 14px;
@@ -1754,6 +1816,7 @@ body[data-theme="dark"] {
           color: var(--text-color-extra);
 
           cursor: pointer;
+          opacity: 1;
 
           &.link.vk::after {
             content: "\20в ВК";
@@ -1763,11 +1826,8 @@ body[data-theme="dark"] {
           }
           @media (hover: hover) {
             &:hover {
-              color: var(--text-color-main);
+              opacity: 0.75;
             }
-          }
-          &:active {
-            color: var(--text-color-extra);
           }
         }
       }
@@ -1957,7 +2017,7 @@ body[data-theme="dark"] {
         display: flex;
         flex-direction: column;
 
-        gap: 5px;
+        gap: calc(var(--padding-S) / 2);
 
         &:has(.slot > *:empty) {
           display: none;
@@ -1993,7 +2053,7 @@ body[data-theme="dark"] {
           & > * {
             width: calc((100% - (2 * var(--padding-S))) / 3);
 
-            padding: 5px;
+            padding: calc(var(--padding-S) / 2);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -2137,6 +2197,10 @@ body[data-theme="dark"] {
       }
     }
 
+    .management {
+      scrollbar-width: none;
+    }
+
     .navigate button {
       opacity: 1;
     }
@@ -2148,13 +2212,15 @@ body[data-theme="dark"] {
     }
 
     .content .sorting {
-      position: relative;
-      display: flex;
-      flex-direction: column;
-      width: 100%;
-      align-items: center;
-      padding: var(--padding-S);
-      border-radius: var(--radius-S);
+      width: calc(100% - (var(--padding-S) * 2));
+      align-items: stretch;
+      overflow: hidden;
+      flex-shrink: 0;
+      .group {
+        overflow-x: auto;
+        overflow-y: hidden;
+        scrollbar-width: none;
+      }
     }
 
     .content .cards .card {

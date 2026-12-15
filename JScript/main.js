@@ -486,7 +486,7 @@ class SiteEngine {
     });
   }
 
-  // --- ФИЛЬТР КАРТОЧЕК: УРОВЕНЬ ПОДПИСКИ (DONUT) И ВЕРСИЯ (SUB / DUB) ---
+  // --- ФИЛЬТР КАРТОЧЕК: УРОВЕНЬ ПОДПИСКИ (DONUT), ВЕРСИЯ (SUB / DUB) И ГОД (DATE) ---
 
   initSorting() {
     const template = document.getElementById("sorting-template");
@@ -519,7 +519,7 @@ class SiteEngine {
       btn.classList.toggle("active", isActive);
     });
 
-    // Гарантия: в КАЖДОЙ группе (donut / sub+dub) хотя бы один переключатель включён
+    // Гарантия: в КАЖДОЙ логической группе (donut / subs / years) хотя бы один переключатель включён
     const groupFirstBtn = {};
     sortButtons.forEach((btn) => {
       const type = btn.dataset.type;
@@ -564,10 +564,15 @@ class SiteEngine {
     }
   }
 
-  // Группы фильтров изолированы друг от друга:
-  // "subs" — кнопки data-type="sub" / "dub", "donut" — все остальные (donut-0..donut-3)
+  // Логические группы фильтров изолированы друг от друга (не зависят от HTML-контейнеров .group):
+  // "subs"  — data-type="sub" / "dub"
+  // "years" — любой data-type из четырёх цифр ("2020", "2026", ...) — новые кнопки подхватываются сами,
+  //           а также data-type="none" — карточки без даты
+  // "donut" — все остальные (donut-0..donut-3)
   getSortGroup(type) {
-    return type === "sub" || type === "dub" ? "subs" : "donut";
+    if (type === "sub" || type === "dub") return "subs";
+    if (type === "none" || /^\d{4}$/.test(type)) return "years";
+    return "donut";
   }
 
   countActiveInGroup(group) {
@@ -590,6 +595,38 @@ class SiteEngine {
     if (isSub && !isDub) return "sub";
     if (isDub && !isSub) return "dub";
     return null;
+  }
+
+  // Годы карточки из .simple.date (массив строк, пустой — если даты нет или в ней нет года):
+  //   "01.12.2025"             -> ["2025"]
+  //   "2024"                   -> ["2024"]
+  //   "2025, 2026"             -> ["2025", "2026"]     (перечисление)
+  //   "2023-2025"              -> ["2023", "2024", "2025"]  (период — все годы внутри него)
+  //   "01.12.2025 - 05.03.2026" -> ["2025", "2026"]
+  getCardYears(card) {
+    const dateEl = card.querySelector(".simple.date");
+    const text = dateEl ? dateEl.textContent : "";
+
+    const matches = [...text.matchAll(/(?<!\d)\d{4}(?!\d)/g)];
+    const years = new Set();
+
+    matches.forEach((m, i) => {
+      const year = Number(m[0]);
+      years.add(year);
+
+      // Период: между двумя годами стоит только тире (возможно, с днём/месяцем второй даты: "- 05.03.")
+      const next = matches[i + 1];
+      if (!next) return;
+      const between = text.slice(m.index + 4, next.index);
+      if (!/^\s*[-–—]\s*(?:\d{1,2}\.){0,2}$/.test(between)) return;
+
+      const endYear = Number(next[0]);
+      if (endYear > year && endYear - year <= 100) {
+        for (let y = year + 1; y < endYear; y++) years.add(y);
+      }
+    });
+
+    return [...years].sort((a, b) => a - b).map(String);
   }
 
   getCardDonutType(card) {
@@ -615,6 +652,9 @@ class SiteEngine {
     const navContainer = this.windowEl.querySelector(".management.navigate");
     let totalVisible = 0;
 
+    // Фильтр по году работает только если в шаблоне есть хотя бы одна кнопка с годом (или "none")
+    const hasYearFilter = Object.keys(this.sortingState).some((type) => this.getSortGroup(type) === "years");
+
     sections.forEach((section) => {
       let visibleCount = 0;
 
@@ -626,7 +666,16 @@ class SiteEngine {
         // Карточки без однозначной версии (обе или не заданы) всегда проходят фильтр sub/dub
         const subOk = subType === null || this.sortingState[subType] !== false;
 
-        const isVisible = donutOk && subOk;
+        let yearOk = true;
+        if (hasYearFilter) {
+          // Карточка без даты относится к кнопке data-type="none", с несколькими годами — к нескольким кнопкам.
+          // Показываем, если хотя бы для одного из её годов (или для "none") есть включённая кнопка
+          const years = this.getCardYears(card);
+          const yearKeys = years.length > 0 ? years : ["none"];
+          yearOk = yearKeys.some((key) => this.sortingState[key] === true);
+        }
+
+        const isVisible = donutOk && subOk && yearOk;
         card.style.display = isVisible ? "" : "none";
         if (isVisible) visibleCount++;
       });
@@ -1034,7 +1083,7 @@ document.addEventListener(
     }
   },
   true,
-);
+); 
 
 function setupSearchInput() {
   const searchInput = document.querySelector(".inputSearch, #searchInput");

@@ -3666,7 +3666,7 @@ const scheduleDatabase = [
     NameEN: "Pantheon",
     Status: "Мультсериал × 2 Сезон 1-3 Эпизод",
     Current: false,
-    Date: "04.12.26",
+    Date: "04.12.26", 
   },
   // Суббота
   {
