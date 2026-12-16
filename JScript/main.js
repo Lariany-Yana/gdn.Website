@@ -965,13 +965,21 @@ class SiteEngine {
       const type = btn.dataset.type;
       if (!type || SiteEngine.COUNTLESS_TYPES.has(type)) return;
 
+      const total = counts.get(type) || 0;
       let countEl = btn.querySelector(":scope > .count");
+
+      // Карточек нет — span не нужен вовсе
+      if (total === 0) {
+        if (countEl) countEl.remove();
+        return;
+      }
+
       if (!countEl) {
         countEl = document.createElement("span");
         countEl.className = "count";
         btn.appendChild(countEl);
       }
-      countEl.textContent = counts.get(type) || 0;
+      countEl.textContent = total;
     });
   }
 
@@ -1153,5 +1161,5 @@ window.openFavoritesPopup = function () {
   } else {
     console.error("Ни один экземпляр SiteEngine не инициализирован.");
   }
-};
+}; 
 window.openFavorites = window.openFavoritesPopup;

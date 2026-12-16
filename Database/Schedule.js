@@ -60,7 +60,7 @@ const scheduleDatabase = [
   },
   // Вторник
   {
-    Status: "Стрим возможен",
+    Status: "Стрим не состоялся без уважительной причины",
     Current: true,
     Date: "15.12.26",
   },
