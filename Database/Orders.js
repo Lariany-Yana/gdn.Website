@@ -1,4 +1,4 @@
-const UpdateWas = "Добавление новых слотов было: 22.10.26";
+const UpdateWas = "Добавление новых слотов было: 22.10.26. Вы знаете, кто виноват.";
 const ordersDatabase = [
   /* ШАБЛОН
   {
@@ -922,7 +922,6 @@ const ordersDatabase = [
     ],
   },
   {
-    ID: "order_Ojingeo-geim-3",
     NameRU: "Игра в кальмара",
     NameEN: "Ojingeo geim",
     Status: "Сериал ⨯ Просмотрено: 3 Сезон 1-6/6 Эпизод",
@@ -980,7 +979,7 @@ const ordersDatabase = [
   {
     NameRU: "Ван Пис",
     NameEN: "One Piece",
-    Status: "Аниме × Прочитано: 1179-1199 Главы",
+    Status: "Манга × Прочитано: 1179-1199 Главы",
     Type: "order-determinate",
     Slots: [
       {

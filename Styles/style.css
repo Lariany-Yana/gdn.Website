@@ -227,8 +227,11 @@ body[data-theme="light"] {
     background-image: url("https://static.tildacdn.com/tild3531-3937-4666-b037-626466353166/icon.svg");
   }
   .window {
-    .setup.scheme-select button {
+    .setup.scheme-select button[onclick="toggleTheme()"] {
       background-image: url("https://static.tildacdn.com/tild6239-6561-4332-b566-363364306331/icon.svg");
+    }
+    .setup.scheme-select button[onclick="toggleSpeed()"] {
+      background-image: url("https://static.tildacdn.com/tila3533-3462-4437-b530-326664313535/icon.svg");
     }
 
     .header .element {
@@ -256,8 +259,11 @@ body[data-theme="dark"] {
     background-image: url("https://static.tildacdn.com/tild3566-3161-4061-b064-643066653133/icon.svg");
   }
   .window {
-    .setup.scheme-select button {
+    .setup.scheme-select button[onclick="toggleTheme()"] {
       background-image: url("https://static.tildacdn.com/tild6566-3062-4237-b234-333862613631/icon.svg");
+    }
+    .setup.scheme-select button[onclick="toggleSpeed()"] {
+      background-image: url("https://static.tildacdn.com/tila3930-3035-4164-b632-353938353866/icon.svg");
     }
 
     .header .element {
@@ -354,6 +360,9 @@ body[data-theme="dark"] {
 
       cursor: pointer;
 
+      &.active {
+        opacity: 0.75;
+      }
       @media (hover: hover) {
         &:hover {
           opacity: 1;
@@ -752,6 +761,13 @@ body[data-theme="dark"] {
               color: var(--management-color);
             }
           }
+
+          & > .count {
+            margin-left: calc(var(--padding-S) / 2);
+            opacity: 0.75;
+            color: var(--text-color-main);
+            font-size: 12px;
+          }
         }
       }
     }
@@ -793,7 +809,7 @@ body[data-theme="dark"] {
       border: var(--border) var(--border-color) solid;
       box-sizing: border-box;
       box-shadow: var(--shadow-header_footer);
- 
+
       & > .group {
         display: flex;
         flex-direction: row;
@@ -833,6 +849,14 @@ body[data-theme="dark"] {
             font-weight: bold;
             &::after {
               content: "Озвучка";
+            }
+          }
+
+          &.lost {
+            color: gray;
+            font-weight: bold;
+            &::after {
+              content: "Недоступно";
             }
           }
 

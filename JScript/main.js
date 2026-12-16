@@ -5,6 +5,9 @@ class SiteEngine {
   static activeInstance = null;
   static activeSearchHandler = null;
 
+  // Вкладки (button.switch), для которых счётчик .count не добавляется
+  static COUNTLESS_TYPES = new Set(["order-finished", "order-switch"]);
+
   static registerSearch(handlerFn) {
     this.activeSearchHandler = handlerFn;
   }
@@ -254,6 +257,7 @@ class SiteEngine {
     this.cleanupFavorites();
     this.bindEvents();
     this.initTabs();
+    this.updateTabCounts();
     this.initSearch();
     this.initSorting();
 
@@ -519,7 +523,8 @@ class SiteEngine {
       btn.classList.toggle("active", isActive);
     });
 
-    // Гарантия: в КАЖДОЙ логической группе (donut / subs / years) хотя бы один переключатель включён
+    // Гарантия: в КАЖДОЙ логической группе (donut / subs / years) хотя бы один переключатель включён.
+    // Группа "lost" — одиночный независимый переключатель, его можно выключить
     const groupFirstBtn = {};
     sortButtons.forEach((btn) => {
       const type = btn.dataset.type;
@@ -529,7 +534,7 @@ class SiteEngine {
     });
 
     Object.entries(groupFirstBtn).forEach(([group, firstBtn]) => {
-      if (!this.isAnyActiveInGroup(group)) {
+      if (!this.isFreeToggleGroup(group) && !this.isAnyActiveInGroup(group)) {
         this.sortingState[firstBtn.dataset.type] = true;
         firstBtn.classList.add("active");
       }
@@ -545,7 +550,7 @@ class SiteEngine {
       const isActive = btn.classList.contains("active");
       // Запрещаем выключение последнего активного переключателя ВНУТРИ его группы
       const group = this.getSortGroup(type);
-      if (isActive && this.countActiveInGroup(group) <= 1) return;
+      if (isActive && !this.isFreeToggleGroup(group) && this.countActiveInGroup(group) <= 1) return;
 
       this.sortingState[type] = !isActive;
       btn.classList.toggle("active", !isActive);
@@ -568,11 +573,18 @@ class SiteEngine {
   // "subs"  — data-type="sub" / "dub"
   // "years" — любой data-type из четырёх цифр ("2020", "2026", ...) — новые кнопки подхватываются сами,
   //           а также data-type="none" — карточки без даты
+  // "lost"  — data-type="lost": утерянные карточки (lost: true); выключена — они скрыты, остальные не затрагиваются
   // "donut" — все остальные (donut-0..donut-3)
   getSortGroup(type) {
+    if (type === "lost") return "lost";
     if (type === "sub" || type === "dub") return "subs";
     if (type === "none" || /^\d{4}$/.test(type)) return "years";
     return "donut";
+  }
+
+  // Группы, где переключатель можно выключить полностью (не требуется хотя бы один активный)
+  isFreeToggleGroup(group) {
+    return group === "lost";
   }
 
   countActiveInGroup(group) {
@@ -675,7 +687,10 @@ class SiteEngine {
           yearOk = yearKeys.some((key) => this.sortingState[key] === true);
         }
 
-        const isVisible = donutOk && subOk && yearOk;
+        // Утерянные карточки (class "lost" ставится из item.lost) скрываются, если кнопка lost выключена
+        const lostOk = !card.classList.contains("lost") || this.sortingState["lost"] !== false;
+
+        const isVisible = donutOk && subOk && yearOk && lostOk;
         card.style.display = isVisible ? "" : "none";
         if (isVisible) visibleCount++;
       });
@@ -930,6 +945,36 @@ class SiteEngine {
     });
   }
 
+  // Подсчёт карточек по Type для кнопок button.switch.
+  // Считаем по indexedData (плоская база: основные карточки + карточки из попапов),
+  // а если её нет — по config.database.
+  updateTabCounts() {
+    const tabsContainer = this.windowEl.querySelector(".management.tabs");
+    if (!tabsContainer) return;
+
+    const source = this.indexedData && this.indexedData.length > 0 ? this.indexedData : this.config.database || [];
+
+    const counts = new Map();
+    source.forEach((item) => {
+      const type = item && item.Type;
+      if (!type) return;
+      counts.set(type, (counts.get(type) || 0) + 1);
+    });
+
+    tabsContainer.querySelectorAll("button.switch").forEach((btn) => {
+      const type = btn.dataset.type;
+      if (!type || SiteEngine.COUNTLESS_TYPES.has(type)) return;
+
+      let countEl = btn.querySelector(":scope > .count");
+      if (!countEl) {
+        countEl = document.createElement("span");
+        countEl.className = "count";
+        btn.appendChild(countEl);
+      }
+      countEl.textContent = counts.get(type) || 0;
+    });
+  }
+
   switchTab(type) {
     this.currentType = type;
     try {
@@ -1083,7 +1128,7 @@ document.addEventListener(
     }
   },
   true,
-); 
+);
 
 function setupSearchInput() {
   const searchInput = document.querySelector(".inputSearch, #searchInput");

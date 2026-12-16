@@ -83,7 +83,10 @@ function createProjectCard(item, cardTypeClass = "project") {
 
   const { max: imgMax, min: imgMin } = getImageUrls(item);
   const source = clone.querySelector("picture source");
-  if (source) source.srcset = imgMax;
+  if (source) {
+  source.srcset = imgMax;
+  if (typeof imageSourceMedia === "function") source.media = imageSourceMedia();
+}
   const img = clone.querySelector("picture img");
   if (img) img.src = imgMin;
 
