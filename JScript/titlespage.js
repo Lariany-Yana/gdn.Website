@@ -84,9 +84,9 @@ function createProjectCard(item, cardTypeClass = "project") {
   const { max: imgMax, min: imgMin } = getImageUrls(item);
   const source = clone.querySelector("picture source");
   if (source) {
-  source.srcset = imgMax;
-  if (typeof imageSourceMedia === "function") source.media = imageSourceMedia();
-}
+    source.srcset = imgMax;
+    if (typeof imageSourceMedia === "function") source.media = imageSourceMedia();
+  }
   const img = clone.querySelector("picture img");
   if (img) img.src = imgMin;
 
@@ -133,7 +133,7 @@ function createProjectCard(item, cardTypeClass = "project") {
   const dateValue = item.Date || item.date || "";
   let dateEl = extraEl.querySelector(".simple.date");
   if (dateValue) {
-    if (!dateEl) { 
+    if (!dateEl) {
       dateEl = document.createElement("span");
       dateEl.className = "simple date";
       extraEl.appendChild(dateEl);
@@ -286,28 +286,26 @@ function createProjectPopupContent(projectId, projectsDb, popupsDb) {
   }
 
   const contentEl = projectEl.querySelector(".content");
-  const seasonTplV1 = document.getElementById("season-template-v1");
-  const seasonTplV2 = document.getElementById("season-template-v2");
+  const seasonTpl = document.getElementById("season-template-v2");
   const episodeTpl = document.getElementById("episode-template");
 
   seasonsData.forEach((seasonData) => {
-    const hasTitle = seasonData.Title && seasonData.Title.trim() !== "";
-    const seasonTpl = hasTitle ? seasonTplV2 : seasonTplV1;
     if (!seasonTpl) return;
+
+    const hasTitle = seasonData.Title && seasonData.Title.trim() !== "";
 
     const seasonClone = seasonTpl.content.cloneNode(true);
     const seasonEl = seasonClone.querySelector(".season");
 
-    if (hasTitle) {
-      const titleEl = seasonEl.querySelector(".title");
-      if (titleEl) {
-        titleEl.textContent = seasonData.Title;
+    // details/summary создаётся всегда; при пустом Title summary скрывается через CSS (height: 0)
+    const titleEl = seasonEl.querySelector(".title");
+    if (titleEl) {
+      if (hasTitle) titleEl.textContent = seasonData.Title;
 
-        if (typeof seasonData.Subtitles === "boolean") {
-          const versionSpan = document.createElement("div");
-          versionSpan.classList.add(seasonData.Subtitles ? "sub" : "dub");
-          titleEl.insertAdjacentElement("afterend", versionSpan);
-        }
+      if (typeof seasonData.Subtitles === "boolean") {
+        const versionSpan = document.createElement("div");
+        versionSpan.classList.add(seasonData.Subtitles ? "sub" : "dub");
+        titleEl.insertAdjacentElement("afterend", versionSpan);
       }
     }
 

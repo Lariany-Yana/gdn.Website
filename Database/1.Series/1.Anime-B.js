@@ -5,21 +5,21 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-4 Эпизод",
-          Date: "",
+          Date: "27.07.2022",
           Donut: "donut-1",
           Link: ["vk", "456239476?t=4h47m45s"],
           Player: ["vk", "456239476", "6f0f60c0bd53930a", "4h47m45s"],
         },
         {
           Name: "5-8 Эпизод",
-          Date: "",
+          Date: "03.08.2022",
           Donut: "donut-1",
           Link: ["vk", "456239482?t=4h54m30s"],
           Player: ["vk", "456239482", "aa2fc9bb42bdb9d5", "4h54m30s"],
         },
         {
           Name: "9-12 Эпизод",
-          Date: "",
+          Date: "11.08.2022",
           Donut: "donut-1",
           Link: ["vk", "456239502?t=24m45s"],
           Player: ["vk", "456239502", "64a61be7c5da10df", "0h24m45s"],
@@ -33,21 +33,21 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-4 Эпизод",
-          Date: "",
+          Date: "19.09.2022",
           Donut: "donut-1",
           Link: ["vk", "456239575?t=16m18s"],
           Player: ["vk", "456239575", "7eb8a2b15bd1a109", "0h16m18s"],
         },
         {
           Name: "5-8 Эпизод",
-          Date: "",
+          Date: "08.11.2022",
           Donut: "donut-1",
           Link: ["vk", "456239654?t=2h29m16s"],
           Player: ["vk", "456239654", "33f4cedd1d7a6adc", "2h29m16s"],
         },
         {
           Name: "9-12 Эпизод",
-          Date: "",
+          Date: "16.11.2022",
           Donut: "donut-1",
           Link: ["vk", "456239669?t=2h5m11s"],
           Player: ["vk", "456239669", "a571777f39abf789", "2h5m11s"],
@@ -61,25 +61,25 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-6 Эпизод",
-          Date: "",
+          Date: "28.07.2021",
           Link: ["vk", "456240293"],
           Player: ["vk", "456240293", "f24cdf823ff827c1", "0h0m0s"],
         },
         {
           Name: "7-10 Эпизод",
-          Date: "",
+          Date: "09.08.2021",
           Link: ["vk", "456240295"],
           Player: ["vk", "456240295", "0f9142588da67c66", "0h0m0s"],
         },
         {
           Name: "11-14 Эпизод",
-          Date: "",
+          Date: "20.08.2021",
           Link: ["vk", "456240296"],
           Player: ["vk", "456240296", "7df5f2f1c19388e1", "0h0m0s"],
         },
         {
           Name: "15-20 Эпизод",
-          Date: "",
+          Date: "21.08.2021",
           Link: ["vk", "456240297"],
           Player: ["vk", "456240297", "266f27b8a7c69b7b", "0h0m0s"],
         },
@@ -90,36 +90,35 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-4 Эпизод",
-          Date: "",
           Lost: true,
         },
         {
           Name: "5-7 Эпизод",
-          Date: "",
+          Date: "29.08.2021",
           Link: ["vk", "456240298"],
           Player: ["vk", "456240298", "01e1ecd759210496", "0h0m0s"],
         },
         {
           Name: "8-9 Эпизод",
-          Date: "",
+          Date: "30.08.2021",
           Link: ["vk", "456240299"],
           Player: ["vk", "456240299", "4ce3ab697085671e", "0h0m0s"],
         },
         {
           Name: "10-13 Эпизод",
-          Date: "",
+          Date: "03.09.2021",
           Link: ["vk", "456240301"],
           Player: ["vk", "456240301", "4387598b63cf863a", "0h0m0s"],
         },
         {
           Name: "14-15 Эпизод",
-          Date: "",
+          Date: "09.09.2021",
           Link: ["vk", "456240302"],
           Player: ["vk", "456240302", "6016fd3360bc94bb", "0h0m0s"],
         },
         {
           Name: "16-20 Эпизод",
-          Date: "",
+          Date: "12.09.2021",
           Link: ["vk", "456240303"],
           Player: ["vk", "456240303", "424701cc8440199f", "0h0m0s"],
         },
@@ -130,31 +129,31 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-2 Эпизод",
-          Date: "",
+          Date: "16.09.2021",
           Link: ["vk", "456240304"],
           Player: ["vk", "456240304", "5c206d0840083454", "0h0m0s"],
         },
         {
           Name: "3-8 Эпизод",
-          Date: "",
+          Date: "17.09.2021",
           Link: ["vk", "456240292"],
           Player: ["vk", "456240292", "28ef0699fb159acc", "0h0m0s"],
         },
         {
           Name: "9-12 Эпизод",
-          Date: "",
+          Date: "22.09.2021",
           Link: ["vk", "456240305"],
           Player: ["vk", "456240305", "b0b265a72c4837f7", "0h0m0s"],
         },
         {
           Name: "13-17 Эпизод",
-          Date: "",
+          Date: "19.09.2021",
           Link: ["vk", "456240306"],
           Player: ["vk", "456240306", "cd2b53eaf73507be", "0h0m0s"],
         },
         {
           Name: "18-21 Эпизод",
-          Date: "",
+          Date: "06.10.2021",
           Link: ["vk", "456240307"],
           Player: ["vk", "456240307", "d0b6ad79d9ace2eb", "0h0m0s"],
         },
@@ -167,25 +166,25 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1 Эпизод",
-          Date: "",
+          Date: "06.10.2021",
           Link: ["vk", "456240314"],
           Player: ["vk", "456240314", "d8f3e3c9f0ba92fc", "0h0m0s"],
         },
         {
           Name: "2-5 Эпизод",
-          Date: "",
+          Date: "09.10.2021",
           Link: ["vk", "456240308"],
           Player: ["vk", "456240308", "5dc4d6bec5183206", "0h0m0s"],
         },
         {
           Name: "6-7 Эпизод",
-          Date: "",
+          Date: "15.10.2021",
           Link: ["vk", "456240309"],
           Player: ["vk", "456240309", "4c0e00718e7c6f64", "0h0m0s"],
         },
         {
           Name: "8-12 Эпизод",
-          Date: "",
+          Date: "20.10.2021",
           Link: ["vk", "456240310"],
           Player: ["vk", "456240310", "df91edc7da3782a0", "0h0m0s"],
         },
@@ -196,31 +195,31 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-2 Эпизод",
-          Date: "",
+          Date: "22.10.2021",
           Link: ["vk", "456240311"],
           Player: ["vk", "456240311", "51c236d02caaff34", "0h0m0s"],
         },
         {
           Name: "3-5 Эпизод",
-          Date: "",
+          Date: "27.10.2021",
           Link: ["vk", "456240312"],
           Player: ["vk", "456240312", "c0869d61e6e0c817", "0h0m0s"],
         },
         {
           Name: "6-8 Эпизод",
-          Date: "",
-          Link: ["vk", "456240319"],
-          Player: ["vk", "456240319", "ac83cf3bf74d079f", "0h0m0s"],
+          Date: "04.11.2021",
+          Link: ["vk", "456240313"],
+          Player: ["vk", "456240313", "62cdb0d8b7a8b7c4", "0h0m0s"],
         },
         {
           Name: "9-10 Эпизод",
-          Date: "",
+          Date: "12.11.2021",
           Link: ["vk", "456240315"],
           Player: ["vk", "456240315", "c5cc2dcd30d16c2a", "0h0m0s"],
         },
         {
           Name: "11-14 Эпизод",
-          Date: "",
+          Date: "21.11.2021",
           Link: ["vk", "456240316"],
           Player: ["vk", "456240316", "7b73c5857293bad3", "0h0m0s"],
         },
@@ -230,28 +229,28 @@ const seriesAnimePopups = {
       Title: "3 Сезон",
       Episodes: [
         {
-          Name: "1-3 Эпизод",
-          Date: "",
+          Name: "1-2 Эпизод",
+          Date: "17.12.2021",
           Link: ["vk", "456240317"],
           Player: ["vk", "456240317", "37a9b991514eb179", "0h0m0s"],
         },
         {
-          Name: "4 Эпизод",
-          Date: "",
+          Name: "3-4 Эпизод",
+          Date: "25.12.2021",
           Link: ["vk", "456240318"],
           Player: ["vk", "456240318", "73be370a52b91ee5", "0h0m0s"],
         },
         {
           Name: "5-8 Эпизод",
-          Date: "",
-          Link: ["vk", "456240319"],
-          Player: ["vk", "456240319", "ac83cf3bf74d079f", "0h0m0s"],
+          Date: "18.01.2022",
+          Link: ["vk", "456240319?t=13m13s"],
+          Player: ["vk", "456240319", "ac83cf3bf74d079f", "0h13m13s"],
         },
         {
           Name: "9-13 Эпизод",
-          Date: "",
-          Link: ["vk", "456240320"],
-          Player: ["vk", "456240320", "2922464f0a95cde6", "0h0m0s"],
+          Date: "28.01.2022",
+          Link: ["vk", "456240320?t=12m40s"],
+          Player: ["vk", "456240320", "2922464f0a95cde6", "0h12m40s"],
         },
       ],
     },
@@ -260,12 +259,11 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-8 Эпизод",
-          Date: "",
           Lost: true,
         },
         {
           Name: "9-13 Эпизод",
-          Date: "",
+          Date: "27.01.2023",
           Donut: "donut-1",
           Link: ["vk", "456239787?t=4h55m48s"],
           Player: ["vk", "456239787", "aa453fad2eb59461", "4h55m48s"],
@@ -279,19 +277,19 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-5 Эпизод",
-          Date: "",
+          Date: "02.08.2021",
           Link: ["vk", "456240625"],
           Player: ["vk", "456240625", "f7f43ec71eb3906c", "0h0m0s"],
         },
         {
           Name: "5.5-8 Эпизод",
-          Date: "",
+          Date: "09.08.2021",
           Link: ["vk", "456240626"],
           Player: ["vk", "456240626", "057d0dee3444b0d3", "0h0m0s"],
         },
         {
           Name: "9-11 Эпизод",
-          Date: "",
+          Date: "18.08.2021",
           Link: ["vk", "456240628"],
           Player: ["vk", "456240628", "0c6291a8ea26c61c", "0h0m0s"],
         },
@@ -302,28 +300,28 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-4 Эпизод",
-          Date: "",
+          Date: "28.09.2023",
           Donut: "donut-1",
           Link: ["vk", "456240246?t=15m4s"],
           Player: ["vk", "456240246", "7e8823f5a5b5fd0d", "0h15m4s"],
         },
         {
           Name: "5-8 Эпизод",
-          Date: "",
+          Date: "21.10.2023",
           Donut: "donut-1",
           Link: ["vk", "456240572?t=6h21m"],
           Player: ["vk", "456240572", "8e9b52276f4a624f", "6h21m0s"],
         },
         {
           Name: "9 Эпизод",
-          Date: "",
+          Date: "22.10.2023",
           Donut: "donut-1",
           Link: ["vk", "456240574?t=7h11m35s"],
           Player: ["vk", "456240574", "9f50bf45cdb3ca9e", "7h11m35s"],
         },
         {
           Name: "9-12 Эпизод",
-          Date: "",
+          Date: "23.10.2023",
           Donut: "donut-1",
           Link: ["vk", "456240580?t=15m0s"],
           Player: ["vk", "456240580", "e6cf7c21d466cee1", "0h15m0s"],
@@ -335,7 +333,7 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-6 Эпизод",
-          Date: "",
+          Date: "16.02.2025",
           Donut: "donut-2",
           Link: ["vk", "456241478?t=4h8m49s"],
           Player: ["vk", "456241478", "acd4f0ce7a697f59", "4h8m49s"],
@@ -349,22 +347,21 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-3 Эпизод",
-          Date: "",
+          Date: "28.03.2022",
           Link: ["boosty", "hiddenarchive/posts/6c25d1b7-1a24-47be-8ba2-7f481f3cd656"],
         },
         {
           Name: "4-7 Эпизод",
-          Date: "",
+          Date: "05.04.2022",
           Link: ["boosty", "hiddenarchive/posts/9169e27d-1a8b-4ad0-8adf-20c455efb1f8"],
         },
         {
           Name: "8-13 Эпизод",
-          Date: "",
+          Date: "13.04.2022",
           Link: ["boosty", "hiddenarchive/posts/71150599-4465-4333-a4b4-d8d9379767d2"],
         },
         {
           Name: "14-26 Эпизод",
-          Date: "",
           Lost: true,
         },
       ],
@@ -376,46 +373,21 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-4 Эпизод",
-          Date: "",
+          Date: "21.12.2021",
           Link: ["vk", "456239256"],
           Player: ["vk", "456239256", "b8767adfd3ca0d56", "0h0m0s"],
         },
         {
           Name: "5-7 Эпизод",
-          Date: "",
-          Link: ["vk", "456239258"],
-          Player: ["vk", "456239258", "13b14bdac0b16d09", "0h0m0s"],
+          Date: "14.01.2022",
+          Link: ["vk", "456239258?t=16m45s"],
+          Player: ["vk", "456239258", "13b14bdac0b16d09", "0h16m45s"],
         },
         {
           Name: "8-12 Эпизод",
-          Date: "",
-          Link: ["vk", "456239265"],
-          Player: ["vk", "456239265", "0db14590355a1dc5", "0h0m0s"],
-        },
-      ],
-    },
-  ],
-  "Series-Anime_Aldnoah-Zero": [
-    {
-      Title: "1 Сезон",
-      Episodes: [
-        {
-          Name: "1-4 Эпизод",
-          Date: "",
-          Link: ["vk", "456239256"],
-          Player: ["vk", "456239256", "b8767adfd3ca0d56", "0h0m0s"],
-        },
-        {
-          Name: "5-7 Эпизод",
-          Date: "",
-          Link: ["vk", "456239258"],
-          Player: ["vk", "456239258", "13b14bdac0b16d09", "0h0m0s"],
-        },
-        {
-          Name: "8-12 Эпизод",
-          Date: "",
-          Link: ["vk", "456239265"],
-          Player: ["vk", "456239265", "0db14590355a1dc5", "0h0m0s"],
+          Date: "27.01.2022",
+          Link: ["vk", "456239265?t=21m"],
+          Player: ["vk", "456239265", "0db14590355a1dc5", "0h21m0s"],
         },
       ],
     },
@@ -456,8 +428,8 @@ const seriesAnimePopups = {
         {
           Name: "1-4 Эпизод",
           Date: "12.02.2021",
-          Link: ["vk", "456240870"],
-          Player: ["vk", "456240870", "bc6311d3a7e111ef", "0h0m0s"],
+          Link: ["vk", "456240870?t=11m40s"],
+          Player: ["vk", "456240870", "bc6311d3a7e111ef", "0h11m40s"],
         },
         {
           Name: "5-8 Эпизод",
@@ -467,8 +439,8 @@ const seriesAnimePopups = {
         {
           Name: "9-12 Эпизод",
           Date: "26.02.2021",
-          Link: ["vk", "456240871"],
-          Player: ["vk", "456240871", "19ed36c2646dad7c", "0h0m0s"],
+          Link: ["vk", "456240871?t=11m"],
+          Player: ["vk", "456240871", "19ed36c2646dad7c", "0h11m0s"],
         },
         {
           Name: "13-16 Эпизод",
@@ -496,33 +468,33 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-4 Эпизод",
-          Date: "",
+          Date: "07.06.2023",
           Link: ["boosty", "godenname/posts/a8078399-3c8c-4c77-ae85-7dd0aa5ffd30"],
         },
         {
           Name: "1-4 Эпизод (Пересмотр)",
-          Date: "",
+          Date: "17.05.2024",
           Donut: "donut-2",
           Link: ["vk", "456241001?t=1h55m22s"],
           Player: ["vk", "456241001", "f4b18c76498f2a68", "1h55m22s"],
         },
         {
           Name: "5-8 Эпизод",
-          Date: "",
+          Date: "17.05.2024",
           Donut: "donut-2",
           Link: ["vk", "456241001?t=3h56m39s"],
           Player: ["vk", "456241001", "f4b18c76498f2a68", "3h56m39s"],
         },
         {
           Name: "9 Эпизод",
-          Date: "",
+          Date: "23.05.2024",
           Donut: "donut-2",
           Link: ["vk", "456241035?t=8h25m20s"],
           Player: ["vk", "456241035", "07573eacc012160d", "8h25m20s"],
         },
         {
           Name: "9-13 Эпизод",
-          Date: "",
+          Date: "23.05.2024",
           Donut: "donut-2",
           Link: ["vk", "456241036?t=0s"],
           Player: ["vk", "456241036", "01a22b59c85f44cb", "0h0m0s"],
@@ -536,14 +508,14 @@ const seriesAnimePopups = {
         },
         {
           Name: "22-22.5 Эпизод",
-          Date: "",
+          Date: "15.06.2024",
           Donut: "donut-2",
           Link: ["vk", "456241121?t=14m15s"],
           Player: ["vk", "456241121", "6a9dcffd3d2a4c6e", "0h14m15s"],
         },
         {
           Name: "23-25 Эпизод",
-          Date: "",
+          Date: "21.06.2024",
           Donut: "donut-2",
           Link: ["vk", "456241129?t=11m54s"],
           Player: ["vk", "456241129", "06636a9ca56df140", "0h11m54s"],
@@ -555,21 +527,21 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-8 Эпизод",
-          Date: "",
+          Date: "29.11.2024",
           Donut: "donut-2",
           Link: ["vk", "456241377?t=12m10s"],
           Player: ["vk", "456241377", "933ead3ff8162959", "0h12m10s"],
         },
         {
           Name: "9-18 Эпизод",
-          Date: "",
+          Date: "24.12.2024",
           Donut: "donut-2",
           Link: ["vk", "456241417?t=13m0s"],
           Player: ["vk", "456241417", "c40677dd2f8c67ff", "0h13m0s"],
         },
         {
           Name: "19-25 Эпизод",
-          Date: "",
+          Date: "02.01.2025",
           Donut: "donut-2",
           Link: ["vk", "456241427?t=1m32s"],
           Player: ["vk", "456241427", "00f5e29d768d7255", "0h1m32s"],
@@ -581,45 +553,46 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-4 Эпизод",
-          Date: "",
+          Date: "12.01.2025",
           Donut: "donut-2",
           Link: ["vk", "456241439?t=6h23m0s"],
           Player: ["vk", "456241439", "bb8e891e4662b26d", "6h23m0s"],
         },
         {
-          Name: "4-7, 16.5 Эпизод",
-          Date: "",
+          Name: "4-7 + 16.5 Эпизод",
+          Date: "16.01.2025",
           Donut: "donut-2",
           Link: ["vk", "456241442?t=5h13m41s"],
           Player: ["vk", "456241442", "a9a42843bc8e315b", "5h13m41s"],
         },
         {
           Name: "8-16 Эпизод",
-          Date: "",
+          Date: "28.01.2025",
           Donut: "donut-2",
           Link: ["vk", "456241455?t=4h42m28s"],
           Player: ["vk", "456241455", "a496385f4faa03e1", "4h42m28s"],
         },
         {
           Name: "17 Эпизод",
-          Date: "",
+          Date: "13.02.2025",
           Donut: "donut-2",
           Link: ["vk", "456241476?t=4h20m19s"],
           Player: ["vk", "456241476", "2c515f8109a04db2", "4h20m19s"],
         },
         {
           Name: "18-25 Эпизод",
-          Date: "",
+          Date: "26.02.2025",
           Donut: "donut-2",
           Link: ["vk", "456241485?t=11m44s"],
           Player: ["vk", "456241485", "0cf520499223d9c7", "0h11m44s"],
         },
+      ],
+    },
+    {
+      Title: "",
+      Cards: [
         {
-          Name: "Последняя игра",
-          Date: "",
-          Donut: "donut-2",
-          Link: ["vk", "456241665?t=2h18m30s"],
-          Player: ["vk", "456241665", "b2c1f2d066215006", "2h18m30s"],
+          pasteCard: "Fullmeter-Anime_Kuroko-no-Basket-Movie-4",
         },
       ],
     },
@@ -630,49 +603,49 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-2 Эпизод",
-          Date: "",
+          Date: "16.10.2020",
           Link: ["vk", "456239353"],
           Player: ["vk", "456239353", "1c048f0f94ff79de", "0h0m0s"],
         },
         {
           Name: "3 Эпизод",
-          Date: "",
+          Date: "23.10.2020",
           Link: ["vk", "456239354"],
           Player: ["vk", "456239354", "348c4d590c944ea7", "0h0m0s"],
         },
         {
           Name: "4-5 Эпизод",
-          Date: "",
+          Date: "06.11.2020",
           Link: ["vk", "456239355"],
           Player: ["vk", "456239355", "3d221ea7eba9a412", "0h0m0s"],
         },
         {
           Name: "6-7 Эпизод",
-          Date: "",
+          Date: "13.11.2020",
           Link: ["vk", "456239356"],
           Player: ["vk", "456239356", "923a2daaf56de2b1", "0h0m0s"],
         },
         {
           Name: "8 Эпизод",
-          Date: "",
+          Date: "27.11.2020",
           Link: ["vk", "456239357"],
           Player: ["vk", "456239357", "25d99fd3c4fed710", "0h0m0s"],
         },
         {
           Name: "9-10 Эпизод",
-          Date: "",
-          Link: ["vk", "456239358"],
-          Player: ["vk", "456239358", "ece95cb761f47027", "0h0m0s"],
+          Date: "07.12.2020",
+          Link: ["vk", "456239358?t=12m12s"],
+          Player: ["vk", "456239358", "ece95cb761f47027", "0h12m12s"],
         },
         {
           Name: "11 Эпизод",
-          Date: "",
+          Date: "14.12.2020",
           Link: ["vk", "456239359"],
           Player: ["vk", "456239359", "18a84d692fd7294c", "0h0m0s"],
         },
         {
           Name: "12-13 Эпизод",
-          Date: "",
+          Date: "16.10.2020",
           Link: ["vk", "456239360"],
           Player: ["vk", "456239360", "7a801c67d4b46c8b", "0h0m0s"],
         },
@@ -685,25 +658,25 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-2 Эпизод",
-          Date: "",
+          Date: "17.05.2021",
           Link: ["vk", "456240486"],
           Player: ["vk", "456240486", "88b2d8d4cb635450", "0h0m0s"],
         },
         {
           Name: "3-6 Эпизод",
-          Date: "",
+          Date: "19.05.2021",
           Link: ["vk", "456240487"],
           Player: ["vk", "456240487", "cf7778c9756b4369", "0h0m0s"],
         },
         {
           Name: "7-10 Эпизод",
-          Date: "",
+          Date: "21.05.2021",
           Link: ["vk", "456240488"],
           Player: ["vk", "456240488", "8d1ca9e3b5e3c979", "0h0m0s"],
         },
         {
           Name: "11-12 Эпизод",
-          Date: "",
+          Date: "26.05.2021",
           Link: ["vk", "456240489"],
           Player: ["vk", "456240489", "80b15d7097ecb902", "0h0m0s"],
         },
@@ -714,25 +687,25 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-2 Эпизод",
-          Date: "",
+          Date: "26.05.2021",
           Link: ["vk", "456240489?t=1h2m41s"],
           Player: ["vk", "456240489", "80b15d7097ecb902", "1h2m41s"],
         },
         {
           Name: "3-5 Эпизод",
-          Date: "",
+          Date: "04.06.2021",
           Link: ["vk", "456240490"],
           Player: ["vk", "456240490", "f1c2753e0574ffd9", "0h0m0s"],
         },
         {
           Name: "6-9 Эпизод",
-          Date: "",
+          Date: "16.06.2021",
           Link: ["vk", "456240491"],
           Player: ["vk", "456240491", "bfd6d742b8e87022", "0h0m0s"],
         },
         {
           Name: "10-12 Эпизод",
-          Date: "",
+          Date: "24.06.2021",
           Link: ["vk", "456240492"],
           Player: ["vk", "456240492", "0580ee46ddf2fa01", "0h0m0s"],
         },
@@ -745,39 +718,39 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-3 Эпизод",
-          Date: "",
+          Date: "11.01.2022",
           Link: ["vk", "456240272"],
           Player: ["vk", "456240272", "b7b79d5a1560c786", "0h0m0s"],
         },
         {
           Name: "4-5 Эпизод",
-          Date: "",
+          Date: "13.01.2022",
           Link: ["vk", "456240278"],
           Player: ["vk", "456240278", "0a29101e37a7cc53", "0h0m0s"],
         },
         {
           Name: "6-7 Эпизод",
-          Date: "",
-          Link: ["vk", "456240279"],
-          Player: ["vk", "456240279", "dc5715c11a3ae454", "0h0m0s"],
+          Date: "27.01.2022",
+          Link: ["vk", "456240279?t=13m"],
+          Player: ["vk", "456240279", "dc5715c11a3ae454", "0h13m0s"],
         },
         {
           Name: "8-12 Эпизод",
-          Date: "",
-          Link: ["vk", "456240280"],
-          Player: ["vk", "456240280", "173e4d8a98712bdd", "0h0m0s"],
+          Date: "29.01.2022",
+          Link: ["vk", "456240280?t=11m30s"],
+          Player: ["vk", "456240280", "173e4d8a98712bdd", "0h11m30s"],
         },
         {
           Name: "13-18 Эпизод",
-          Date: "",
-          Link: ["vk", "456240281"],
-          Player: ["vk", "456240281", "3f19148de30e9fbd", "0h0m0s"],
+          Date: "03.02.2022",
+          Link: ["vk", "456240281?t=11m50s"],
+          Player: ["vk", "456240281", "3f19148de30e9fbd", "0h11m50s"],
         },
         {
           Name: "19-22 Эпизод",
-          Date: "",
-          Link: ["vk", "456240282"],
-          Player: ["vk", "456240282", "57ab5f363f114f1f", "0h0m0s"],
+          Date: "19.02.2022",
+          Link: ["vk", "456240282?t=14m"],
+          Player: ["vk", "456240282", "57ab5f363f114f1f", "0h14m0s"],
         },
         {
           Name: "23-26 Эпизод",
@@ -800,8 +773,8 @@ const seriesAnimePopups = {
         {
           Name: "6-12 Эпизод",
           Date: "08.01.2021",
-          Link: ["vk", "456239504"],
-          Player: ["vk", "456239504", "be968258f091d650", "0h0m0s"],
+          Link: ["vk", "456239504?t=13m"],
+          Player: ["vk", "456239504", "be968258f091d650", "0h13m0s"],
         },
         {
           Name: "13-19 Эпизод",
@@ -811,15 +784,15 @@ const seriesAnimePopups = {
         {
           Name: "20-25 Эпизод",
           Date: "20.01.2021",
-          Link: ["vk", "456239505"],
-          Player: ["vk", "456239505", "e8292c0ae0e3c8e7", "0h0m0s"],
+          Link: ["vk", "456239505?t=13m30s"],
+          Player: ["vk", "456239505", "e8292c0ae0e3c8e7", "0h13m30s"],
         },
       ],
     },
   ],
   "Series-Anime_Bleach": [
     {
-      Title: "",
+      Title: "1 Сезон",
       Episodes: [
         {
           Name: "1-7 Эпизод",
@@ -843,7 +816,6 @@ const seriesAnimePopups = {
         },
         {
           Name: "25-118 Эпизод",
-          Date: "17-25.09.2020",
           Lost: true,
         },
         {
@@ -890,7 +862,6 @@ const seriesAnimePopups = {
         },
         {
           Name: "194-243 Эпизод",
-          Date: "",
           Lost: true,
         },
         {
@@ -901,7 +872,6 @@ const seriesAnimePopups = {
         },
         {
           Name: "255-342 Эпизод",
-          Date: "",
           Lost: true,
         },
         {
@@ -929,7 +899,7 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-13 Эпизод",
-          Date: "",
+          Date: "03.02.2023",
           Donut: "donut-1",
           Link: ["vk", "456239796?t=20m5s"],
           Player: ["vk", "456239796", "c1013afbe83febe8", "0h20m5s"],
@@ -941,7 +911,7 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-13 Эпизод",
-          Date: "",
+          Date: "02.12.2023",
           Donut: "donut-1",
           Link: ["vk", "456240703?t=4m6s"],
           Player: ["vk", "456240703", "36607cd3f3d0cb01", "0h4m6s"],
@@ -953,14 +923,14 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-5 Эпизод",
-          Date: "",
+          Date: "17.05.2025",
           Donut: "donut-2",
           Link: ["vk", "456241548?t=12m0s"],
           Player: ["vk", "456241548", "9bed4cd2c2f8fad4", "0h12m0s"],
         },
         {
           Name: "6-14 Эпизод",
-          Date: "",
+          Date: "29.05.2025",
           Donut: "donut-2",
           Link: ["vk", "456241560?t=2h12m59s"],
           Player: ["vk", "456241560", "49ef5968da70c57c", "2h12m59s"],
@@ -980,7 +950,6 @@ const seriesAnimePopups = {
         },
         {
           Name: "6-10 Эпизод",
-          Date: "23.12.2020",
           Lost: true,
         },
       ],
@@ -990,12 +959,10 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-12 Эпизод",
-          Date: "01-03.01.2021",
           Lost: true,
         },
         {
           Name: "Багровая легенда",
-          Date: "03.01.2021",
           Lost: true,
         },
       ],
@@ -1007,21 +974,21 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-4 Эпизод",
-          Date: "",
+          Date: "11.01.2022",
           Link: ["vk", "456240653"],
           Player: ["vk", "456240653", "b3f8ea2bcf4e83b7", "0h0m0s"],
         },
         {
           Name: "5-8 Эпизод",
-          Date: "",
-          Link: ["vk", "456240654"],
-          Player: ["vk", "456240654", "fccfe3630724f6df", "0h0m0s"],
+          Date: "20.01.2022",
+          Link: ["vk", "456240654?t=14m20s"],
+          Player: ["vk", "456240654", "fccfe3630724f6df", "0h14m20s"],
         },
         {
           Name: "9-13 Эпизод",
-          Date: "",
-          Link: ["vk", "456240655"],
-          Player: ["vk", "456240655", "7aa4f03bd4d8a37e", "0h0m0s"],
+          Date: "26.01.2022",
+          Link: ["vk", "456240655?t=17m30s"],
+          Player: ["vk", "456240655", "7aa4f03bd4d8a37e", "0h17m30s"],
         },
       ],
     },
@@ -1051,21 +1018,21 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-7 Эпизод",
-          Date: "",
+          Date: "21.09.2025",
           Donut: "donut-2",
           Link: ["vk", "456241660?t=12m11s"],
           Player: ["vk", "456241660", "fa7b739909d36601", "0h12m11s"],
         },
         {
           Name: "8-15 Эпизод",
-          Date: "",
+          Date: "28.09.2025",
           Donut: "donut-2",
           Link: ["vk", "456241664?t=12m8s"],
           Player: ["vk", "456241664", "40f4cfcd2ba217a8", "0h12m8s"],
         },
         {
           Name: "16-24 Эпизод",
-          Date: "",
+          Date: "05.10.2025",
           Donut: "donut-2",
           Link: ["vk", "456241673?t=14m54s"],
           Player: ["vk", "456241673", "a33a79d3d598026f", "0h14m54s"],
@@ -1079,27 +1046,29 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-6 Эпизод",
-          Date: "",
+          Date: "24.09.2021",
           Link: ["vk", "456240624"],
           Player: ["vk", "456240624", "9c0072aad9d73e53", "0h0m0s"],
         },
         {
           Name: "7-10 Эпизод",
-          Date: "",
+          Date: "01.10.2021",
           Link: ["vk", "456240627"],
           Player: ["vk", "456240627", "d3cc908144a8ab10", "0h0m0s"],
         },
         {
           Name: "11-13 Эпизод",
-          Date: "",
+          Date: "10.10.2021",
           Link: ["vk", "456240629"],
           Player: ["vk", "456240629", "abb87b9763fafb07", "0h0m0s"],
         },
+      ],
+    },
+    {
+      Title: "",
+      Cards: [
         {
-          Name: "Когда-нибудь я пойму значение слова «любовь»",
-          Date: "",
-          Link: ["vk", "456240629?t=1h29m44s"],
-          Player: ["vk", "456240629", "abb87b9763fafb07", "1h29m44s"],
+          pasteCard: "Fullmeter-Anime_Violet-Evergarden-Movie",
         },
       ],
     },
@@ -1116,13 +1085,13 @@ const seriesAnimePopups = {
         },
         {
           Name: "4-6 Эпизод",
-          Date: "18.09.2020",
+          Date: "19.09.2020",
           Link: ["vk", "456239348"],
           Player: ["vk", "456239348", "a820267b7dbdd6d7", "0h0m0s"],
         },
         {
           Name: "7-12 Эпизод",
-          Date: "19.09.2020",
+          Date: "22.09.2020",
           Link: ["vk", "456239349"],
           Player: ["vk", "456239349", "2278940ed14bbd8f", "0h0m0s"],
         },
@@ -1134,31 +1103,30 @@ const seriesAnimePopups = {
         {
           Name: "1-4 Эпизод",
           Date: "29.09.2020",
-          Link: ["vk", "456239350"],
-          Player: ["vk", "456239350", "7fabe6df71280f1e", "0h0m0s"],
+          Link: ["vk", "456239350?t=12m30s"],
+          Player: ["vk", "456239350", "7fabe6df71280f1e", "0h12m30s"],
         },
         {
           Name: "5 Эпизод",
-          Date: "19.09.2020",
+          Date: "29.09.2020",
           Link: ["vk", "456239351"],
           Player: ["vk", "456239351", "87b4242042a65d55", "0h0m0s"],
         },
         {
           Name: "6-12 Эпизод",
           Date: "01.10.2020",
-          Link: ["vk", "456239352"],
-          Player: ["vk", "456239352", "bbdaa604362ec7df", "0h0m0s"],
+          Link: ["vk", "456239352?t=15m40s"],
+          Player: ["vk", "456239352", "bbdaa604362ec7df", "0h15m40s"],
         },
       ],
     },
   ],
   "Series-Anime_One-Piece": [
     {
-      Title: "1-152 Эпизоды",
+      Title: "1-250 Эпизоды",
       Episodes: [
         {
           Name: "1-12 Эпизод",
-          Date: "14.01-03.02.2021",
           Lost: true,
         },
         {
@@ -1186,31 +1154,31 @@ const seriesAnimePopups = {
         },
         {
           Name: "30-31 Эпизод",
-          Date: "",
-          Link: ["vk", "456240209"],
-          Player: ["vk", "456240209", "a3bd0c5be4833e7a", "0h0m0s"],
+          Date: "27.03.2021",
+          Link: ["vk", "456240209?t=13m"],
+          Player: ["vk", "456240209", "a3bd0c5be4833e7a", "0h13m0s"],
         },
         {
           Name: "32-36 Эпизод",
-          Date: "",
-          Link: ["vk", "456240210"],
-          Player: ["vk", "456240210", "702c4214ddad2116", "0h0m0s"],
+          Date: "28.03.2021",
+          Link: ["vk", "456240210?t=14m45s"],
+          Player: ["vk", "456240210", "702c4214ddad2116", "0h14m45s"],
         },
         {
           Name: "37-42 Эпизод",
-          Date: "",
+          Date: "02.04.2021",
           Link: ["vk", "456240211"],
           Player: ["vk", "456240211", "fffbbb254b479538", "0h0m0s"],
         },
         {
           Name: "43-48 Эпизод",
-          Date: "",
-          Link: ["vk", "456240212"],
-          Player: ["vk", "456240212", "de35439f53967d1c", "0h0m0s"],
+          Date: "11.04.2021",
+          Link: ["vk", "456240212?t=10m40s"],
+          Player: ["vk", "456240212", "de35439f53967d1c", "0h10m40s"],
         },
         {
           Name: "49-52 Эпизод",
-          Date: "",
+          Date: "24.04.2021",
           Link: ["vk", "456240213"],
           Player: ["vk", "456240213", "94e12468dd0f91b6", "0h0m0s"],
         },
@@ -1240,61 +1208,55 @@ const seriesAnimePopups = {
         },
         {
           Name: "76-79 Эпизод",
-          Date: "",
+          Date: "12.06.2021",
           Link: ["vk", "456240218"],
           Player: ["vk", "456240218", "7282356dfa903db3", "0h0m0s"],
         },
         {
           Name: "80-83 Эпизод",
-          Date: "",
-          Link: ["vk", "456240220"],
-          Player: ["vk", "456240220", "104a3442da9251ef", "0h0m0s"],
+          Date: "07.09.2021",
+          Link: ["vk", "456240220?t=10m50s"],
+          Player: ["vk", "456240220", "104a3442da9251ef", "0h10m50s"],
         },
         {
           Name: "84 Эпизод",
-          Date: "",
+          Date: "07.09.2021",
           Link: ["boosty", "hiddenarchive/posts/44de45dc-302d-483a-8ce6-523dc2f1254a"],
         },
         {
           Name: "85-88 Эпизод",
-          Date: "",
-          Link: ["vk", "456240222"],
-          Player: ["vk", "456240222", "7e47e82819df4920", "0h0m0s"],
+          Date: "11.09.2021",
+          Link: ["vk", "456240222?t=12m30s"],
+          Player: ["vk", "456240222", "7e47e82819df4920", "0h12m30s"],
         },
         {
           Name: "89-103 Эпизод",
-          Date: "",
-          Link: ["vk", "456240244"],
-          Player: ["vk", "456240244", "8364d3da1d66df1a", "0h0m0s"],
+          Date: "18.09.2021",
+          Link: ["vk", "456240244?t=13m45s"],
+          Player: ["vk", "456240244", "8364d3da1d66df1a", "0h13m45s"],
         },
         {
           Name: "104-116 Эпизод",
-          Date: "",
-          Link: ["vk", "456240235"],
-          Player: ["vk", "456240235", "b40c611843d8aba5", "0h0m0s"],
+          Date: "25.09.2021",
+          Link: ["vk", "456240235?t=12m30s"],
+          Player: ["vk", "456240235", "b40c611843d8aba5", "0h12m30s"],
         },
         {
           Name: "116-130 Эпизод",
-          Date: "",
-          Link: ["vk", "456240245"],
-          Player: ["vk", "456240245", "ca901a1c6dadd456", "0h0m0s"],
+          Date: "02.10.2021",
+          Link: ["vk", "456240245?t=13m20s"],
+          Player: ["vk", "456240245", "ca901a1c6dadd456", "0h13m20s"],
         },
         {
           Name: "131-143 Эпизод",
-          Date: "",
           Lost: true,
         },
         {
           Name: "144-152 Эпизод",
-          Date: "",
-          Link: ["vk", "456240223"],
-          Player: ["vk", "456240223", "da9470e1c01978c7", "0h0m0s"],
+          Date: "15.11.2021",
+          Link: ["vk", "456240223?t=11m20s"],
+          Player: ["vk", "456240223", "da9470e1c01978c7", "0h11m20s"],
         },
-      ],
-    },
-    {
-      Title: "153-300 Эпизоды",
-      Episodes: [
         {
           Name: "153-163 Эпизод",
           Date: "",
@@ -1348,6 +1310,11 @@ const seriesAnimePopups = {
           Link: ["vk", "456240233"],
           Player: ["vk", "456240233", "85e209930b721043", "0h0m0s"],
         },
+      ],
+    },
+    {
+      Title: "251-449 Эпизоды",
+      Episodes: [
         {
           Name: "251-263 Эпизод",
           Date: "",
@@ -1378,11 +1345,6 @@ const seriesAnimePopups = {
           Date: "",
           Lost: true,
         },
-      ],
-    },
-    {
-      Title: "301-449 Эпизоды",
-      Episodes: [
         {
           Name: "301-314 Эпизод",
           Date: "",
@@ -1474,7 +1436,7 @@ const seriesAnimePopups = {
       ],
     },
     {
-      Title: "450-599 Эпизоды",
+      Title: "450-1000 Эпизоды",
       Episodes: [
         {
           Name: "450-452 Эпизод",
@@ -1657,11 +1619,6 @@ const seriesAnimePopups = {
           Link: ["vk", "456239913?t=2h59m31s"],
           Player: ["vk", "456239913", "7d5acc7c92335508", "2h59m31s"],
         },
-      ],
-    },
-    {
-      Title: "600-750 Эпизоды",
-      Episodes: [
         {
           Name: "600-605 Эпизод",
           Date: "",
@@ -1792,20 +1749,15 @@ const seriesAnimePopups = {
           Player: ["vk", "456240692", "e96473e1e1230b37", "0h5m57s"],
         },
         {
-          Name: "Золото",
-          Date: "",
-          Link: ["boosty", "hiddenarchive/posts/1189b864-2113-41d1-8843-1af44a7302cb"],
-        },
-        {
           Name: "747-750 Эпизод",
           Date: "",
           Lost: true,
         },
-      ],
-    },
-    {
-      Title: "751-902 Эпизоды",
-      Episodes: [
+        {
+          Name: "Золото",
+          Date: "",
+          Link: ["boosty", "hiddenarchive/posts/1189b864-2113-41d1-8843-1af44a7302cb"],
+        },
         {
           Name: "751-759 Эпизод",
           Date: "",
@@ -2022,11 +1974,6 @@ const seriesAnimePopups = {
           Link: ["vk", "456241156?t=22m0s"],
           Player: ["vk", "456241156", "77023f86fbe141ef", "0h22m0s"],
         },
-      ],
-    },
-    {
-      Title: "903-1050 Эпизоды",
-      Episodes: [
         {
           Name: "903-905 Эпизод",
           Date: "",
@@ -2213,18 +2160,23 @@ const seriesAnimePopups = {
           Player: ["vk", "456241221", "6fb837f75a85c487", "0h15m11s"],
         },
         {
-          Name: "1001-1004 Эпизод",
-          Date: "",
-          Donut: "donut-2",
-          Link: ["vk", "456241221?t=2h30m45s"],
-          Player: ["vk", "456241221", "6fb837f75a85c487", "2h30m45s"],
-        },
-        {
           Name: "Бегство",
           Date: "",
           Donut: "donut-2",
           Link: ["vk", "456241230?t=12m41s"],
           Player: ["vk", "456241230", "ecebd1cc72f94732", "0h12m41s"],
+        },
+      ],
+    },
+    {
+      Title: "1001-1050+ Эпизоды",
+      Episodes: [
+        {
+          Name: "1001-1004 Эпизод",
+          Date: "",
+          Donut: "donut-2",
+          Link: ["vk", "456241221?t=2h30m45s"],
+          Player: ["vk", "456241221", "6fb837f75a85c487", "2h30m45s"],
         },
         {
           Name: "1005-1009 Эпизод",
@@ -2467,37 +2419,37 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1 Эпизод",
-          Date: "",
+          Date: "03.05.2021",
           Link: ["vk", "456239427"],
           Player: ["vk", "456239427", "b8539ab150e8a0b0", "0h0m0s"],
         },
         {
           Name: "2-4 Эпизод",
-          Date: "",
+          Date: "10.05.2021",
           Link: ["vk", "456239428"],
           Player: ["vk", "456239428", "693cea3efea0201d", "0h0m0s"],
         },
         {
           Name: "5-6 Эпизод",
-          Date: "",
+          Date: "24.05.2021",
           Link: ["vk", "456239429"],
           Player: ["vk", "456239429", "d720d8ec863b44f0", "0h0m0s"],
         },
         {
           Name: "7-8 Эпизод",
-          Date: "",
+          Date: "07.06.2021",
           Link: ["vk", "456239430"],
           Player: ["vk", "456239430", "0473c74b2773c5dc", "0h0m0s"],
         },
         {
           Name: "9-10 Эпизод",
-          Date: "",
+          Date: "14.06.2021",
           Link: ["vk", "456239431"],
           Player: ["vk", "456239431", "e630a07acf4a3f3b", "0h0m0s"],
         },
         {
           Name: "11-13 Эпизод",
-          Date: "",
+          Date: "21.06.2021",
           Link: ["vk", "456239432"],
           Player: ["vk", "456239432", "747ddd8e167fd145", "0h0m0s"],
         },
@@ -2510,33 +2462,33 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-4 Эпизод",
-          Date: "",
+          Date: "18.07.2023",
           Donut: "donut-1",
           Link: ["vk", "456240011?t=2h17m43s"],
           Player: ["vk", "456240011", "bbc28b75e59c9d7c", "2h17m43s"],
         },
         {
           Name: "5-9 Эпизод",
-          Date: "",
+          Date: "21.07.2023",
           Donut: "donut-1",
           Link: ["vk", "456240016?t=5h47m45s"],
           Player: ["vk", "456240016", "58ddbf51615f3308", "5h47m45s"],
         },
         {
           Name: "10-13 Эпизод",
-          Date: "",
+          Date: "27.07.2023",
           Link: ["boosty", "godenname/posts/0bb44e3d-d9a2-4b0e-a81c-727c908091c4?t=819&tmid=3aab5e71-7b64-45c5-b8e0-86410c68ac79"],
         },
         {
           Name: "14-16 Эпизод",
-          Date: "",
+          Date: "05.08.2023",
           Donut: "donut-1",
           Link: ["vk", "456240030?t=15m18s"],
           Player: ["vk", "456240030", "a0b2d771f6e12e57", "0h15m18s"],
         },
         {
           Name: "17-22 Эпизод",
-          Date: "",
+          Date: "14.08.2023",
           Donut: "donut-1",
           Link: ["vk", "456240042?t=13m56s"],
           Player: ["vk", "456240042", "ea8486e3e44b9d83", "0h13m56s"],
@@ -2550,14 +2502,14 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-4 Эпизод",
-          Date: "",
+          Date: "05.01.2024",
           Donut: "donut-2",
           Link: ["vk", "456240774?t=59m50s"],
           Player: ["vk", "456240774", "c626439342e2245f", "0h59m50s"],
         },
         {
           Name: "5-12 Эпизод",
-          Date: "",
+          Date: "08.01.2024",
           Donut: "donut-2",
           Link: ["vk", "456240782?t=12m45s"],
           Player: ["vk", "456240782", "039cf503d5a1603a", "0h12m45s"],
@@ -2571,35 +2523,35 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-4 Эпизод",
-          Date: "",
+          Date: "09.12.2022",
           Donut: "donut-1",
           Link: ["vk", "456239696"],
           Player: ["vk", "456239696", "4505558e372698fa", "0h0m0s"],
         },
         {
           Name: "5-7 Эпизод",
-          Date: "",
+          Date: "16.12.2022",
           Donut: "donut-1",
           Link: ["vk", "456239709?t=2h50s"],
           Player: ["vk", "456239709", "a12d2571795386ef", "2h0m50s"],
         },
         {
           Name: "8-11 Эпизод",
-          Date: "",
+          Date: "23.12.2022",
           Donut: "donut-1",
           Link: ["vk", "456239723?t=2h5m20s"],
           Player: ["vk", "456239723", "289c6e2e5ad375da", "2h5m20s"],
         },
         {
           Name: "12-14 Эпизод",
-          Date: "",
+          Date: "04.01.2023",
           Donut: "donut-1",
           Link: ["vk", "456239746?t=13m0s"],
           Player: ["vk", "456239746", "e58495af6e94aa99", "0h13m0s"],
         },
         {
           Name: "15-25 Эпизод",
-          Date: "",
+          Date: "13.01.2023",
           Donut: "donut-1",
           Link: ["vk", "456239754?t=13m0s"],
           Player: ["vk", "456239754", "c36030f3f4c55656", "0h13m0s"],
@@ -2611,28 +2563,28 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-6 Эпизод",
-          Date: "",
+          Date: "27.01.2023",
           Donut: "donut-1",
           Link: ["vk", "456239787?t=7h48m31s"],
           Player: ["vk", "456239787", "aa453fad2eb59461", "7h48m31s"],
         },
         {
           Name: "7-12 Эпизод",
-          Date: "",
+          Date: "05.02.2023",
           Donut: "donut-1",
           Link: ["vk", "456239797?t=3h17m5s"],
           Player: ["vk", "456239797", "8139fa824623990f", "3h17m5s"],
         },
         {
           Name: "13-19 Эпизод",
-          Date: "",
+          Date: "27.02.2023",
           Donut: "donut-1",
           Link: ["vk", "456239833?t=14m15s"],
           Player: ["vk", "456239833", "d58b92a08c554cf4", "0h14m15s"],
         },
         {
           Name: "20-25 Эпизод",
-          Date: "",
+          Date: "10.03.2023",
           Donut: "donut-1",
           Link: ["vk", "456239855?t=3h31m52s"],
           Player: ["vk", "456239855", "887cc73a5be3a714", "3h31m52s"],
@@ -2644,14 +2596,14 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-6 Эпизод",
-          Date: "",
+          Date: "22.03.2023",
           Donut: "donut-1",
           Link: ["vk", "456239878?t=13m31s"],
           Player: ["vk", "456239878", "5e0f1097a4506ef9", "0h13m31s"],
         },
         {
           Name: "7-12 Эпизод",
-          Date: "",
+          Date: "06.04.2023",
           Donut: "donut-1",
           Link: ["vk", "456239901?t=5h18m53s"],
           Player: ["vk", "456239901", "0899de76875d076e", "5h18m53s"],
@@ -2663,19 +2615,19 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-8 Эпизод",
-          Date: "",
+          Date: "19.07.2023",
           Donut: "donut-1",
           Link: ["vk", "456240014?t=4h13m43s"],
           Player: ["vk", "456240014", "caf4f5b5551a67a6", "4h13m43s"],
         },
         {
           Name: "8-13 Эпизод",
-          Date: "",
+          Date: "29.07.2023",
           Link: ["boosty", "godenname/posts/7e08ec79-7b58-4b97-b5ee-55b36b60970a?t=835&tmid=e1106a7c-2f18-45e9-b5c5-e35a419b1d59"],
         },
         {
           Name: "Земля против Воздуха",
-          Date: "",
+          Date: "29.07.2023",
           Link: ["boosty", "godenname/posts/7e08ec79-7b58-4b97-b5ee-55b36b60970a?t=18050&tmid=e1106a7c-2f18-45e9-b5c5-e35a419b1d59"],
         },
         {
@@ -2685,7 +2637,7 @@ const seriesAnimePopups = {
         },
         {
           Name: "20-25 Эпизод",
-          Date: "",
+          Date: "04.09.2023",
           Donut: "donut-1",
           Link: ["vk", "456240078?t=2h29m53s"],
           Player: ["vk", "456240078", "fcce65d26b391c98", "2h29m53s"],
@@ -2699,13 +2651,13 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-4 Эпизод",
-          Date: "",
+          Date: "28.10.2021",
           Link: ["vk", "456240636"],
           Player: ["vk", "456240636", "27593e6b63ccee6b", "0h0m0s"],
         },
         {
           Name: "5-6 Эпизод",
-          Date: "",
+          Date: "04.11.2021",
           Link: ["vk", "456240638"],
           Player: ["vk", "456240638", "b7e9c5c79c5a626a", "0h0m0s"],
         },
@@ -2718,26 +2670,26 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-4 Эпизод",
-          Date: "",
+          Date: "21.11.2021",
           Link: ["boosty", "hiddenarchive/posts/27d440e0-c52e-4061-abfb-f9e5bce940e6"],
         },
         {
           Name: "5-8 Эпизод",
-          Date: "",
+          Date: "04.12.2021",
           Link: ["vk", "456240646"],
           Player: ["vk", "456240646", "d4db6625109c602b", "0h0m0s"],
         },
         {
           Name: "9-13 Эпизод",
-          Date: "",
+          Date: "13.12.2021",
           Link: ["vk", "456240648"],
           Player: ["vk", "456240648", "426933988221d0be", "0h0m0s"],
         },
         {
           Name: "13 Эпизод",
-          Date: "",
-          Link: ["vk", "456240649"],
-          Player: ["vk", "456240649", "c278d8df47e315b3", "0h0m0s"],
+          Date: "05.02.2022",
+          Link: ["vk", "456240649?t=9m40s"],
+          Player: ["vk", "456240649", "c278d8df47e315b3", "0h9m40s"],
         },
       ],
     },
@@ -2748,25 +2700,25 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-2 Эпизод",
-          Date: "",
+          Date: "21.10.2021",
           Link: ["vk", "456240365"],
           Player: ["vk", "456240365", "b3b28520687c799a", "0h0m0s"],
         },
         {
           Name: "3-4 Эпизод",
-          Date: "",
+          Date: "28.10.2021",
           Link: ["vk", "456240366"],
           Player: ["vk", "456240366", "73dceaa35cce8eba", "0h0m0s"],
         },
         {
           Name: "5-6 Эпизод",
-          Date: "",
+          Date: "06.11.2021",
           Link: ["vk", "456240381"],
           Player: ["vk", "456240381", "1e2124184f3d6f24", "0h0m0s"],
         },
         {
           Name: "7-8 Эпизод",
-          Date: "",
+          Date: "21.11.2021",
           Link: ["vk", "456240368"],
           Player: ["vk", "456240368", "29ebb29e6329ef83", "0h0m0s"],
         },
@@ -2779,33 +2731,33 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-5 Эпизод",
-          Date: "",
+          Date: "06.11.2025",
           Donut: "donut-2",
           Link: ["vk", "456241697?t=4h7m51s"],
           Player: ["vk", "456241697", "5ac961cf4bf6ffb7", "4h7m51s"],
         },
         {
           Name: "6-9 Эпизод",
-          Date: "",
+          Date: "13.11.2025",
           Donut: "donut-2",
           Link: ["vk", "456241701?t=2h8m54s"],
           Player: ["vk", "456241701", "a3aa4e22bfaf3587", "2h8m54s"],
         },
         {
           Name: "10-13 Эпизод",
-          Date: "",
+          Date: "10.12.2025",
           Link: ["boosty", "hiddenarchive/posts/43637479-1d09-4bd5-8810-3f77d04b23b6?t=198&tmid=cfa18071-e234-4e18-9e4c-2dea857cf809"],
         },
         {
           Name: "14-17 Эпизод",
-          Date: "",
-          Donut: "donut-2",
+          Date: "09.01.2026",
+          Donut: "donut-3",
           Link: ["vk", "456241742?t=4m40s"],
           Player: ["vk", "456241742", "cb5a69abbc496ab6", "0h4m40s"],
         },
         {
           Name: "18-20 Эпизод",
-          Date: "",
+          Date: "22.01.2026",
           Donut: "donut-3",
           Link: ["vk", "456241749?t=12m30s"],
           Player: ["vk", "456241749", "0007f85699be00f0", "0h12m30s"],
@@ -2837,7 +2789,6 @@ const seriesAnimePopups = {
         },
         {
           Name: "13-24 Эпизод",
-          Date: "05-07.08.2020",
           Lost: true,
         },
       ],
@@ -2868,19 +2819,19 @@ const seriesAnimePopups = {
       Episodes: [
         {
           Name: "1-4 Эпизод",
-          Date: "",
+          Date: "06.05.2021",
           Link: ["vk", "456240354"],
           Player: ["vk", "456240354", "8b0387665e004d4d", "0h0m0s"],
         },
         {
           Name: "5-8 Эпизод",
-          Date: "",
+          Date: "29.05.2021",
           Link: ["vk", "456240355"],
           Player: ["vk", "456240355", "94030c334ebc86fc", "0h0m0s"],
         },
         {
           Name: "9-11 Эпизод",
-          Date: "",
+          Date: "07.06.2021",
           Link: ["vk", "456240356"],
           Player: ["vk", "456240356", "ac8fa6658b4eb63b", "0h0m0s"],
         },

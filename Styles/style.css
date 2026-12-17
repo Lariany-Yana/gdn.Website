@@ -132,6 +132,9 @@
 
   --episode-color: light-dark(white, black);
 
+  --brand-color-1: #0077ff;
+  --brand-color-2: #ff6600;
+
   color-scheme: light dark;
 }
 
@@ -153,6 +156,11 @@ body {
   padding: unset;
   overflow: hidden;
   background-color: #4d4d4d;
+  transition: background-color var(--anim-duration-L) var(--anim-type-extra);
+
+  &:has(.popup[id="player-popup"]) {
+    background-color: #1d1d1d;
+  }
 }
 
 img[src=""],
@@ -175,35 +183,43 @@ a {
 }
 
 .vk {
-  background-color: #0077ff !important;
+  background-color: var(--brand-color-1) !important;
   color: white;
 }
 
 .boosty {
-  background-color: #ff6600 !important;
+  background-color: var(--brand-color-2) !important;
   color: white;
 }
 
 .note,
-.window[id="orders"] > .content::before {
+.window[id="orders"] > .content::before,
+.window[id="titles"] > .content::after {
   display: block;
-  width: fit-content;
-  max-width: 80%;
+  justify-self: center;
   padding: var(--padding-btn);
   box-sizing: border-box;
-  justify-self: center;
-  inset-inline: 0;
-  margin-inline: auto;
-
-  color: var(--text-color-main);
-  text-align: center;
 
   background-color: var(--card-color);
   border-radius: var(--radius-S);
   border: var(--border) var(--border-color) solid;
+  box-shadow: var(--shadow-header_footer);
+
+  text-align: center;
+  font-size: 16px;
+  color: var(--text-color-main);
+}
+
+.note {
+  width: fit-content;
+  max-width: 80%;
+  padding: var(--padding-btn);
+  box-sizing: border-box;
+  inset-inline: 0;
+  margin-inline: auto;
 
   & > a {
-    color: #0077ff;
+    color: var(--brand-color-1);
     opacity: 1;
     transition: opacity var(--anim-duration-S) var(--anim-type-main);
     @media (hover: hover) {
@@ -215,8 +231,23 @@ a {
 }
 
 .window[id="orders"] > .content::before {
-  display: block;
   content: attr(data-update-was);
+  position: sticky;
+  max-width: 75%;
+  top: 0;
+  z-index: 5;
+  bottom: calc(var(--footer) + var(--tabs) + var(--padding-S));
+  inset-inline: 0;
+  margin-inline: auto;
+}
+
+.window[id="titles"] > .content::after {
+  content: "До 00.00.2027 действует скидка на все уровни при подписке за год до 33%";
+  display: none !important;
+  position: fixed;
+  max-width: 75%;
+  bottom: calc(var(--footer) + var(--tabs) + var(--padding-S));
+  color: var(--donut-3);
 }
 
 /* MARK: хардкокдинг-фикс для светлой-тёмной темы
@@ -452,7 +483,8 @@ body[data-theme="dark"] {
         width: 100%;
         height: 100%;
         background-repeat: no-repeat;
-        transition: transform var(--anim-duration-S) var(--anim-type-main);
+        transition: opacity var(--anim-duration-S) var(--anim-type-main);
+        opacity: 0.5;
       }
 
       &.streaming {
@@ -462,7 +494,7 @@ body[data-theme="dark"] {
         }
         @media (hover: hover) {
           &:hover::after {
-            transform: rotate(360deg);
+            opacity: 1;
           }
         }
         &.online::after {
@@ -476,7 +508,7 @@ body[data-theme="dark"] {
         }
         @media (hover: hover) {
           &:hover::after {
-            transform: rotate(-360deg);
+            opacity: 1;
           }
         }
       }
@@ -1283,6 +1315,14 @@ body[data-theme="dark"] {
 
               -webkit-text-stroke: 3px rgba(0, 0, 0, 0.5);
               paint-order: stroke fill;
+
+              &:empty {
+                height: 0;
+                padding: 0;
+                padding-top: var(--padding-S);
+                cursor: unset;
+                pointer-events: none;
+              }
             }
             summary::-webkit-details-marker {
               display: none;
@@ -1339,8 +1379,9 @@ body[data-theme="dark"] {
 
               &.lost {
                 .group:first-child .name::after {
-                  content: "\20Утеряно";
+                  content: "Утеряно";
                   color: red;
+                  margin-left: var(--padding-S);
                 }
                 .group:last-child {
                   display: none;
@@ -1370,9 +1411,6 @@ body[data-theme="dark"] {
                   .date {
                     font-size: 14px;
                     opacity: 0.75;
-                    &::before {
-                      content: "Стрим был\20";
-                    }
                     &:empty {
                       display: none;
                     }
@@ -2174,14 +2212,26 @@ body[data-theme="dark"] {
     all: unset;
     font-size: 18px;
     font-weight: bold;
-    color: var(--text-color-main);
+    color: var(--status-color);
   }
   p {
     all: unset;
     font-size: 16px;
     color: var(--text-color-main);
+    &:has(a) {
+      line-height: 1.5;
+    }
     a {
-      text-decoration: underline;
+      background-color: var(--card-color);
+      border-radius: 5px;
+      padding: 0 5px;
+
+      &[href*="vk.ru"] {
+        color: var(--brand-color-1);
+      }
+      &[href*="yoomoney.ru"] {
+        color: #8b3ffd;
+      }
     }
   }
 }
@@ -2310,10 +2360,10 @@ body[data-theme="dark"] {
 
 @keyframes online {
   from {
-    transform: rotate(3deg);
+    opacity: 0.5;
   }
   to {
-    transform: rotate(-3deg);
+    opacity: 0.75;
   }
 }
 

@@ -66,7 +66,7 @@ const scheduleDatabase = [
   },
   // Среда
   {
-    Status: "Стрим возможен",
+    Status: "Стрим не состоялся как обычно (просто так)",
     Current: true,
     Date: "16.12.26",
   },
