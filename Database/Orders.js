@@ -848,6 +848,52 @@ const ordersDatabase = [
   //#endregion
   //#region ~В уточнении~
   {
+    ID: "order_The-Legend-of-Zelda-TOTK",
+    NameRU: "The Legend of Zelda: Tears of the Kingdom",
+    Status: "Игра × Наиграно: 2 Часа",
+    Type: "order-determinate",
+    Slots: [
+      {
+        Name: "Без имени",
+        Slot: "1",
+        Date: "Без даты",
+        Listed: false,
+      },
+    ],
+  },
+  {
+    NameRU: "Сопрано",
+    NameEN: "The Sopranos",
+    Status: "Сериал ⨯ Просмотрено: 3 Сезон 1-13/13 Эпизод",
+    Type: "order-determinate",
+    Slots: [
+      {
+        Name: "Сатурдей",
+        Slot: "1.5", // 3 Сезон 1-3 Эпизод
+        Date: "21.04.26",
+        Listed: true,
+      },
+      {
+        Name: "Сатурдей",
+        Slot: "1", // 3 Сезон 4-5 Эпизод
+        Date: "12.05.26",
+        Listed: true,
+      },
+      {
+        Name: "Сатурдей",
+        Slot: "1", // 3 Сезон 6-7 Эпизод
+        Date: "07.06.26",
+        Listed: true,
+      },
+      {
+        Name: "Сатурдей",
+        Slot: "3", // 3 Сезон 8-13 Эпизод
+        Date: "Без даты",
+        Listed: false,
+      },
+    ],
+  },
+  {
     ID: "order_Rogue-Trader",
     NameRU: "Warhammer 40 000: Rogue Trader",
     Status: "Игра × Наиграно: 22 Часа",
@@ -1240,39 +1286,6 @@ const ordersDatabase = [
         Name: "₁₁Naтрий",
         Slot: "0.25", // 3 Сезон 15 Эпизод
         Date: "07.06.26",
-      },
-    ],
-  },
-  {
-    ID: "order_Sopranos",
-    NameRU: "Сопрано",
-    NameEN: "The Sopranos",
-    Status: "Сериал ⨯ Просмотрено: 3 Сезон 1-11/13 Эпизод",
-    Type: "order-incomplete",
-    Slots: [
-      {
-        Name: "Сатурдей",
-        Slot: "1.5", // 3 Сезон 1-3 Эпизод
-        Date: "21.04.26",
-        Listed: true,
-      },
-      {
-        Name: "Сатурдей",
-        Slot: "1", // 3 Сезон 4-5 Эпизод
-        Date: "12.05.26",
-        Listed: true,
-      },
-      {
-        Name: "Сатурдей",
-        Slot: "1", // 3 Сезон 6-7 Эпизод
-        Date: "07.06.26",
-        Listed: true,
-      },
-      {
-        Name: "Сатурдей",
-        Slot: "2", // 3 Сезон 8-11 Эпизод
-        Date: "Без даты",
-        Listed: true,
       },
     ],
   },
@@ -2118,7 +2131,7 @@ const ordersDatabase = [
         Slot: "1", // 1-3 Эпизод
         Date: "24.08.24",
         Listed: true,
-      }, 
+      },
     ],
   },
   {

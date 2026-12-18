@@ -87,7 +87,15 @@ const scheduleDatabase = [
   },
   // Пятница
   {
-    Status: "Стрим возможен",
+    NameRU: "Сопрано",
+    NameEN: "The Sopranos",
+    Status: "Сериал × 3 Сезон 12-13 Эпизод",
+    Current: true,
+    Date: "18.12.26",
+  },
+  {
+    NameRU: "The Legend of Zelda: Tears of the Kingdom",
+    Status: "Игра",
     Current: true,
     Date: "18.12.26",
   },

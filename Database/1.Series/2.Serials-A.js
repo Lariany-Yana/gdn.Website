@@ -689,7 +689,7 @@ const seriesSerials = [
     NameRU: "Сопрано",
     NameEN: "The Sopranos",
     Subtitles: false,
-    Status: "2 Сезона, 3 Сезон 1-11/13 Эпизод",
+    Status: "3 Сезона",
     Donut: "donut-2",
     Image: "tild3035-6630-4966-a331-616335636465/photo.webp",
     Type: "series-Serial",
