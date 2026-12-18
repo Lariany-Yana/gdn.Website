@@ -1359,6 +1359,13 @@ const seriesSerialsPopups = {
           Link: ["vk", "456241949?t=13m32s"],
           Player: ["vk", "456241949", "809fff84a6b6b64f", "0h13m32s"],
         },
+        {
+          Name: "13-14 Эпизод",
+          Date: "17.12.2026",
+          Donut: "donut-3",
+          Link: ["vk", "456241955?t=14m30s"],
+          Player: ["vk", "456241955", "29650ee7ada6a64c", "0h14m30s"],
+        },
       ],
     },
   ],
@@ -2484,7 +2491,7 @@ const seriesSerialsPopups = {
           Link: ["vk", "456241943?t=12m33s"],
           Player: ["vk", "456241943", "4d037ad3de5bc38b", "0h12m33s"],
         },
-        { 
+        {
           Name: "3-4 Эпизод",
           Date: "03.12.2026",
           Donut: "donut-3",
@@ -5182,6 +5189,13 @@ const seriesSerialsPopups = {
           Donut: "donut-3",
           Link: ["vk", "456241845?t=17m52s"],
           Player: ["vk", "456241845", "c035077d6a1dd7cf", "0h17m52s"],
+        },
+        {
+          Name: "8-9 Эпизод",
+          Date: "17.12.2026",
+          Donut: "donut-3",
+          Link: ["vk", "456241955?t=2h21m54s"],
+          Player: ["vk", "456241955", "29650ee7ada6a64c", "2h21m54s"],
         },
       ],
     },

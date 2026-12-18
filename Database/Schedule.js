@@ -72,7 +72,16 @@ const scheduleDatabase = [
   },
   // Четверг
   {
-    Status: "Стрим возможен",
+    NameRU: "Готэм",
+    NameEN: "Gotham",
+    Status: "Сериал × 2 Сезон 13-14 Эпизод",
+    Current: true,
+    Date: "17.12.26",
+  },
+  {
+    NameRU: "Сопрано",
+    NameEN: "The Sopranos",
+    Status: "Сериал × 3 Сезон 10-11 Эпизод",
     Current: true,
     Date: "17.12.26",
   },

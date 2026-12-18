@@ -163,7 +163,7 @@ const seriesSerials = [
     NameRU: "Готэм",
     NameEN: "Gotham",
     Subtitles: true,
-    Status: "1 Сезон, 2 Сезон 1-12/22 Эпизод",
+    Status: "1 Сезон, 2 Сезон 1-14/22 Эпизод",
     Donut: "donut-3",
     Image: "tild6464-3561-4335-b136-363136313938/img.webp",
     Type: "series-Serial",
@@ -230,7 +230,7 @@ const seriesSerials = [
     Image: "tild3365-6233-4163-a163-613762326165/_.webp",
     Type: "series-Serial",
   },
-  { 
+  {
     ID: "Series-Serials_Upload",
     NameRU: "Загрузка",
     NameEN: "Upload",
@@ -689,7 +689,7 @@ const seriesSerials = [
     NameRU: "Сопрано",
     NameEN: "The Sopranos",
     Subtitles: false,
-    Status: "2 Сезона, 3 Сезон 1-9/13 Эпизод",
+    Status: "2 Сезона, 3 Сезон 1-11/13 Эпизод",
     Donut: "donut-2",
     Image: "tild3035-6630-4966-a331-616335636465/photo.webp",
     Type: "series-Serial",

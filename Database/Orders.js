@@ -959,7 +959,7 @@ const ordersDatabase = [
     ID: "order_Gotham-2",
     NameRU: "Готэм",
     NameEN: "Gotham",
-    Status: "Сериал × Просмотрено: 2 Сезон 1-12/22 Эпизод",
+    Status: "Сериал × Просмотрено: 2 Сезон 1-14/22 Эпизод",
     Type: "order-determinate",
     Slots: [
       {
@@ -970,7 +970,7 @@ const ordersDatabase = [
       },
       {
         Name: "Без имени",
-        Slot: "5", // 2 Сезон 3-12 Эпизод
+        Slot: "6", // 2 Сезон 3-12 Эпизод
         Date: "Без даты",
         Listed: false,
       },
@@ -1247,7 +1247,7 @@ const ordersDatabase = [
     ID: "order_Sopranos",
     NameRU: "Сопрано",
     NameEN: "The Sopranos",
-    Status: "Сериал ⨯ Просмотрено: 3 Сезон 1-9/13 Эпизод",
+    Status: "Сериал ⨯ Просмотрено: 3 Сезон 1-11/13 Эпизод",
     Type: "order-incomplete",
     Slots: [
       {
@@ -1270,7 +1270,7 @@ const ordersDatabase = [
       },
       {
         Name: "Сатурдей",
-        Slot: "1", // 3 Сезон 8-9 Эпизод
+        Slot: "2", // 3 Сезон 8-11 Эпизод
         Date: "Без даты",
         Listed: true,
       },
