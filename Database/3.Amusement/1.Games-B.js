@@ -2829,6 +2829,27 @@ const amusementGamesPopups = {
       ],
     },
   ],
+  "Amusement-Games_The-Legend-of-Zelda-TOTK": [
+    {
+      Title: "",
+      Episodes: [
+        {
+          Name: "1 Эпизод",
+          Date: "18.12.2026",
+          Donut: "donut-3",
+          Link: ["vk", "456241956?t=12m6s"],
+          Player: ["vk", "456241956", "ffdc5bc45b4a5031", "2h39m45s"],
+        },
+        {
+          Name: "2 Эпизод",
+          Date: "20.12.2026",
+          Donut: "donut-3",
+          Link: ["vk", "456241957?t=13m15s"],
+          Player: ["vk", "456241957", "2a0a1210477030ea", "0h13m15s"],
+        },
+      ],
+    },
+  ],
   "Amusement-Games_The-Life-and-Suffering-of-Sir-Brante": [
     {
       Title: "",
@@ -3029,7 +3050,7 @@ const amusementGamesPopups = {
         },
         {
           Name: "6 Эпизод",
-          Date: "24.09.2026", 
+          Date: "24.09.2026",
           Donut: "donut-3",
           Link: ["vk", "456241909?t=2h13m12s"],
           Player: ["vk", "456241909", "28f0e47ffe3e61a9", "2h13m12s"],

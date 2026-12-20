@@ -56,60 +56,43 @@ const scheduleDatabase = [
   {
     Status: "Стрим невозможен",
     Current: true,
-    Date: "14.12.26",
+    Date: "21.12.26",
   },
   // Вторник
   {
-    Status: "Стрим не состоялся без уважительной причины",
+    Status: "Стрим возможен",
     Current: true,
-    Date: "15.12.26",
+    Date: "22.12.26",
   },
   // Среда
   {
-    Status: "Стрим не состоялся как обычно (просто так)",
+    Status: "Стрим возможен",
     Current: true,
-    Date: "16.12.26",
+    Date: "23.12.26",
   },
   // Четверг
   {
-    NameRU: "Готэм",
-    NameEN: "Gotham",
-    Status: "Сериал × 2 Сезон 13-14 Эпизод",
+    Status: "Стрим возможен",
     Current: true,
-    Date: "17.12.26",
-  },
-  {
-    NameRU: "Сопрано",
-    NameEN: "The Sopranos",
-    Status: "Сериал × 3 Сезон 10-11 Эпизод",
-    Current: true,
-    Date: "17.12.26",
+    Date: "24.12.26",
   },
   // Пятница
   {
-    NameRU: "Сопрано",
-    NameEN: "The Sopranos",
-    Status: "Сериал × 3 Сезон 12-13 Эпизод",
+    Status: "Стрим возможен",
     Current: true,
-    Date: "18.12.26",
-  },
-  {
-    NameRU: "The Legend of Zelda: Tears of the Kingdom",
-    Status: "Игра",
-    Current: true,
-    Date: "18.12.26",
+    Date: "25.12.26",
   },
   // Суббота
   {
     Status: "Стрим невозможен",
     Current: true,
-    Date: "19.12.26",
+    Date: "26.12.26",
   },
   // Воскресенье
   {
     Status: "Стрим возможен",
     Current: true,
-    Date: "20.12.26",
+    Date: "27.12.26",
   },
 
   //#region Старое: Январь 26
@@ -3683,7 +3666,7 @@ const scheduleDatabase = [
     NameEN: "Pantheon",
     Status: "Мультсериал × 2 Сезон 1-3 Эпизод",
     Current: false,
-    Date: "04.12.26", 
+    Date: "04.12.26",
   },
   // Суббота
   {
@@ -3794,6 +3777,73 @@ const scheduleDatabase = [
     Status: "Мультсериал × 2 Сезон 3-8 Эпизод",
     Current: false,
     Date: "13.12.26",
+  },
+  // Понедельник
+  {
+    Status: "Стрим невозможен",
+    Current: false,
+    Date: "14.12.26",
+  },
+  // Вторник
+  {
+    Status: "Стрим не состоялся без уважительной причины",
+    Current: false,
+    Date: "15.12.26",
+  },
+  // Среда
+  {
+    Status: "Стрим не состоялся как обычно (просто так)",
+    Current: false,
+    Date: "16.12.26",
+  },
+  // Четверг
+  {
+    NameRU: "Готэм",
+    NameEN: "Gotham",
+    Status: "Сериал × 2 Сезон 13-14 Эпизод",
+    Current: false,
+    Date: "17.12.26",
+  },
+  {
+    NameRU: "Сопрано",
+    NameEN: "The Sopranos",
+    Status: "Сериал × 3 Сезон 10-11 Эпизод",
+    Current: false,
+    Date: "17.12.26",
+  },
+  // Пятница
+  {
+    NameRU: "Сопрано",
+    NameEN: "The Sopranos",
+    Status: "Сериал × 3 Сезон 12-13 Эпизод",
+    Current: false,
+    Date: "18.12.26",
+  },
+  {
+    NameRU: "The Legend of Zelda: Tears of the Kingdom",
+    Status: "Игра",
+    Current: false,
+    Date: "18.12.26",
+  },
+  // Суббота
+  {
+    Status: "Стрим невозможен",
+    Current: false,
+    Date: "19.12.26",
+  },
+  // Воскресенье
+  {
+    NameRU: "The Legend of Zelda: Tears of the Kingdom",
+    Status: "Игра",
+    Current: false,
+    Date: "20.12.26",
+  },
+  {
+    NameRU: "Координаты «Скайфолл»",
+    NameEN: "Skyfall",
+    Status: "Фильм",
+    Current: false,
+    Date: "20.12.26",
   },
   //#endregion
 ];

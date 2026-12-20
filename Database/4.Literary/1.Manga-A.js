@@ -239,7 +239,7 @@ const literatureManga = [
     NameRU: "Отец",
     NameEN: "Oyaji",
     Status: "До финала",
-    Donut: "donut-3", 
+    Donut: "donut-3",
     Image: "tild3436-3466-4865-a134-376637666165/img.webp",
     Type: "literature-Manga",
   },

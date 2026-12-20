@@ -19,6 +19,20 @@ const ordersDatabase = [
 
   //#region ~В процессе~
   {
+    ID: "order_The-Legend-of-Zelda-TOTK",
+    NameRU: "The Legend of Zelda: Tears of the Kingdom",
+    Status: "Игра × Наиграно: 4 Часа",
+    Type: "order-during",
+    Slots: [
+      {
+        Name: "Без имени",
+        Slot: "2",
+        Date: "Без даты",
+        Listed: false,
+      },
+    ],
+  },
+  {
     ID: "order_Misfits-4",
     NameRU: "Отбросы",
     NameEN: "Misfits",
@@ -266,21 +280,6 @@ const ordersDatabase = [
         Name: "Madaofist",
         Slot: "1.75",
         Date: "27.07.25",
-      },
-    ],
-  },
-  {
-    ID: "order_Skyfall",
-    NameRU: "Координаты «Скайфолл»",
-    NameEN: "Skyfall",
-    Status: "Фильм",
-    Style: "user_Katya",
-    Type: "order-waiting",
-    Slots: [
-      {
-        Name: "ТВОЮ МАТЬ",
-        Slot: "1",
-        Date: "05.11.25",
       },
     ],
   },
@@ -847,20 +846,6 @@ const ordersDatabase = [
   },
   //#endregion
   //#region ~В уточнении~
-  {
-    ID: "order_The-Legend-of-Zelda-TOTK",
-    NameRU: "The Legend of Zelda: Tears of the Kingdom",
-    Status: "Игра × Наиграно: 2 Часа",
-    Type: "order-determinate",
-    Slots: [
-      {
-        Name: "Без имени",
-        Slot: "1",
-        Date: "Без даты",
-        Listed: false,
-      },
-    ],
-  },
   {
     NameRU: "Сопрано",
     NameEN: "The Sopranos",
@@ -1760,6 +1745,20 @@ const ordersDatabase = [
   },
   //#endregion
   //#region ~Просмотренное~
+  {
+    NameRU: "Координаты «Скайфолл»",
+    NameEN: "Skyfall",
+    Status: "Фильм",
+    Type: "order-finished",
+    Slots: [
+      {
+        Name: "ТВОЮ МАТЬ",
+        Slot: "1",
+        Date: "05.11.25",
+        Listed: true,
+      },
+    ],
+  },
   {
     NameRU: "Квант милосердия",
     NameEN: "Quantum of Solace",
