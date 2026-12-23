@@ -2119,7 +2119,7 @@ const fullmeterMovie = [
     Player: ["vk", "456241745", "f16b7e7a9292ca37", "2h23m18s"],
     Image: "tild6232-6237-4061-a563-323339373630/__.webp",
     Type: "fullmeter-Movie",
-  }, 
+  },
   {
     ID: "Fullmeter-Movie_Maltese-Falcon",
     NameRU: "Мальтийский сокол",
@@ -2395,6 +2395,18 @@ const fullmeterMovie = [
     Link: ["vk", "456241432?t=8h1m9s"],
     Player: ["vk", "456241432", "461fa13f62c6275e", "8h1m9s"],
     Image: "tild3632-3631-4362-b836-386632623334/_.webp",
+    Type: "fullmeter-Movie",
+  },
+  {
+    ID: "Fullmeter-Movie_Per-qualche-dollaro-in-piu",
+    NameRU: "На несколько долларов больше",
+    NameEN: "Per qualche dollaro in più",
+    Subtitles: true,
+    Date: "23.12.2026",
+    Donut: "donut-3",
+    Link: ["vk", "456241959?t=11m50s"],
+    Player: ["vk", "456241959", "4ffd8938ebc4806c", "0h11m50s"],
+    Image: ["tila3365-3863-4563-b066-363662316432/Max.webp", "tila3162-6638-4533-b564-393565643038/Min.webp"],
     Type: "fullmeter-Movie",
   },
   {

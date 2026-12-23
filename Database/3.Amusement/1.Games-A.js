@@ -722,6 +722,14 @@ const amusementGames = [
     Type: "amusement-Game",
   },
   {
+    ID: "Amusement-Games_The-Wolf-Among-Us",
+    NameRU: "The Wolf Among Us",
+    Status: "До финала",
+    Lost: true,
+    Image: ["tila3530-3935-4232-b132-373336313234/Max.webp", "tila3431-6131-4462-a632-613437343639/Min.webp"],
+    Type: "amusement-Game",
+  },
+  {
     ID: "Amusement-Games_This-Is-the-Police",
     NameRU: "This Is the Police",
     Status: "До финала",

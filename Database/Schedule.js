@@ -66,7 +66,16 @@ const scheduleDatabase = [
   },
   // Среда
   {
-    Status: "Стрим возможен",
+    NameRU: "Магическая битва: Смертельная миграция",
+    NameEN: "Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen",
+    Status: "Аниме × 3 Сезон 1-4 Эпизод",
+    Current: true,
+    Date: "23.12.26",
+  },
+  {
+    NameRU: "На несколько долларов больше",
+    NameEN: "Per qualche dollaro in più",
+    Status: "Фильм",
     Current: true,
     Date: "23.12.26",
   },

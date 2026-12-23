@@ -1777,7 +1777,7 @@ body[data-theme="dark"] {
         display: none !important;
       }
     }
-    &:is([id$="Amusement-Games_Mass-Effect-1"], [id$="Amusement-Games_Mass-Effect-2"], [id$="Amusement-Games_Nier-Automata"], [id$="Amusement-Games_NieR-Replicant"], [id$="Amusement-Games_Sekiro-Shadows-Die-Twice"]) .info::after {
+    &:is([id$="Amusement-Games_Mass-Effect-1"], [id$="Amusement-Games_Mass-Effect-2"], [id$="Amusement-Games_Nier-Automata"], [id$="Amusement-Games_NieR-Replicant"], [id$="Amusement-Games_Sekiro-Shadows-Die-Twice"], [id$="Amusement-Games_The-Wolf-Among-Us"]) .info::after {
       content: "Не было архивировано" !important;
     }
     &:is([id$="Anime_Mobile-Suit-Gundam"], [id$="Anime_Gundam-UNIVERSAL-CENTURY"], [id$="Anime_Gundam-COSMIC-ERA"], [id$="Anime_Gundam-ANNO-DOMINI"], [id$="Anime_Gundam-FUTURE-CENTURY"], [id$="Anime_Gundam-AFTER-COLONY"], [id$="Anime_Gundam-AD-STELLA"], [id$="Anime_Gundam-POST-DISASTER"]) .info .group .watch::after {

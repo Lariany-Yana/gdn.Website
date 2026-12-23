@@ -5262,6 +5262,18 @@ const seriesAnimePopups = {
         },
       ],
     },
+    {
+      Title: "Смертельная миграция",
+      Episodes: [
+        {
+          Name: "1-4 Эпизод",
+          Date: "23.12.2026",
+          Donut: "donut-3",
+          Link: ["vk", "456241958?t=17m33s"],
+          Player: ["vk", "456241958", "8d5bc138df00880f", "0h17m33s"],
+        },
+      ],
+    },
   ],
   "Series-Anime_Maria-Holic": [
     {

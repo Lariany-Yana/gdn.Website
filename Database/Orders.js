@@ -19,6 +19,31 @@ const ordersDatabase = [
 
   //#region ~В процессе~
   {
+    ID: "order_Jujutsu-Kaisen-3",
+    NameRU: "Магическая битва: Смертельная миграция",
+    NameEN: "Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen",
+    Status: "Аниме × В заказе: 3 Сезон 5-12/12 Эпизод",
+    Type: "order-during",
+    Slots: [
+      {
+        Name: "ТВОЮ МАТЬ",
+        Slot: "1", // 3 Сезон 1-4 Эпизод
+        Date: "02.12.25",
+        Listed: true,
+      },
+      {
+        Name: "ТВОЮ МАТЬ",
+        Slot: "1", // 3 Сезон 5-8 Эпизод
+        Date: "02.12.25",
+      },
+      {
+        Name: "Сулейка",
+        Slot: "1", // 3 Сезон 9-12 Эпизод
+        Date: "28.05.26",
+      },
+    ],
+  },
+  {
     ID: "order_Gotham-2",
     NameRU: "Готэм",
     NameEN: "Gotham",
@@ -475,25 +500,6 @@ const ordersDatabase = [
         Name: "Кирвин",
         Slot: "1",
         Date: "02.12.25",
-      },
-    ],
-  },
-  {
-    ID: "order_007",
-    NameRU: "Магическая битва: Смертельная миграция",
-    NameEN: "Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen",
-    Status: "Аниме × В заказе: 3 Сезон 1-12/12 Эпизод",
-    Type: "order-waiting",
-    Slots: [
-      {
-        Name: "ТВОЮ МАТЬ",
-        Slot: "2", // 3 Сезон 1-8 Эпизод
-        Date: "02.12.25",
-      },
-      {
-        Name: "Сулейка",
-        Slot: "1", // 3 Сезон 9-12 Эпизод
-        Date: "28.05.26",
       },
     ],
   },
@@ -1074,34 +1080,15 @@ const ordersDatabase = [
   //#endregion
   //#region ~В уточнении~
   {
-    NameRU: "Сопрано",
-    NameEN: "The Sopranos",
-    Status: "Сериал ⨯ Просмотрено: 3 Сезон 1-13/13 Эпизод",
-    Style: "need-pay",
+    NameRU: "На несколько долларов больше",
+    NameEN: "Per qualche dollaro in più",
+    Status: "Фильм",
     Type: "order-determinate",
     Slots: [
       {
-        Name: "Saturday",
-        Slot: "1.5", // 3 Сезон 1-3 Эпизод
-        Date: "21.04.26",
-        Listed: true,
-      },
-      {
-        Name: "Saturday",
-        Slot: "1", // 3 Сезон 4-5 Эпизод
-        Date: "12.05.26",
-        Listed: true,
-      },
-      {
-        Name: "Saturday",
-        Slot: "1", // 3 Сезон 6-7 Эпизод
-        Date: "07.06.26",
-        Listed: true,
-      },
-      {
-        Name: "Saturday",
-        Slot: "3", // 3 Сезон 8-13 Эпизод
-        Date: "Не оплачено",
+        Name: "Без имени",
+        Slot: "1",
+        Date: "Без даты",
         Listed: false,
       },
     ],
@@ -2758,6 +2745,44 @@ const ordersDatabase = [
     ],
   },
   //#region Сопрано
+  {
+    NameRU: "Сопрано",
+    NameEN: "The Sopranos",
+    Status: "Сериал ⨯ Просмотрено: 3 Сезон 1-13/13 Эпизод",
+    Type: "order-finished",
+    Slots: [
+      {
+        Name: "Saturday",
+        Slot: "1.5", // 3 Сезон 1-3 Эпизод
+        Date: "21.04.26",
+        Listed: true,
+      },
+      {
+        Name: "Saturday",
+        Slot: "1", // 3 Сезон 4-5 Эпизод
+        Date: "12.05.26",
+        Listed: true,
+      },
+      {
+        Name: "Saturday",
+        Slot: "1", // 3 Сезон 6-7 Эпизод
+        Date: "07.06.26",
+        Listed: true,
+      },
+      {
+        Name: "Saturday",
+        Slot: "2", // 3 Сезон 8-11 Эпизод
+        Date: "17.12.26",
+        Listed: true,
+      },
+      {
+        Name: "Saturday",
+        Slot: "1", // 3 Сезон 12-13 Эпизод
+        Date: "Без даты",
+        Listed: true,
+      },
+    ],
+  },
   {
     NameRU: "Сопрано",
     NameEN: "The Sopranos",
