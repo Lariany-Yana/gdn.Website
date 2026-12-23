@@ -1,4 +1,4 @@
-const UpdateWas = "Добавление новых слотов было: 22.10.26. Вы знаете, кто виноват.";
+const UpdateWas = "Добавление новых слотов было: 23.12.26";
 const ordersDatabase = [
   /* ШАБЛОН
   {
@@ -19,16 +19,70 @@ const ordersDatabase = [
 
   //#region ~В процессе~
   {
-    ID: "order_The-Legend-of-Zelda-TOTK",
-    NameRU: "The Legend of Zelda: Tears of the Kingdom",
-    Status: "Игра × Наиграно: 4 Часа",
+    ID: "order_Gotham-2",
+    NameRU: "Готэм",
+    NameEN: "Gotham",
+    Status: "Сериал × В заказе: 2 Сезон 15-18/22 Эпизод",
     Type: "order-during",
     Slots: [
       {
-        Name: "Без имени",
+        Name: "ТВОЮ МАТЬ",
+        Slot: "1", // 2 Сезон 1-2 Эпизод
+        Date: "18.10.26",
+        Listed: true,
+      },
+      {
+        Name: "fudjikayashi",
+        Slot: "2", // 2 Сезон 3-6 Эпизод
+        Date: "29.10.26",
+        Listed: true,
+      },
+      {
+        Name: "ТВОЮ МАТЬ",
+        Slot: "1", // 2 Сезон 7-8 Эпизод
+        Date: "15.11.26",
+        Listed: true,
+      },
+      {
+        Name: "ТВОЮ МАТЬ",
+        Slot: "2", // 2 Сезон 9-12 Эпизод
+        Date: "01.12.26",
+        Listed: true,
+      },
+      {
+        Name: "ТВОЮ МАТЬ",
+        Slot: "1", // 2 Сезон 9-14 Эпизод
+        Date: "03.12.26",
+        Listed: true,
+      },
+      {
+        Name: "ТВОЮ МАТЬ",
+        Slot: "1", // 2 Сезон 15-16 Эпизод
+        Date: "08.12.26",
+      },
+      {
+        Name: "ТВОЮ МАТЬ",
+        Slot: "1", // 2 Сезон 17-18 Эпизод
+        Date: "17.12.26",
+      },
+    ],
+  },
+  {
+    ID: "order_The-Legend-of-Zelda-TOTK",
+    NameRU: "The Legend of Zelda: Tears of the Kingdom",
+    Status: "Игра × В заказе: 2 Часа × Наиграно: 4 Часа",
+    Type: "order-during",
+    Slots: [
+      {
+        Name: "qwarde",
         Slot: "2",
-        Date: "Без даты",
-        Listed: false,
+        Date: "18.12.26",
+        Listed: true,
+      },
+      {
+        Name: "qwarde",
+        Slot: "1",
+        Date: "20.12.26",
       },
     ],
   },
@@ -52,6 +106,7 @@ const ordersDatabase = [
       },
     ],
   },
+  /*
   {
     ID: "order_Marvel-Avengers",
     NameRU: "Мстители Квордика",
@@ -62,7 +117,7 @@ const ordersDatabase = [
       {
         Name: "qwarde",
         Slot: "1",
-        Date: "28.09.25",
+        Date: "24.09.25",
         Listed: true,
       },
       {
@@ -73,12 +128,12 @@ const ordersDatabase = [
       },
       {
         Name: "qwarde",
-        Slot: "0.75",
-        Date: "Без даты",
-        Listed: false,
+        Slot: "1",
+        Date: "08.11.26",
+        Listed: true,
       },
     ],
-  },
+  },*/
   {
     ID: "order_Black-Clover-2",
     NameRU: "Чёрный клевер",
@@ -102,6 +157,103 @@ const ordersDatabase = [
         Name: "Статист",
         Slot: "1",
         Date: "05.07.24",
+      },
+    ],
+  },
+  {
+    ID: "order_Rogue-Trader",
+    NameRU: "Warhammer 40 000: Rogue Trader",
+    Status: "Игра × В заказе: 6 Часов × Наиграно: 22 Часа",
+    Type: "order-during",
+    Slots: [
+      /*
+      {
+        Name: "Ekemlyr",
+        Slot: "1",
+        Date: "29.03.26",
+        Listed: true,
+      },
+      {
+        Name: "Ekemlyr",
+        Slot: "1",
+        Date: "05.04.26",
+        Listed: true,
+      },
+      {
+        Name: "Ekemlyr",
+        Slot: "1",
+        Date: "21.04.26",
+        Listed: true,
+      },
+      {
+        Name: "Ekemlyr",
+        Slot: "1",
+        Date: "28.04.26",
+        Listed: true,
+      },
+      {
+        Name: "Ekemlyr",
+        Slot: "1",
+        Date: "24.07.26",
+        Listed: true,
+      },
+      {
+        Name: "Ekemlyr",
+        Slot: "1",
+        Date: "07.08.26",
+        Listed: true,
+      },
+      {
+        Name: "Ekemlyr",
+        Slot: "1",
+        Date: "19.08.26",
+        Listed: true,
+      },
+      {
+        Name: "Ekemlyr",
+        Slot: "1",
+        Date: "27.08.26",
+        Listed: true,
+      },
+      {
+        Name: "Ekemlyr",
+        Slot: "1",
+        Date: "24.09.26",
+        Listed: true,
+      },
+      {
+        Name: "Ekemlyr",
+        Slot: "1",
+        Date: "09.10.26",
+        Listed: true,
+      },
+      {
+        Name: "Ekemlyr",
+        Slot: "1",
+        Date: "10.11.26",
+        Listed: true,
+      },
+			*/
+      {
+        Name: "Ekemlyr",
+        Slot: "11",
+        Date: "29.03.26+",
+        Listed: true,
+      },
+      {
+        Name: "Ekemlyr",
+        Slot: "1",
+        Date: "10.11.26",
+      },
+      {
+        Name: "Ekemlyr",
+        Slot: "1",
+        Date: "17.11.26",
+      },
+      {
+        Name: "Ekemlyr",
+        Slot: "1",
+        Date: "08.12.26",
       },
     ],
   },
@@ -533,7 +685,7 @@ const ordersDatabase = [
     Type: "order-waiting",
     Slots: [
       {
-        Name: "Сатурдей",
+        Name: "Saturday",
         Slot: "1",
         Date: "05.04.26",
       },
@@ -844,192 +996,195 @@ const ordersDatabase = [
       },
     ],
   },
+  {
+    ID: "order_Mauseu",
+    NameRU: "Мышь",
+    NameEN: "Mauseu",
+    Status: "Сериал × В заказе: 1-3/20 Эпизод (2/12.5 Слотов)",
+    Type: "order-waiting",
+    Slots: [
+      {
+        Name: "wvfueq",
+        Slot: "1",
+        Date: "01.12.26",
+      },
+      {
+        Name: "wvfueq",
+        Slot: "1",
+        Date: "10.12.26",
+      },
+    ],
+  },
+  {
+    ID: "order_Sekiro-No-Defeat",
+    NameRU: "Секиро: Без поражения",
+    NameEN: "Sekiro: No Defeat (TV)",
+    Status: "Аниме × В заказе: 1/8 Эпизод",
+    Type: "order-waiting",
+    Slots: [
+      {
+        Name: "xinakor",
+        Slot: "2",
+        Date: "06.12.26",
+      },
+    ],
+  },
+  {
+    ID: "order_The-Odyssey",
+    NameRU: "Одиссея",
+    NameEN: "The Odyssey",
+    Status: "Фильм",
+    Type: "order-waiting",
+    Slots: [
+      {
+        Name: "plague_9bit",
+        Slot: "1.5",
+        Date: "08.12.26",
+      },
+    ],
+  },
+  {
+    ID: "order_007-2015",
+    NameRU: "СПЕКТР",
+    NameEN: "Spectre",
+    Status: "Фильм",
+    Type: "order-waiting",
+    Slots: [
+      {
+        Name: "ТВОЮ МАТЬ",
+        Slot: "1",
+        Date: "20.12.26",
+      },
+    ],
+  },
+  {
+    ID: "order_007-2020",
+    NameRU: "Не время умирать",
+    NameEN: "No Time to Die",
+    Status: "Фильм",
+    Type: "order-waiting",
+    Slots: [
+      {
+        Name: "ТВОЮ МАТЬ",
+        Slot: "1",
+        Date: "20.12.26",
+      },
+    ],
+  },
   //#endregion
   //#region ~В уточнении~
   {
     NameRU: "Сопрано",
     NameEN: "The Sopranos",
     Status: "Сериал ⨯ Просмотрено: 3 Сезон 1-13/13 Эпизод",
+    Style: "need-pay",
     Type: "order-determinate",
     Slots: [
       {
-        Name: "Сатурдей",
+        Name: "Saturday",
         Slot: "1.5", // 3 Сезон 1-3 Эпизод
         Date: "21.04.26",
         Listed: true,
       },
       {
-        Name: "Сатурдей",
+        Name: "Saturday",
         Slot: "1", // 3 Сезон 4-5 Эпизод
         Date: "12.05.26",
         Listed: true,
       },
       {
-        Name: "Сатурдей",
+        Name: "Saturday",
         Slot: "1", // 3 Сезон 6-7 Эпизод
         Date: "07.06.26",
         Listed: true,
       },
       {
-        Name: "Сатурдей",
+        Name: "Saturday",
         Slot: "3", // 3 Сезон 8-13 Эпизод
-        Date: "Без даты",
+        Date: "Не оплачено",
         Listed: false,
       },
     ],
   },
   {
-    ID: "order_Rogue-Trader",
-    NameRU: "Warhammer 40 000: Rogue Trader",
-    Status: "Игра × Наиграно: 22 Часа",
+    ID: "order_La-casa-de-papel-2",
+    NameRU: "Бумажный дом",
+    NameEN: "La casa de papel",
+    Status: "Сериал × Просмотрено: 2 Сезон 1-6/9 Эпизод",
+    Style: "need-pay",
     Type: "order-determinate",
     Slots: [
       {
-        Name: "Ekemlyr",
-        Slot: "1",
-        Date: "29.03.26",
+        Name: "lucky_god_man",
+        Slot: "0.5", // 2 Сезон 1 Эпизод
+        Date: "20.08.25",
         Listed: true,
       },
       {
-        Name: "Ekemlyr",
-        Slot: "1",
-        Date: "05.04.26",
+        Name: "lucky_god_man",
+        Slot: "0.5", // 2 Сезон 2 Эпизод
+        Date: "28.08.25",
         Listed: true,
       },
       {
-        Name: "Ekemlyr",
-        Slot: "1",
-        Date: "21.04.26",
+        Name: "lucky_god_man",
+        Slot: "1.5", // 2 Сезон 3-5 Эпизод
+        Date: "28.08.25",
         Listed: true,
       },
       {
-        Name: "Ekemlyr",
-        Slot: "1",
-        Date: "28.04.26",
-        Listed: true,
-      },
-      {
-        Name: "Ekemlyr",
-        Slot: "1",
-        Date: "24.07.26",
-        Listed: true,
-      },
-      {
-        Name: "Ekemlyr",
-        Slot: "1",
-        Date: "07.08.26",
-        Listed: true,
-      },
-      {
-        Name: "Ekemlyr",
-        Slot: "1",
-        Date: "19.08.26",
-        Listed: true,
-      },
-      {
-        Name: "Ekemlyr",
-        Slot: "1",
-        Date: "27.08.26",
-        Listed: true,
-      },
-      {
-        Name: "Ekemlyr",
-        Slot: "1",
-        Date: "24.09.26",
-        Listed: true,
-      },
-      {
-        Name: "Ekemlyr",
-        Slot: "1",
-        Date: "09.10.26",
-        Listed: true,
-      },
-      {
-        Name: "Без имени",
-        Slot: "1",
-        Date: "Без даты",
+        Name: "6 Эпизод",
+        Slot: "0.5", // 2 Сезон 6 Эпизод
+        Date: "Не оплачено",
         Listed: false,
       },
     ],
   },
   {
-    NameRU: "Игра в кальмара",
-    NameEN: "Ojingeo geim",
-    Status: "Сериал ⨯ Просмотрено: 3 Сезон 1-6/6 Эпизод",
+    ID: "order_Dexter-Resurrection-1",
+    NameRU: "Декстер: Воскрешение",
+    NameEN: "Dexter: Resurrection",
+    Status: "Сериал ⨯ Просмотрено: 1 Сезон 1-2/10 Эпизод",
+    Style: "need-pay",
     Type: "order-determinate",
     Slots: [
       {
-        Name: "Без имени",
-        Slot: "3", // 3 Сезон 1-6 Эпизод
-        Date: "Без даты",
+        Name: "1-2 Эпизод",
+        Slot: "1", // 1 Сезон 1-2 Эпизод
+        Date: "Не оплачено",
         Listed: false,
       },
     ],
   },
   {
-    NameRU: "Игра в кальмара",
-    NameEN: "Ojingeo geim",
-    Status: "Сериал ⨯ Просмотрено: 2 Сезон 1-7/7 Эпизод",
-    Type: "order-determinate",
-    Slots: [
-      {
-        Name: "plague_9bit",
-        Slot: "1", // 2 Сезон 1-2 Эпизод
-        Date: "09.01.25",
-        Listed: true,
-      },
-      {
-        Name: "Без имени",
-        Slot: "2.5", // 2 Сезон 3-4 Эпизод
-        Date: "Без даты",
-        Listed: false,
-      },
-    ],
-  },
-  {
-    ID: "order_Gotham-2",
-    NameRU: "Готэм",
-    NameEN: "Gotham",
-    Status: "Сериал × Просмотрено: 2 Сезон 1-14/22 Эпизод",
+    NameRU: "Декстер",
+    NameEN: "Dexter",
+    Status: "Сериал ⨯ Просмотрено: 8 Сезон 1-12/12 Эпизод",
+    Style: "need-pay",
     Type: "order-determinate",
     Slots: [
       {
         Name: "ТВОЮ МАТЬ",
-        Slot: "1", // 2 Сезон 1-2 Эпизод
-        Date: "18.10.26",
+        Slot: "1", // 8 Сезон 1-2 Эпизод
+        Date: "12.08.26",
         Listed: true,
       },
       {
-        Name: "Без имени",
-        Slot: "6", // 2 Сезон 3-12 Эпизод
-        Date: "Без даты",
-        Listed: false,
+        Name: "ТВОЮ МАТЬ",
+        Slot: "1", // 8 Сезон 3-4 Эпизод
+        Date: "19.08.26",
+        Listed: true,
       },
-    ],
-  },
-  {
-    NameRU: "Ван Пис",
-    NameEN: "One Piece",
-    Status: "Манга × Прочитано: 1179-1199 Главы",
-    Type: "order-determinate",
-    Slots: [
       {
-        Name: "Без имени",
-        Slot: "2",
-        Date: "Без даты",
-        Listed: false,
+        Name: "ТВОЮ МАТЬ",
+        Slot: "1", // 8 Сезон 5-6 Эпизод
+        Date: "01.09.26",
+        Listed: true,
       },
-    ],
-  },
-  {
-    NameRU: "Sheker. Последний шанс",
-    Status: "Фильм",
-    Type: "order-determinate",
-    Slots: [
       {
-        Name: "Без имени",
-        Slot: "1",
-        Date: "Без даты",
+        Name: "7-12 Эпизод",
+        Slot: "3", // 8 Сезон 7-12 Эпизод
+        Date: "Не оплачено",
         Listed: false,
       },
     ],
@@ -1083,89 +1238,6 @@ const ordersDatabase = [
         Slot: "9", // 1-12 Эпизод
         Date: "Без даты",
         Listed: true,
-      },
-    ],
-  },
-  {
-    ID: "order_La-casa-de-papel-2",
-    NameRU: "Бумажный дом",
-    NameEN: "La casa de papel",
-    Status: "Сериал × Просмотрено: 2 Сезон 1-6/9 Эпизод",
-    Style: "need-pay",
-    Type: "order-incomplete",
-    Slots: [
-      {
-        Name: "lucky_god_man",
-        Slot: "0.5", // 2 Сезон 1 Эпизод
-        Date: "20.08.25",
-        Listed: true,
-      },
-      {
-        Name: "lucky_god_man",
-        Slot: "0.5", // 2 Сезон 2 Эпизод
-        Date: "28.08.25",
-        Listed: true,
-      },
-      {
-        Name: "lucky_god_man",
-        Slot: "1.5", // 2 Сезон 3-5 Эпизод
-        Date: "28.08.25",
-        Listed: true,
-      },
-      {
-        Name: "6 Эпизод",
-        Slot: "0.5", // 2 Сезон 6 Эпизод
-        Date: "Не оплачено",
-        Listed: false,
-      },
-    ],
-  },
-  {
-    ID: "order_Dexter-Resurrection-1",
-    NameRU: "Декстер: Воскрешение",
-    NameEN: "Dexter: Resurrection",
-    Status: "Сериал ⨯ Просмотрено: 1 Сезон 1-2/10 Эпизод",
-    Style: "need-pay",
-    Type: "order-incomplete",
-    Slots: [
-      {
-        Name: "1-2 Эпизод",
-        Slot: "1", // 1 Сезон 1-2 Эпизод
-        Date: "Не оплачено",
-        Listed: false,
-      },
-    ],
-  },
-  {
-    NameRU: "Декстер",
-    NameEN: "Dexter",
-    Status: "Сериал ⨯ Просмотрено: 8 Сезон 1-12/12 Эпизод",
-    Style: "need-pay",
-    Type: "order-incomplete",
-    Slots: [
-      {
-        Name: "ТВОЮ МАТЬ",
-        Slot: "1", // 8 Сезон 1-2 Эпизод
-        Date: "12.08.26",
-        Listed: true,
-      },
-      {
-        Name: "ТВОЮ МАТЬ",
-        Slot: "1", // 8 Сезон 3-4 Эпизод
-        Date: "19.08.26",
-        Listed: true,
-      },
-      {
-        Name: "ТВОЮ МАТЬ",
-        Slot: "1", // 8 Сезон 5-6 Эпизод
-        Date: "01.09.26",
-        Listed: true,
-      },
-      {
-        Name: "7-12 Эпизод",
-        Slot: "3", // 8 Сезон 7-12 Эпизод
-        Date: "Не оплачено",
-        Listed: false,
       },
     ],
   },
@@ -1449,7 +1521,7 @@ const ordersDatabase = [
     Type: "order-incomplete",
     Slots: [
       {
-        Name: "Сатурдей",
+        Name: "Saturday",
         Slot: "1", // 1 Сезон 1-4 Эпизод
         Date: "02.10.24",
         Listed: true,
@@ -1473,6 +1545,27 @@ const ordersDatabase = [
   },
   //#endregion
   //#region ~На паузе~
+  {
+    ID: "order_One-Piece-Manga",
+    NameRU: "Ван Пис",
+    NameEN: "One Piece",
+    Status: "Манга × Прочитано: 1179-1199 Главы",
+    Type: "order-frozen",
+    Slots: [
+      {
+        Name: "Saturday",
+        Slot: "1",
+        Date: "17.11.26",
+        Listed: true,
+      },
+      {
+        Name: "dyrka123",
+        Slot: "1",
+        Date: "19.11.26",
+        Listed: true,
+      },
+    ],
+  },
   {
     ID: "order_Liar-Game",
     NameRU: "Игра лжецов",
@@ -1746,6 +1839,46 @@ const ordersDatabase = [
   //#endregion
   //#region ~Просмотренное~
   {
+    NameRU: "Игра в кальмара",
+    NameEN: "Ojingeo geim",
+    Status: "Сериал ⨯ Просмотрено: 3 Сезон 1-6/6 Эпизод",
+    Type: "order-finished",
+    Slots: [
+      {
+        Name: "plague_9bit",
+        Slot: "0.5", // 3 Сезон 1 Эпизод
+        Date: "08.11.26",
+        Listed: true,
+      },
+      {
+        Name: "plague_9bit",
+        Slot: "2.5", // 3 Сезон 2-6 Эпизод
+        Date: "19.11.26",
+        Listed: true,
+      },
+    ],
+  },
+  {
+    NameRU: "Игра в кальмара",
+    NameEN: "Ojingeo geim",
+    Status: "Сериал ⨯ Просмотрено: 2 Сезон 1-7/7 Эпизод",
+    Type: "order-finished",
+    Slots: [
+      {
+        Name: "plague_9bit",
+        Slot: "1", // 2 Сезон 1-2 Эпизод
+        Date: "09.01.25",
+        Listed: true,
+      },
+      {
+        Name: "plague_9bit",
+        Slot: "2.5", // 2 Сезон 3-4 Эпизод
+        Date: "08.11.26",
+        Listed: true,
+      },
+    ],
+  },
+  {
     NameRU: "Координаты «Скайфолл»",
     NameEN: "Skyfall",
     Status: "Фильм",
@@ -1862,7 +1995,20 @@ const ordersDatabase = [
       {
         Name: "Сулейка",
         Slot: "1",
-        Date: "Без даты",
+        Date: "29.10.26",
+        Listed: true,
+      },
+    ],
+  },
+  {
+    NameRU: "Sheker. Последний шанс",
+    Status: "Фильм",
+    Type: "order-finished",
+    Slots: [
+      {
+        Name: "plague_9bit",
+        Slot: "1",
+        Date: "25.10.26",
         Listed: true,
       },
     ],
@@ -2619,43 +2765,43 @@ const ordersDatabase = [
     Type: "order-finished",
     Slots: [
       {
-        Name: "Сатурдей",
+        Name: "Saturday",
         Slot: "0.5", // 2 Сезон 1 Эпизод
         Date: "23.10.25",
         Listed: true,
       },
       {
-        Name: "Сатурдей",
+        Name: "Saturday",
         Slot: "1", // 2 Сезон 2-3 Эпизод
         Date: "24.10.25",
         Listed: true,
       },
       {
-        Name: "Сатурдей",
+        Name: "Saturday",
         Slot: "1", // 2 Сезон 4-5 Эпизод
         Date: "08.01.26",
         Listed: true,
       },
       {
-        Name: "Сатурдей",
+        Name: "Saturday",
         Slot: "1", // 2 Сезон 6-7 Эпизод
         Date: "27.01.26",
         Listed: true,
       },
       {
-        Name: "Сатурдей",
+        Name: "Saturday",
         Slot: "1", // 2 Сезон 8-9 Эпизод
         Date: "03.02.26",
         Listed: true,
       },
       {
-        Name: "Сатурдей",
+        Name: "Saturday",
         Slot: "1", // 2 Сезон 10-11 Эпизод
         Date: "06.03.26",
         Listed: true,
       },
       {
-        Name: "Сатурдей",
+        Name: "Saturday",
         Slot: "1", // 2 Сезон 12-13 Эпизод
         Date: "19.03.26",
         Listed: true,
@@ -2669,19 +2815,19 @@ const ordersDatabase = [
     Type: "order-finished",
     Slots: [
       {
-        Name: "Сатурдей",
+        Name: "Saturday",
         Slot: "1", // 1 Сезон 1-2 Эпизод
         Date: "27.09.24",
         Listed: true,
       },
       {
-        Name: "Сатурдей",
+        Name: "Saturday",
         Slot: "1", // 1 Сезон 3-4 Эпизод
         Date: "18.10.24",
         Listed: true,
       },
       {
-        Name: "Сатурдей",
+        Name: "Saturday",
         Slot: "1", // 1 Сезон 5-6 Эпизод
         Date: "06.05.25",
         Listed: true,
@@ -2693,7 +2839,7 @@ const ordersDatabase = [
         Listed: true,
       },
       {
-        Name: "Сатурдей",
+        Name: "Saturday",
         Slot: "1.5", // 1 Сезон 11-13 Эпизод
         Date: "23.10.25",
         Listed: true,
@@ -2732,7 +2878,7 @@ const ordersDatabase = [
         Listed: true,
       },
       {
-        Name: "Сатурдей",
+        Name: "Saturday",
         Slot: "1", // 2 Сезон 14-17 Эпизод
         Date: "06.03.26",
         Listed: true,
@@ -2752,7 +2898,7 @@ const ordersDatabase = [
     Type: "order-finished",
     Slots: [
       {
-        Name: "Сатурдей",
+        Name: "Saturday",
         Slot: "1", // 1 Сезон 1-4 Эпизод
         Date: "09.12.24",
         Listed: true,

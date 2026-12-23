@@ -135,7 +135,7 @@ function createOrderCard(item, cardTypeClass = "order") {
   if (itemId) card.id = itemId;
   if (cardTypeClass) card.classList.add(cardTypeClass);
   if (customStyleClass && item.Type !== "order-finished") card.classList.add(customStyleClass);
- 
+
   const nameRuEl = clone.querySelector(".name-ru");
   if (nameRuEl) {
     const nameRuInfo = SiteEngine.processNameForSorting(item.NameRU || item.nameRu || "");
@@ -292,6 +292,8 @@ const OrdersConfig = {
     if (sortedGroups.length === 0) return;
 
     const fragment = document.createDocumentFragment();
+    this.addScrollButtons(fragment);
+
     const groupElementsMap = new Map();
 
     let lastYear = null;
@@ -385,9 +387,7 @@ function getFlatOrdersDatabase(ordersDb) {
 
 // Вызов глобального метода поиска со включенным флагом поиска по никнеймам (@)
 SiteEngine.registerSearch((query, cardsContainer, noteEl) => {
-  const filteredData = window.ordersEngine.indexedData.filter(
-    (item) => item.Type !== "order-finished" && item.Type !== "order-switch"
-  );
+  const filteredData = window.ordersEngine.indexedData.filter((item) => item.Type !== "order-finished" && item.Type !== "order-switch");
 
   SiteEngine.runSearch({
     query,

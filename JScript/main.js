@@ -844,6 +844,30 @@ class SiteEngine {
     }, 50);
   }
 
+  addScrollButtons(fragment) {
+    const addScrollButton = (className, toBottom) => {
+      const btn = document.createElement("button");
+      btn.className = className;
+      btn.addEventListener("click", () => {
+        const contentEl = this.windowEl.querySelector(".content");
+        if (contentEl) {
+          contentEl.scrollTo({
+            top: toBottom ? contentEl.scrollHeight : 0,
+            behavior: "smooth",
+          });
+        }
+        window.scrollTo({
+          top: toBottom ? document.documentElement.scrollHeight : 0,
+          behavior: "smooth",
+        });
+      });
+      fragment.appendChild(btn);
+    };
+
+    addScrollButton("to-top", false);
+    addScrollButton("to-bottom", true);
+  }
+
   initAlphabetNavigation(items) {
     const navContainer = this.windowEl.querySelector(".management.navigate");
     if (!navContainer) return;
@@ -866,27 +890,7 @@ class SiteEngine {
 
     const fragment = document.createDocumentFragment();
 
-    const addScrollButton = (className, toBottom) => {
-      const btn = document.createElement("button");
-      btn.className = className;
-      btn.addEventListener("click", () => {
-        const contentEl = this.windowEl.querySelector(".content");
-        if (contentEl) {
-          contentEl.scrollTo({
-            top: toBottom ? contentEl.scrollHeight : 0,
-            behavior: "smooth",
-          });
-        }
-        window.scrollTo({
-          top: toBottom ? document.documentElement.scrollHeight : 0,
-          behavior: "smooth",
-        });
-      });
-      fragment.appendChild(btn);
-    };
-
-    addScrollButton("to-top", false);
-    addScrollButton("to-bottom", true);
+    this.addScrollButtons(fragment);
 
     const groupElementsMap = new Map();
     let hasFirstRu = false;
@@ -1161,5 +1165,5 @@ window.openFavoritesPopup = function () {
   } else {
     console.error("Ни один экземпляр SiteEngine не инициализирован.");
   }
-}; 
+};
 window.openFavorites = window.openFavoritesPopup;
