@@ -1,4 +1,4 @@
-const UpdateWas = "Добавление новых слотов было: 23.12.26";
+const UpdateWas = "Актуальность слотов в заказах: 23 Декабря 2026";
 const ordersDatabase = [
   /* ШАБЛОН
   {
@@ -18,31 +18,6 @@ const ordersDatabase = [
 */
 
   //#region ~В процессе~
-  {
-    ID: "order_Jujutsu-Kaisen-3",
-    NameRU: "Магическая битва: Смертельная миграция",
-    NameEN: "Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen",
-    Status: "Аниме × В заказе: 3 Сезон 5-12/12 Эпизод",
-    Type: "order-during",
-    Slots: [
-      {
-        Name: "ТВОЮ МАТЬ",
-        Slot: "1", // 3 Сезон 1-4 Эпизод
-        Date: "02.12.25",
-        Listed: true,
-      },
-      {
-        Name: "ТВОЮ МАТЬ",
-        Slot: "1", // 3 Сезон 5-8 Эпизод
-        Date: "02.12.25",
-      },
-      {
-        Name: "Сулейка",
-        Slot: "1", // 3 Сезон 9-12 Эпизод
-        Date: "28.05.26",
-      },
-    ],
-  },
   {
     ID: "order_Gotham-2",
     NameRU: "Готэм",
@@ -1825,6 +1800,26 @@ const ordersDatabase = [
   },
   //#endregion
   //#region ~Просмотренное~
+  {
+    NameRU: "Магическая битва: Смертельная миграция",
+    NameEN: "Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen",
+    Status: "Аниме × Просмотрено: 3 Сезон 1-12/12 Эпизод",
+    Type: "order-finished",
+    Slots: [
+      {
+        Name: "ТВОЮ МАТЬ",
+        Slot: "2", // 3 Сезон 1-8 Эпизод
+        Date: "02.12.25",
+        Listed: true,
+      },
+      {
+        Name: "Сулейка",
+        Slot: "1", // 3 Сезон 9-12 Эпизод
+        Date: "28.05.26",
+        Listed: true,
+      },
+    ],
+  },
   {
     NameRU: "Игра в кальмара",
     NameEN: "Ojingeo geim",

@@ -974,7 +974,7 @@ const seriesAnime = [
     ID: "Series-Anime_Jujutsu-Kaisen",
     NameRU: "Магическая битва",
     NameEN: "Jujutsu Kaisen",
-    Status: "2 Сезона, 3 Сезон 1-4/12 Эпизод",
+    Status: "3 Сезона",
     Subtitles: true,
     Date: "2020-2021, 2024, 2026",
     Donut: "donut-1",

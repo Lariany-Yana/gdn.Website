@@ -5,103 +5,92 @@ const scheduleDatabase = [
   {
     Status: "Стрим невозможен",
     Current: true,
-    Date: "00.12.26",
+    Date: "00.01.27",
   },
   // Вторник
   {
     Status: "Стрим возможен",
     Current: true,
-    Date: "00.12.26",
+    Date: "00.01.27",
   },
   // Среда
   {
     Status: "Стрим возможен",
     Current: true,
-    Date: "00.12.26",
+    Date: "00.01.27",
   },
   // Четверг
   {
     Status: "Стрим возможен",
     Current: true,
-    Date: "00.12.26",
+    Date: "00.01.27",
   },
   // Пятница
   {
     Status: "Стрим возможен",
     Current: true,
-    Date: "00.12.26",
+    Date: "00.01.27",
   },
   // Суббота
   {
     Status: "Стрим невозможен",
     Current: true,
-    Date: "00.12.26",
+    Date: "00.01.27",
   },
   // Воскресенье
   {
     Status: "Стрим возможен",
     Current: true,
-    Date: "00.12.26",
+    Date: "00.01.27",
   },
   {
     NameRU: "Name",
     NameEN: "Name",
     Status: "Status",
-    Current: true,
-    Date: "00.00.26",
   },
   */
 
   // Понедельник
   {
-    Status: "Стрим невозможен",
+    Status: "Стрим запланирован",
     Current: true,
-    Date: "21.12.26",
+    Date: "28.12.26",
   },
   // Вторник
   {
-    Status: "Стрим не состоялся",
+    Status: "Стрим возможен",
     Current: true,
-    Date: "22.12.26",
+    Date: "29.12.26",
   },
   // Среда
   {
-    NameRU: "Магическая битва: Смертельная миграция",
-    NameEN: "Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen",
-    Status: "Аниме × 3 Сезон 1-4 Эпизод",
+    Status: "Стрим возможен",
     Current: true,
-    Date: "23.12.26",
-  },
-  {
-    NameRU: "На несколько долларов больше",
-    NameEN: "Per qualche dollaro in più",
-    Status: "Фильм",
-    Current: true,
-    Date: "23.12.26",
+    Date: "30.12.26",
   },
   // Четверг
   {
-    Status: "Стрим не состоялся",
+    Status: "Стрим возможен",
     Current: true,
-    Date: "24.12.26",
+    Date: "31.12.26",
   },
   // Пятница
   {
-    Status: "Стрим не состоялся",
+    Status: "Стрим запланирован",
     Current: true,
-    Date: "25.12.26",
+    Date: "01.01.27",
   },
   // Суббота
   {
     Status: "Стрим невозможен",
     Current: true,
-    Date: "26.12.26",
+    Date: "02.01.27",
   },
   // Воскресенье
   {
     Status: "Стрим возможен",
     Current: true,
-    Date: "27.12.26",
+    Date: "03.01.27",
   },
 
   //#region Старое: Январь 26
@@ -3853,6 +3842,59 @@ const scheduleDatabase = [
     Status: "Фильм",
     Current: false,
     Date: "20.12.26",
+  },
+  // Понедельник
+  {
+    Status: "Стрим невозможен",
+    Current: false,
+    Date: "21.12.26",
+  },
+  // Вторник
+  {
+    Status: "Стрим не состоялся",
+    Current: false,
+    Date: "22.12.26",
+  },
+  // Среда
+  {
+    NameRU: "Магическая битва: Смертельная миграция",
+    NameEN: "Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen",
+    Status: "Аниме × 3 Сезон 1-4 Эпизод",
+    Current: false,
+    Date: "23.12.26",
+  },
+  {
+    NameRU: "На несколько долларов больше",
+    NameEN: "Per qualche dollaro in più",
+    Status: "Фильм",
+    Current: false,
+    Date: "23.12.26",
+  },
+  // Четверг
+  {
+    Status: "Стрим не состоялся",
+    Current: false,
+    Date: "24.12.26",
+  },
+  // Пятница
+  {
+    Status: "Стрим не состоялся",
+    Current: false,
+    Date: "25.12.26",
+  },
+  // Суббота
+  {
+    Status: "Стрим невозможен",
+    Current: false,
+    Date: "26.12.26",
+  },
+  // Воскресенье
+  {
+    NameRU: "Магическая битва: Смертельная миграция",
+    NameEN: "Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen",
+    Status: "Аниме × 3 Сезон 5-12 Эпизод",
+    Current: false,
+    Date: "27.12.26",
   },
   //#endregion
 ];
