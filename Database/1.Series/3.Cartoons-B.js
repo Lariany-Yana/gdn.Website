@@ -930,34 +930,6 @@ const seriesCartoonsPopups = {
       ],
     },
   ],
-  "Series-Cartoon_Smiling-Friends": [
-    {
-      Title: "1 Сезон",
-      Episodes: [
-        {
-          Name: "1-2 Эпизод",
-          Date: "",
-          Donut: "donut-1",
-          Link: ["vk", "456239534"],
-          Player: ["vk", "456239534", "906514bf646a569d", "0h0m0s"],
-        },
-        {
-          Name: "4 Эпизод",
-          Date: "",
-          Donut: "donut-1",
-          Link: ["vk", "456239680?t=40m10s"],
-          Player: ["vk", "456239680", "3a23c1a6b15e5178", "0h40m10s"],
-        },
-        {
-          Name: "6 Эпизод",
-          Date: "",
-          Donut: "donut-1",
-          Link: ["vk", "456239680?t=51m13s"],
-          Player: ["vk", "456239680", "3a23c1a6b15e5178", "0h51m13s"],
-        },
-      ],
-    },
-  ],
   "Series-Cartoon_Clone-Wars": [
     {
       Title: "1 Сезон",
@@ -1434,7 +1406,7 @@ const seriesCartoonsPopups = {
     {
       Title: "1 Сезон",
       Episodes: [
-        { 
+        {
           Name: "1-4 Эпизод",
           Date: "22.11.2026",
           Donut: "donut-3",
@@ -2136,6 +2108,46 @@ const seriesCartoonsPopups = {
           Donut: "donut-3",
           Link: ["vk", "456241856?t=1h33m29s"],
           Player: ["vk", "456241856", "2affeeb86bb97e32", "1h33m29s"],
+        },
+      ],
+    },
+  ],
+  "Series-Cartoon_Smiling-Friends": [
+    {
+      Title: "1 Сезон",
+      Episodes: [
+        {
+          Name: "1-2 Эпизод",
+          Date: "",
+          Donut: "donut-1",
+          Link: ["vk", "456239534"],
+          Player: ["vk", "456239534", "906514bf646a569d", "0h0m0s"],
+        },
+        {
+          Name: "4 Эпизод",
+          Date: "",
+          Donut: "donut-1",
+          Link: ["vk", "456239680?t=40m10s"],
+          Player: ["vk", "456239680", "3a23c1a6b15e5178", "0h40m10s"],
+        },
+        {
+          Name: "6 Эпизод",
+          Date: "",
+          Donut: "donut-1",
+          Link: ["vk", "456239680?t=51m13s"],
+          Player: ["vk", "456239680", "3a23c1a6b15e5178", "0h51m13s"],
+        },
+      ],
+    },
+    {
+      Title: "1 Сезон",
+      Episodes: [
+        {
+          Name: "1-4 Эпизод",
+          Date: "29.12.2026",
+          Donut: "donut-3",
+          Link: ["vk", "456241962?t=2h11m39s"],
+          Player: ["vk", "456241962", "857d1524f8dfdf85", "2h11m39s"],
         },
       ],
     },

@@ -163,7 +163,7 @@ const seriesSerials = [
     NameRU: "Готэм",
     NameEN: "Gotham",
     Subtitles: true,
-    Status: "1 Сезон, 2 Сезон 1-14/22 Эпизод",
+    Status: "1 Сезон, 2 Сезон 1-16/22 Эпизод",
     Donut: "donut-3",
     Image: "tild6464-3561-4335-b136-363136313938/img.webp",
     Type: "series-Serial",

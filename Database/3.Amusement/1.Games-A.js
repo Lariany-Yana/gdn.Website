@@ -687,7 +687,7 @@ const amusementGames = [
   {
     ID: "Amusement-Games_The-Legend-of-Zelda-TOTK",
     NameRU: "The Legend of Zelda: Tears of the Kingdom",
-    Status: "4 Часа",
+    Status: "6 Часов",
     Subtitles: [true, false],
     Date: "2026",
     Donut: "donut-3",

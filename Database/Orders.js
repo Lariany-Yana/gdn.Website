@@ -22,7 +22,7 @@ const ordersDatabase = [
     ID: "order_Gotham-2",
     NameRU: "Готэм",
     NameEN: "Gotham",
-    Status: "Сериал × В заказе: 2 Сезон 15-18/22 Эпизод",
+    Status: "Сериал × В заказе: 2 Сезон 17-18/22 Эпизод",
     Type: "order-during",
     Slots: [
       {
@@ -59,6 +59,7 @@ const ordersDatabase = [
         Name: "ТВОЮ МАТЬ",
         Slot: "1", // 2 Сезон 15-16 Эпизод
         Date: "08.12.26",
+        Listed: true,
       },
       {
         Name: "ТВОЮ МАТЬ",
@@ -70,7 +71,7 @@ const ordersDatabase = [
   {
     ID: "order_The-Legend-of-Zelda-TOTK",
     NameRU: "The Legend of Zelda: Tears of the Kingdom",
-    Status: "Игра × В заказе: 2 Часа × Наиграно: 4 Часа",
+    Status: "Игра × Наиграно: 6 Часов",
     Type: "order-during",
     Slots: [
       {
@@ -83,6 +84,7 @@ const ordersDatabase = [
         Name: "qwarde",
         Slot: "1",
         Date: "20.12.26",
+        Listed: true,
       },
     ],
   },

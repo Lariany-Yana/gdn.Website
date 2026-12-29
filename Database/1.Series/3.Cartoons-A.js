@@ -151,10 +151,9 @@ const seriesCartoons = [
   },
   {
     ID: "Series-Cartoon_Smiling-Friends",
-    NameRU: "Задорные друзья",
+    NameRU: "Улыбающиеся друзья",
     NameEN: "Smiling Friends",
     Subtitles: false,
-    Status: "1 Сезон 1-2, 4, 6/6 Эпизод",
     Donut: "donut-1",
     Image: "tild3439-3764-4430-b237-306632326662/_.webp",
     Type: "series-Cartoon",
@@ -264,7 +263,7 @@ const seriesCartoons = [
     Image: "tild3039-6130-4139-a239-343737313433/photo.webp",
     Type: "series-Cartoon",
   },
-  { 
+  {
     ID: "Series-Cartoon_Hazbin-Hotel",
     NameRU: "Отель «Хазбин»",
     NameEN: "Hazbin Hotel",
@@ -422,6 +421,15 @@ const seriesCartoons = [
     Status: "1 Сезон 1-9/9 Эпизод",
     Donut: "donut-3",
     Image: "tild3834-3633-4166-a430-353637616465/img.webp",
+    Type: "series-Cartoon",
+  },
+  {
+    ID: "Series-Cartoon_Smiling-Friends",
+    NameRU: "Улыбающиеся друзья",
+    NameEN: "Smiling Friends",
+    Subtitles: false,
+    Donut: "donut-1",
+    Image: "tild3439-3764-4430-b237-306632326662/_.webp",
     Type: "series-Cartoon",
   },
   {

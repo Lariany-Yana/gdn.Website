@@ -52,13 +52,28 @@ const scheduleDatabase = [
 
   // Понедельник
   {
-    Status: "Стрим запланирован",
+    Status: "Стрим не состоялся",
     Current: true,
     Date: "28.12.26",
   },
   // Вторник
   {
-    Status: "Стрим возможен",
+    NameRU: "Готэм",
+    NameEN: "Gotham",
+    Status: "Сериал × 2 Сезон 15-16 Эпизод",
+    Current: true,
+    Date: "29.12.26",
+  },
+  {
+    NameRU: "The Legend of Zelda: Tears of the Kingdom",
+    Status: "Игра",
+    Current: true,
+    Date: "29.12.26",
+  },
+  {
+    NameRU: "Улыбающиеся друзья",
+    NameEN: "Smiling Friends",
+    Status: "Мультсериал × 1 Сезон 1-4 Эпизод",
     Current: true,
     Date: "29.12.26",
   },

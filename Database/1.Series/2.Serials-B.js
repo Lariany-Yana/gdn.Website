@@ -1366,6 +1366,13 @@ const seriesSerialsPopups = {
           Link: ["vk", "456241955?t=14m30s"],
           Player: ["vk", "456241955", "29650ee7ada6a64c", "0h14m30s"],
         },
+        {
+          Name: "15-16 Эпизод",
+          Date: "29.12.2026",
+          Donut: "donut-3",
+          Link: ["vk", "456241961?t=15m20s"],
+          Player: ["vk", "456241961", "551872bfde1f901c", "0h15m20s"],
+        },
       ],
     },
   ],
