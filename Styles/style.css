@@ -242,8 +242,7 @@ a {
 }
 
 .window[id="titles"] > .content::after {
-  content: "До 00.00.2027 действует скидка на все уровни при подписке за год до 33%";
-  display: none !important;
+  content: "До 10.01.2027 действует скидка 33% на все уровни при подписке за год";
   position: fixed;
   max-width: 75%;
   bottom: calc(var(--footer) + var(--tabs) + var(--padding-S));
@@ -1299,8 +1298,22 @@ body[data-theme="dark"] {
               display: none;
             }
           }
+
           & > details {
             width: 100%;
+            interpolate-size: allow-keywords;
+
+            &::details-content {
+              height: 0;
+              overflow: hidden;
+              transition:
+                height var(--anim-duration-S) var(--anim-type-extra),
+                content-visibility var(--anim-duration-S) allow-discrete;
+            }
+
+            &[open]::details-content {
+              height: auto;
+            }
 
             summary {
               text-align: center;

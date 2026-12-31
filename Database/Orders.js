@@ -19,6 +19,40 @@ const ordersDatabase = [
 
   //#region ~В процессе~
   {
+    ID: "order_Smiling-Friends-1",
+    NameRU: "Улыбающиеся друзья",
+    NameEN: "Smiling Friends",
+    Status: "Мультсериал × В заказе: 1 Сезон 5-9/9 Эпизод",
+    Type: "order-during",
+    Slots: [
+      {
+        Name: "Яна",
+        Slot: "0.4",
+        Date: "Без даты",
+        Listed: true,
+      },
+      {
+        Name: "Яна",
+        Slot: "0.5",
+        Date: "Без даты",
+      },
+    ],
+  },
+  {
+    ID: "order_Smiling-Friends-2",
+    NameRU: "Улыбающиеся друзья",
+    NameEN: "Smiling Friends",
+    Status: "Мультсериал × В заказе: 2 Сезон 1-8/8 Эпизод",
+    Type: "order-during",
+    Slots: [
+      {
+        Name: "Яна",
+        Slot: "0.8",
+        Date: "Без даты",
+      },
+    ],
+  },
+  {
     ID: "order_Gotham-2",
     NameRU: "Готэм",
     NameEN: "Gotham",
@@ -434,21 +468,6 @@ const ordersDatabase = [
         Name: "Madaofist",
         Slot: "1.75",
         Date: "27.07.25",
-      },
-    ],
-  },
-  {
-    ID: "order_Frankenstein",
-    NameRU: "Франкенштейн",
-    NameEN: "Frankenstein",
-    Status: "Фильм",
-    Style: "user_Misty",
-    Type: "order-waiting",
-    Slots: [
-      {
-        Name: "Мисти",
-        Slot: "1",
-        Date: "18.11.25",
       },
     ],
   },
@@ -1002,7 +1021,7 @@ const ordersDatabase = [
     ID: "order_Sekiro-No-Defeat",
     NameRU: "Секиро: Без поражения",
     NameEN: "Sekiro: No Defeat (TV)",
-    Status: "Аниме × В заказе: 1/8 Эпизод",
+    Status: "Аниме × В заказе: 1-8/8 Эпизод",
     Type: "order-waiting",
     Slots: [
       {
@@ -1818,6 +1837,20 @@ const ordersDatabase = [
         Name: "Сулейка",
         Slot: "1", // 3 Сезон 9-12 Эпизод
         Date: "28.05.26",
+        Listed: true,
+      },
+    ],
+  },
+  {
+    NameRU: "Франкенштейн",
+    NameEN: "Frankenstein",
+    Status: "Фильм",
+    Type: "order-finished",
+    Slots: [
+      {
+        Name: "Мисти",
+        Slot: "1",
+        Date: "18.11.25",
         Listed: true,
       },
     ],
