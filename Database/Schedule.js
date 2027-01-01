@@ -91,7 +91,7 @@ const scheduleDatabase = [
   },
   // Пятница
   {
-    Status: "Стрим запланирован",
+    Status: "Покер",
     Current: true,
     Date: "01.01.27",
   },

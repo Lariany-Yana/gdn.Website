@@ -1,6 +1,16 @@
 const amusementPokerPopups = {
   "Amusement-Poker": [
     {
+      Title: "2027",
+      Episodes: [
+        {
+          Name: "1 Января",
+          Link: ["vk", "456241964?t=5m30s"],
+          Player: ["vk", "456241964", "ac23850238ad3b39", "0h5m30s"],
+        },
+      ],
+    },
+    {
       Title: "2026",
       Episodes: [
         {
@@ -17,7 +27,7 @@ const amusementPokerPopups = {
           Name: "22 Ноября",
           Link: ["vk", "456241940?t=2m53s"],
           Player: ["vk", "456241940", "15e054958e6acac7", "0h2m53s"],
-        }, 
+        },
         {
           Name: "15 Ноября",
           Link: ["vk", "456241936?t=3m33s"],
