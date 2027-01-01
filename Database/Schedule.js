@@ -95,6 +95,13 @@ const scheduleDatabase = [
     Current: true,
     Date: "01.01.27",
   },
+  {
+    NameRU: "Гарри Поттер",
+    NameEN: "Harry Potter",
+    Status: "Сериал × 1 Сезон 1-2 Эпизод",
+    Current: true,
+    Date: "01.01.27",
+  },
   // Суббота
   {
     Status: "Стрим невозможен",

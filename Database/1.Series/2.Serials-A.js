@@ -162,19 +162,17 @@ const seriesSerials = [
     Image: "tild3934-6166-4563-b430-303131653165/photo.webp",
     Type: "series-Serial",
   },
-  /*{
-    ID: "Series-Serials_Hannibal",
+  {
+    ID: "Series-Serials_Harry-Potter",
     NameRU: "Гарри Поттер",
     NameEN: "Harry Potter",
     Status: "1 Сезон 1-2/8 Эпизод",
     Subtitles: true,
     Date: "01.01.2027",
-    Donut: "donut-3",
-    Link: ["vk", ""],
-    Player: ["vk", "", "", "0h0m0s"],
-    Image: ["tila3366-3630-4037-b035-613537356163/Max.webp","tila6631-6534-4263-b064-366237303336/Min.webp"],
+    Lost: true,
+    Image: ["tila3366-3630-4037-b035-613537356163/Max.webp", "tila6631-6534-4263-b064-366237303336/Min.webp"],
     Type: "series-Serial",
-  },*/
+  },
   {
     ID: "Series-Serials_Heroes",
     NameRU: "Герои",
