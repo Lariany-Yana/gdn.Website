@@ -169,7 +169,7 @@ const seriesSerials = [
     Status: "1 Сезон 1-2/8 Эпизод",
     Subtitles: true,
     Date: "01.01.2027",
-    Lost: true,
+    Link: ["boosty", "hiddenarchive/posts/f0a95a8a-ec7d-4d8f-8d03-45afffbbb468?share=success_publish_link"],
     Image: ["tila3366-3630-4037-b035-613537356163/Max.webp", "tila6631-6534-4263-b064-366237303336/Min.webp"],
     Type: "series-Serial",
   },
